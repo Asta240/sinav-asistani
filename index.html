@@ -592,6 +592,8 @@
 
 #welcome{align-items:flex-start;overflow-y:auto;padding-top:76px;padding-bottom:24px}
 #welcome .modal{margin:0 auto}
+.hoca-tag{display:inline-block;margin-left:8px;font-size:12px;font-weight:600;color:var(--muted);padding:1px 8px;border-radius:99px;border:1px solid var(--line);vertical-align:1px}
+@media(max-width:600px){.hoca-tag{display:block;width:max-content;max-width:100%;margin:4px 0 0}}
 /* ---- v1.2.5 kullanım kolaylığı ---- */
 .w-tag{margin:-4px 0 14px;color:var(--muted);font-size:14.5px;line-height:1.45}
 .w-guest{display:grid;grid-template-columns:1fr 1fr;gap:8px}.w-guest p{grid-column:1/-1}
@@ -865,6 +867,7 @@ const $ = id => document.getElementById(id);
 // ===== İngilizce sözlük (TR → EN). Anahtar: ekranda görünen metin (boşluklar sadeleştirilmiş).
 // {#} = sayı, {*} = herhangi bir metin. Yeni Türkçe metin eklersen buraya İngilizcesini de ekle.
 const EN = {
+  "Konularda hoca bilgisi":"Lecturer shown on topics","Konular listesinde her konunun yanında, ders programından alınan anlatan öğretim üyesinin adı gösterilir.":"In the topic list, the lecturer for each topic (taken from the timetable) is shown next to it.",
   "Kurulunu ekle, sınava kadar":"Add your block and we'll tell you","her gün ne çalışacağını":"what to study every day","söyleyelim.":"until the exam.",
   "🎬 Örnek kurulla dene":"🎬 Try with a sample block","Örnek kurul":"Sample block",
   "🎯 İlk kurulunu ekle":"🎯 Add your first block","Çalışma planın kurulundan çıkar. Nasıl eklemek istersin?":"Your study plan is built from your block. How would you like to add it?",
@@ -1391,6 +1394,8 @@ document.addEventListener("click", e=>{ const u=e.target.closest("#verFoot"); if
 // KURALLAR: yeni sürüm EN ÜSTE eklenir · bir sürümde en fazla 3 madde (4. madde yeni yama sürümü açar: v1.0.1, v1.0.2…)
 // Kullanıcı görmediği sürümü açılışta bir kez görür; "Anladım" deyince root.settings.seenVer kaydedilir (cihazlar arası).
 const UPDATE_LOG = [
+  { ver:"v1.2.7", date:"2026-12-01", items:[
+    ["YENİ","Konularda hoca bilgisi","Konular listesinde her konunun yanında, ders programından alınan anlatan öğretim üyesinin adı gösterilir."]]},
   { ver:"v1.2.6", date:"2026-12-01", items:[
     ["YENİ","Yoklama hatırlatması","Günün dersleri bittiğinde, sonraki günün programına geçilmeden önce o günün yoklamasının girilmesi istenir."],
     ["DEĞİŞİKLİK","Gelecek derslere işaretleme onayı","Henüz yapılmamış bir derse devamsızlık veya katılım işaretlenirken onay istenir."],
@@ -2632,7 +2637,21 @@ function skimList(c){
 
 function esc(s){ return String(s).replace(/[&<>"]/g, m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m])); }
 
+// Konuyu anlatan hoca(lar): ders programında aynı ders + konu adıyla eşleşen saatlerden
+function teacherMap(){
+  const M={};
+  (state.sessions||[]).forEach(r=>{ if(!r.teacher || !r.topic) return; const k=norm(r.course)+"|"+norm(r.topic); (M[k]=M[k]||new Set()).add(r.teacher.trim()); });
+  return M;
+}
+function teachersOf(t, M){
+  if(t.teacher) return [t.teacher];
+  const cn=norm((courseOf(t)||{}).name||""), tn=norm(t.name); if(!tn) return [];
+  let set=M[cn+"|"+tn];
+  if(!set){ for(const k in M){ const [c,x]=k.split("|"); if((c===cn || c.includes(cn) || cn.includes(c)) && x.length>3 && (x.includes(tn) || tn.includes(x))){ set=M[k]; break; } } }
+  return set ? [...set] : [];
+}
 function renderTopics(){
+  const TM=teacherMap();
   $("topicCount").textContent = state.courses.length? `(${state.courses.length} ders, ${state.topics.length} konu)` : "";
   if(!state.courses.length){ $("courses").innerHTML = `<div class="empty">Henüz ders yok. "+ Yeni ders"e bas ya da "Örnek veri yükle"yi dene.</div>`; return; }
   $("courses").innerHTML = state.courses.map(c=>{
@@ -2648,7 +2667,7 @@ function renderTopics(){
       ts.map(t=>{ const [cls,lab]=prioLabel(t);
         const info = `<span class="tog" data-cdiff="${t.id}" title="Değiştirmek için tıkla">${DIFF[t.diff]}</span> · <span class="tog" data-cw="${t.id}" title="Değiştirmek için tıkla">önem: ${WEIGHT[t.weight]}</span> · işlenme: <input type="date" class="tdate" data-tdate="${t.id}" value="${esc(t.date||"")}" title="Bu konu derste ne zaman işleniyor?"> · süre: <input type="number" min="0.25" step="0.5" class="tdate th ${t.hours>0?"own":""}" data-thours="${t.id}" value="${Math.round(topicHours(t)*2)/2}" title="Bu konuyu sıfırdan bitirmek toplam kaç saat sürer? (elle yazarsan bu kullanılır)"> sa`;
         return `<tr>
-          <td><div class="topic-name">${esc(t.name)}${notTaught(t)?`<span class="tag-late">📅 ${t.date?"":"~"}${fmtShort(effDate(t))}'de işlenecek${t.date?"":" (tahmini)"}</span>`:""}</div><div class="topic-ders">${info}</div></td>
+          <td><div class="topic-name">${esc(t.name)}${(()=>{ const h=teachersOf(t,TM); return h.length?`<span class="hoca-tag">👤 ${esc(h.join(", "))}</span>`:""; })()}${notTaught(t)?`<span class="tag-late">📅 ${t.date?"":"~"}${fmtShort(effDate(t))}'de işlenecek${t.date?"":" (tahmini)"}</span>`:""}</div><div class="topic-ders">${info}</div></td>
           <td><div class="seg">${STEPS.map(([v,l])=>`<button class="${Math.round(t.done/25)*25===v?"on":""}" data-set="${t.id}" data-v="${v}" title="%${v}">${l}</button>`).join("")}</div></td>
           <td><span class="pill ${cls}">${lab}</span></td>
           <td class="hide-sm">${fmtH(remHours(t))}</td>
