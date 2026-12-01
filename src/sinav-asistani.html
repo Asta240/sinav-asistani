@@ -619,8 +619,12 @@
 @media(max-width:600px){.cont-go{justify-self:stretch}}
 .hw-card{margin-bottom:16px}
 .hw{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 2px 4px;margin-top:4px}
-.hw-day{flex:0 0 150px;scroll-snap-align:start;display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--bg);color:var(--ink);cursor:pointer;min-height:130px}
-.hw-day.today{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.hw-day{flex:0 0 180px;scroll-snap-align:start;display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--bg);color:var(--ink);cursor:pointer;min-height:130px}
+.hw-day.tom{border-color:var(--accent)}
+.hw-ls{display:flex;flex-direction:column;gap:6px;width:100%}
+.hw-l{display:flex;flex-direction:column;padding:6px 8px;border-radius:9px;border-left:3px solid hsl(var(--h) 70% 55%);background:hsl(var(--h) 70% 55% / .12);font-size:12.5px;line-height:1.3}
+.hw-l b{font-size:13.5px}.hw-l small{color:var(--muted);font-size:11.5px;overflow-wrap:anywhere}
+.hw-t{font-variant-numeric:tabular-nums;font-weight:700;font-size:11.5px;color:var(--muted);white-space:nowrap}
 .hw-day.exam{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,var(--bg))}
 .hw-d b{display:block;font-size:15px;text-transform:capitalize}.hw-d small{color:var(--muted);font-size:12px}
 .hw-sec{display:flex;flex-wrap:wrap;gap:4px;font-size:12.5px}
@@ -877,7 +881,7 @@ const EN = {
   "İstek göndermek için giriş yapmış olmalısın.":"You need to be signed in to send a request.","Bugün çok fazla istek gönderdin.":"You've sent too many requests today.",
   "📮 Kurul istekleri":"📮 Block requests","Hazır kurullarda bulamayanların istekleri. Ekleyince ✓ ile listeden kaldır.":"Requests from people who couldn't find their block. Remove with ✓ once added.","İstek yok.":"No requests.","Yüklenemedi.":"Couldn't load.","misafir":"guest","Eklendi, listeden kaldır":"Added, remove from list",
   "▶ Kaldığın yerden devam et":"▶ Continue where you left off","gün kaldı":"days left","ilerleme":"progress","konu bitti":"topics done","kalan iş":"work left",
-  "🗓️ Haftalık program":"🗓️ Weekly schedule","· önümüzdeki 7 gün":"· next 7 days","Tüm program →":"Full schedule →","Bugün":"Today","Yarın":"Tomorrow","🎯 Sınav":"🎯 Exam","🏫 ders yok":"🏫 no classes",
+  "🗓️ Haftalık program":"🗓️ Weekly schedule","· yarından itibaren 7 gün":"· 7 days from tomorrow","Tüm program →":"Full schedule →","Bugün":"Today","Yarın":"Tomorrow","🎯 Sınav":"🎯 Exam","🏫 ders yok":"🏫 no classes",
   "Sınav tarihini gir →":"Enter the exam date →","📚 Hazır kurul / kitapçık":"📚 Ready-made / booklet","✏️ Elle hazırla →":"✏️ Set up manually →",
   "Kurul işlemleri":"Block actions","🌍 Kütüphaneden kaldır":"🌍 Remove from library","📥 Kod ile güncelle":"📥 Update with code","✏️ Adını değiştir":"✏️ Rename","📤 Arşivden çıkar":"📤 Unarchive","🗄️ Arşivle":"🗄️ Archive","🗑️ Kurulu sil":"🗑️ Delete block",
   "💡 Butonlar ne işe yarar?":"💡 What do the buttons do?","çalıştım (bitti) ·":"studied (done) ·","25 dk odak sayacı ·":"25-min focus timer ·","başka konu ver":"give another topic","okulda: derse katıldım / gelmedim":"at school: attended / missed","Anladım":"Got it",
@@ -889,7 +893,7 @@ const EN = {
   "Yoklama hatırlatması":"Attendance reminder","Günün dersleri bittiğinde, sonraki günün programına geçilmeden önce o günün yoklamasının girilmesi istenir.":"When the day's classes end, you're asked to enter that day's attendance before moving to the next day's schedule.",
   "Gelecek derslere işaretleme onayı":"Confirmation for future classes","Henüz yapılmamış bir derse devamsızlık veya katılım işaretlenirken onay istenir.":"Confirmation is requested when marking absence or attendance for a class that hasn't happened yet.",
   "Örnek kurulla deneme":"Try with a sample block","Giriş ekranından kayıt olmadan, örnek verilerle doldurulmuş bir kurul açılabilir.":"From the sign-in screen, a block filled with sample data can be opened without signing up.",
-  "Yenilenen ana sayfa":"Redesigned home page","Ana sayfaya önümüzdeki 7 günün ders ve çalışma programı eklendi; “Kaldığın yerden devam et” kartı ilerleme bilgileriyle öne çıkarıldı.":"The next 7 days of classes and study plan were added to the home page; the “Continue where you left off” card was highlighted with progress information.",
+  "Yenilenen ana sayfa":"Redesigned home page","Ana sayfaya sonraki 7 günün ders saatleri, hocaları ve çalışma programı eklendi; “Kaldığın yerden devam et” kartı ilerleme bilgileriyle öne çıkarıldı.":"The next 7 days of class times, lecturers and study plan were added to the home page; the “Continue where you left off” card was highlighted with progress information.",
   "Kolay kurul ekleme":"Easier block adding","Kurul ekleme üç seçeneğe indirildi (Hazır kurullar, Kitapçıktan oluştur, Elle gir); bulunamayan kurullar için yöneticilere istek gönderilebilir.":"Adding a block was reduced to three options (Ready-made, From booklet, Manual); requests can be sent to admins for blocks that can't be found.",
   "Kurul sayfası düzeni":"Block page layout","Bugün kartı en üste alındı, özet bilgiler küçültüldü, kurul işlemleri ⋯ menüsüne toplandı ve butonlar için ipucu eklendi.":"The Today card was moved to the top, summary figures were made smaller, block actions were grouped into the ⋯ menu and button hints were added.",
   "Son sayfanın hatırlanması":"Remembering the last page","Site kapatılıp yeniden açıldığında en son açık olan sayfa, kurul ve sekmeyle devam edilir.":"When the site is closed and reopened, it continues from the last open page, block and tab.",
@@ -1391,7 +1395,7 @@ const UPDATE_LOG = [
     ["DEĞİŞİKLİK","Gelecek derslere işaretleme onayı","Henüz yapılmamış bir derse devamsızlık veya katılım işaretlenirken onay istenir."],
     ["YENİ","Örnek kurulla deneme","Giriş ekranından kayıt olmadan, örnek verilerle doldurulmuş bir kurul açılabilir."]]},
   { ver:"v1.2.5", date:"2026-12-01", items:[
-    ["YENİ","Yenilenen ana sayfa","Ana sayfaya önümüzdeki 7 günün ders ve çalışma programı eklendi; “Kaldığın yerden devam et” kartı ilerleme bilgileriyle öne çıkarıldı."],
+    ["YENİ","Yenilenen ana sayfa","Ana sayfaya sonraki 7 günün ders saatleri, hocaları ve çalışma programı eklendi; “Kaldığın yerden devam et” kartı ilerleme bilgileriyle öne çıkarıldı."],
     ["DEĞİŞİKLİK","Kolay kurul ekleme","Kurul ekleme üç seçeneğe indirildi (Hazır kurullar, Kitapçıktan oluştur, Elle gir); bulunamayan kurullar için yöneticilere istek gönderilebilir."],
     ["DEĞİŞİKLİK","Kurul sayfası düzeni","Bugün kartı en üste alındı, özet bilgiler küçültüldü, kurul işlemleri ⋯ menüsüne toplandı ve butonlar için ipucu eklendi."]]},
   { ver:"v1.2.4", date:"2026-11-26", items:[
@@ -2028,19 +2032,22 @@ function renderHomeWeek(){
   if(!f){ el.style.display="none"; return; }
   const keep=state; let c=null; try{ state=f; c=compute(); } catch(e){} finally{ state=keep; }
   const S=f.sessions||[], days=c&&c.sim?c.sim.days:[];
-  const cols=[...Array(7)].map((_,i)=>{ const d=todayStart(); d.setDate(d.getDate()+i); const iso=toISO(d);
+  // bugün "Bugünün özeti"nde var → yarından başlayıp 7 gün
+  const cols=[...Array(7)].map((_,k)=>{ const i=k+1; const d=todayStart(); d.setDate(d.getDate()+i); const iso=toISO(d);
     const ses=S.filter(r=>r.date===iso).sort((a,b)=>(a.time||"").localeCompare(b.time||""));
-    const crs=[]; ses.forEach(r=>{ const n=shortCourse(r.course); const x=crs.find(y=>y.n===n); if(x) x.h++; else crs.push({n, h:1, t:(r.time||"").split("-")[0]}); });
+    const crs=[]; ses.forEach(r=>{ const n=shortCourse(r.course), [a,b]=(r.time||"").split("-"); const p=crs[crs.length-1];
+      if(p && p.n===n && (p.teacher||"")===(r.teacher||"") && p.topic===(r.topic||"")){ p.end=b||p.end; p.h++; }
+      else crs.push({n, h:1, start:a||"", end:b||"", teacher:r.teacher||"", topic:r.topic||""}); });
     const st=(days[i]&&days[i].items)||[]; const sh=st.reduce((a,x)=>a+x.h,0);
     const exam = f.examDate===iso;
     return {d, iso, crs, st, sh, exam, i}; });
   if(!cols.some(x=>x.crs.length||x.st.length||x.exam)){ el.style.display="none"; return; }
   el.style.display="";
-  el.innerHTML=`<div class="ts-h"><div><div class="lbl">🗓️ Haftalık program</div><b>${esc(f.name)}</b> <span class="muted">· önümüzdeki 7 gün</span></div><button class="ghost" data-goto-prog="${f.id}">Tüm program →</button></div>
-    <div class="hw">${cols.map(x=>`<button class="hw-day ${x.i===0?"today":""} ${x.exam?"exam":""}" data-goto-prog="${f.id}">
-      <span class="hw-d"><b>${x.i===0?"Bugün":x.i===1?"Yarın":x.d.toLocaleDateString(LOC(),{weekday:"short"})}</b><small>${x.d.toLocaleDateString(LOC(),{day:"numeric",month:"short"})}</small></span>
+  el.innerHTML=`<div class="ts-h"><div><div class="lbl">🗓️ Haftalık program</div><b>${esc(f.name)}</b> <span class="muted">· yarından itibaren 7 gün</span></div><button class="ghost" data-goto-prog="${f.id}">Tüm program →</button></div>
+    <div class="hw">${cols.map(x=>`<button class="hw-day ${x.i===1?"tom":""} ${x.exam?"exam":""}" data-goto-prog="${f.id}">
+      <span class="hw-d"><b>${x.i===1?"Yarın":x.d.toLocaleDateString(LOC(),{weekday:"long"})}</b><small>${x.d.toLocaleDateString(LOC(),{day:"numeric",month:"short"})}</small></span>
       ${x.exam?`<span class="hw-exam">🎯 Sınav</span>`:""}
-      ${x.crs.length?`<span class="hw-sec">🏫 ${x.crs.map(y=>`<i style="--h:${hueByName(y.n)}">${esc(y.n)}${y.h>1?` <small>${y.h}s</small>`:""}</i>`).join("")}</span>`:(x.exam?"":`<span class="hw-sec muted">🏫 ders yok</span>`)}
+      ${x.crs.length?`<span class="hw-ls">${x.crs.map(y=>`<span class="hw-l" style="--h:${hueByName(y.n)}"><span class="hw-t">${esc(y.start)}${y.end?`–${esc(y.end)}`:""}</span><b>${esc(y.n)}</b>${y.teacher?`<small>👤 ${esc(y.teacher)}</small>`:""}</span>`).join("")}</span>`:(x.exam?"":`<span class="hw-sec muted">🏫 ders yok</span>`)}
       ${x.sh?`<span class="hw-st">📚 <b>${fmtH(x.sh)}</b> ${esc(x.st.slice(0,2).map(y=>y.topic?y.topic.name:y.name).join(", "))}${x.st.length>2?" …":""}</span>`:""}
     </button>`).join("")}</div>`;
 }
