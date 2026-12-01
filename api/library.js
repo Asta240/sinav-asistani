@@ -25,6 +25,11 @@ module.exports = async (req, res) => {
         return send(res, 200, JSON.parse(raw));
       }
       const meCode = q.me ? cleanCode(q.me) : "";
+      if (q.requests) {   // kurul istekleri (yönetici)
+        if (!isAdmin(meCode)) return send(res, 403, { error: "Sadece yönetici." });
+        const list = (await redis("LRANGE", "lib:req", 0, 199)) || [];
+        return send(res, 200, { items: list.map(x => { try { return JSON.parse(x); } catch (e) { return null; } }).filter(Boolean) });
+      }
       if (q.bans) {
         if (!isAdmin(meCode)) return send(res, 403, { error: "Sadece yönetici." });
         const h = await redis("HGETALL", BANS) || [];
@@ -35,6 +40,25 @@ module.exports = async (req, res) => {
       const me = meCode ? owner(meCode) : null;
       const items = (await redis("LRANGE", LIST, 0, MAX_ITEMS - 1) || []).map(x => JSON.parse(x));
       return send(res, 200, { admin: isAdmin(meCode), items: items.map(({ by, ip, ...it }) => ({ ...it, mine: !!me && by === me })) });
+    }
+    if (req.method === "POST" && b.action === "request") {   // "Kurulunu bulamadın mı?" isteği
+      const code = cleanCode(b.code);
+      if (!CODE_RE.test(code) || !(await redis("GET", `u:${code}`))) return send(res, 403, { error: "İstek göndermek için giriş yapmış olmalısın." });
+      if (await overLimit(`rl:libreq:${ipOf(req)}:${today()}`, 5, 86400)) return send(res, 429, { error: "Bugün çok fazla istek gönderdin." });
+      const kurul = clip(String(b.kurul || "").trim(), 120), note = clip(String(b.note || "").trim(), 400);
+      if (!kurul) return send(res, 400, { error: "Hangi kurulu aradığını yaz." });
+      const name = (await redis("GET", `nameof:${owner(code)}`)) || "";
+      const id = Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+      await redis("LPUSH", "lib:req", JSON.stringify({ id, kurul, note, name, at: Date.now() }));
+      await redis("LTRIM", "lib:req", 0, 199);
+      return send(res, 200, { ok: true });
+    }
+    if (req.method === "POST" && b.action === "reqdone") {   // yönetici isteği listeden kaldırır
+      if (!isAdmin(cleanCode(b.code))) return send(res, 403, { error: "Sadece yönetici." });
+      const list = (await redis("LRANGE", "lib:req", 0, 199)) || [];
+      const hit = list.find(x => { try { return JSON.parse(x).id === b.id; } catch (e) { return false; } });
+      if (hit) await redis("LREM", "lib:req", 1, hit);
+      return send(res, 200, { ok: true });
     }
     if (req.method === "POST" && b.action === "unban") {
       if (!isAdmin(cleanCode(b.code))) return send(res, 403, { error: "Sadece yönetici." });

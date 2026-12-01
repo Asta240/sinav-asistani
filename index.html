@@ -589,6 +589,65 @@
 .kg-n{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font-weight:700;font-size:13px}
 .lib-miss{margin-top:14px;padding:14px;border:1px dashed var(--accent);border-radius:12px}
 .lib-miss p{margin:4px 0 10px}
+
+#welcome{align-items:flex-start;overflow-y:auto;padding-top:76px;padding-bottom:24px}
+#welcome .modal{margin:0 auto}
+/* ---- v1.2.5 kullanım kolaylığı ---- */
+.w-tag{margin:-4px 0 14px;color:var(--muted);font-size:14.5px;line-height:1.45}
+.w-guest{display:grid;grid-template-columns:1fr 1fr;gap:8px}.w-guest p{grid-column:1/-1}
+.w-guest button{padding:10px 8px;font-size:13.5px}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+.choice{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;padding:18px;border-radius:16px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;min-height:150px;transition:transform .15s,border-color .15s}
+.choice:hover{transform:translateY(-2px);border-color:var(--accent)}
+.choice .ci{font-size:28px;line-height:1}
+.choice b{font-size:17px}
+.choice small{color:var(--muted);font-size:13.5px;line-height:1.4;font-weight:500}
+.choice em{font-style:normal;font-size:12.5px;color:var(--accent);margin-top:auto}
+.choice.c-lib{border-color:var(--accent);background:var(--accent-soft)}
+.choice-code{display:block;margin:12px auto 0;font-size:13.5px}
+.first-k h2{margin:0 0 4px}.first-k p{margin:0 0 14px}
+.continue{display:grid;grid-template-columns:minmax(0,1fr);justify-content:stretch;align-items:stretch;gap:12px;position:relative;overflow:hidden;padding:20px 22px;border:0;border-radius:20px;color:#fff;
+  background:radial-gradient(120% 140% at 100% 0%,rgba(255,255,255,.18),transparent 55%),linear-gradient(135deg,var(--accent),#a855f7);box-shadow:0 18px 40px -22px var(--accent)}
+.continue .lbl{color:rgba(255,255,255,.85);font-size:12.5px;font-weight:700}
+.continue .nm{display:block;font-size:clamp(22px,5vw,30px);line-height:1.1;margin-top:2px}
+.cont-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(66px,1fr));gap:8px}
+.cont-stats>div{background:rgba(255,255,255,.16);border-radius:12px;padding:8px 10px;display:flex;flex-direction:column}
+@media(max-width:600px){.cont-stats b{font-size:17px}.cont-stats span{font-size:11px}}
+.cont-stats b{font-size:20px;line-height:1.1}.cont-stats span{font-size:12px;opacity:.85}
+.cont-bar{height:8px;border-radius:99px;background:rgba(255,255,255,.22);overflow:hidden}.cont-bar i{display:block;height:100%;background:#fff;border-radius:99px}
+.cont-go{justify-self:start;background:#fff;color:#1d1f33;font-weight:800;font-size:16px;padding:12px 22px;border-radius:12px;border:0}
+@media(max-width:600px){.cont-go{justify-self:stretch}}
+.hw-card{margin-bottom:16px}
+.hw{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 2px 4px;margin-top:4px}
+.hw-day{flex:0 0 150px;scroll-snap-align:start;display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--bg);color:var(--ink);cursor:pointer;min-height:130px}
+.hw-day.today{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.hw-day.exam{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 10%,var(--bg))}
+.hw-d b{display:block;font-size:15px;text-transform:capitalize}.hw-d small{color:var(--muted);font-size:12px}
+.hw-sec{display:flex;flex-wrap:wrap;gap:4px;font-size:12.5px}
+.hw-sec i{font-style:normal;padding:2px 7px;border-radius:99px;background:hsl(var(--h) 70% 55% / .18);border:1px solid hsl(var(--h) 70% 55% / .45)}
+.hw-sec i small{opacity:.7}
+.hw-st{font-size:12.5px;color:var(--muted);line-height:1.35}.hw-st b{color:var(--ink)}
+.hw-exam{font-weight:800;color:var(--bad);font-size:13px}
+#kurulView .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+#kurulView .stats .stat{padding:12px 14px}
+#kurulView .stats .stat .v{font-size:22px;margin-top:2px}
+#kurulView .stats .stat .k{font-size:11px}
+#kurulView .stats .stat .d{font-size:12px}
+@media(max-width:600px){#kurulView .stats .stat{padding:10px}#kurulView .stats .stat .v{font-size:18px}#kurulView .stats .stat .d{display:none}#kurulView .stats .stat .bar{margin-top:6px}}
+.folder-tools{position:relative}
+#folders .folder-tools{width:auto!important;margin-left:auto!important;flex:none}
+#folders .kurul-title{flex:1 1 0!important}
+.more-btn{font-size:20px;line-height:1;padding:4px 14px!important;min-height:40px}
+.fmenu{position:absolute;right:0;top:calc(100% + 6px);z-index:40;display:flex;flex-direction:column;min-width:220px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 16px 36px -14px rgba(0,0,0,.45)}
+.fmenu button{background:none;color:var(--ink);border:0;text-align:left;padding:11px 12px;border-radius:10px;font-size:14.5px;font-weight:600}
+.fmenu button:hover{background:var(--accent-soft)}
+.fmenu button.danger{color:var(--bad)}
+@media(max-width:600px){.fmenu{left:0;right:auto}}
+.tip-box{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:0 18px 6px;padding:10px 14px;border-radius:12px;background:var(--accent-soft);border:1px solid var(--accent);font-size:13.5px}
+.tip-box span{display:block;color:var(--muted);margin-top:2px}
+.tb{font-style:normal;display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:12px;font-weight:800}
+.att-ask{border:1px solid var(--warn,#f59e0b);background:color-mix(in srgb,#f59e0b 12%,transparent);border-radius:12px;padding:12px 14px;margin:0 0 12px;font-size:14px}
+.att-ask b{display:block}.att-ask span{color:var(--muted);font-size:13px}
 </style>
 </head>
 <body>
@@ -604,6 +663,16 @@
   <!-- ===== ANA SAYFA ===== -->
   <div id="homeView">
   <section class="hero-quote" id="heroQuote"></section>
+  <section class="card first-k" id="homeEmpty" style="display:none">
+    <h2>🎯 İlk kurulunu ekle</h2><p class="muted">Çalışma planın kurulundan çıkar. Nasıl eklemek istersin?</p>
+    <div data-choices="home"></div>
+  </section>
+  <section class="continue" id="homeContinue" style="display:none"></section>
+  <section class="card today-sum" id="homeToday" style="display:none"></section>
+  <section class="card hw-card" id="homeWeek" style="display:none"></section>
+
+  <section class="card stats-card" id="homeStats" style="display:none"></section>
+  <section class="card badges-card" id="homeBadges" style="display:none"></section>
   <section class="acct" id="accountCard">
     <div id="accountBody"></div>
     <div class="row" id="accountBtns">
@@ -611,15 +680,7 @@
       <button class="ghost" id="deviceBtn">Kodum <b id="codeLabel"></b><span id="dirtyDot" class="dirty" style="display:none" title="Son koddan beri değişiklik var"></span></button>
     </div>
   </section>
-
-  <section class="continue" id="homeContinue" style="display:none"></section>
-  <section class="card today-sum" id="homeToday" style="display:none"></section>
-  <section class="card stats-card" id="homeStats" style="display:none"></section>
-  <section class="card badges-card" id="homeBadges" style="display:none"></section>
   <button class="faq-link" data-gofaq="1"><span><b>Nasıl kullanılır?</b><small>Sık sorulan sorular</small></span><span>→</span></button>
-  <section class="card" id="homeEmpty" style="display:none">
-    <div class="row" style="justify-content:space-between"><div><h2 style="margin:0">Henüz kurulun yok</h2><p class="muted" style="margin:4px 0 0">Kurul kitapçığından ya da hazır kurullardan başla.</p></div><button data-goadd="1">Kurul ekle →</button></div>
-  </section>
   </div>
 
   <!-- ===== AYARLAR SAYFASI ===== -->
@@ -648,7 +709,7 @@
 
   <!-- ===== KURUL EKLE SAYFASI ===== -->
   <div id="addView" style="display:none">
-  <div class="page-h"><h2>Kurul ekle</h2><p class="muted">Hazır kurullardan seç, PDF'ten ayıkla ya da bir kurul kodu yapıştır.</p></div>
+  <div class="page-h"><h2>Kurul ekle</h2><p class="muted">Üç yoldan birini seç. Önce hazır kurullara bakmanı öneririz.</p></div>
   <!-- İÇE AKTAR -->
   <section class="card import" id="importCard" style="display:none">
     <div class="row" style="justify-content:space-between">
@@ -667,18 +728,10 @@
     </div>
   </section>
 
-  <!-- ASIL SİTE: PDF Ayırıcı'dan kod ile doldurma -->
+  <!-- ASIL SİTE: 3 yol (Hazır kurullar / Kitapçıktan / Elle) -->
   <section class="card import" id="saCard" style="display:none">
-    <div class="row" style="justify-content:space-between;gap:12px">
-      <div><h2>📄 Kurulunu ekle</h2>
-        <p class="muted" style="margin:4px 0 0">Önce <b>📚 Hazır kurullar</b>'a bak — biri ayıklayıp paylaştıysa tek tıkla eklersin. Yoksa: <b>PDF Ayırıcı</b>'da kitapçığı yükle → kodu "Kurul kodu ekle" ile yapıştır → <b>🌍 Kütüphaneye paylaş</b> ile herkese aç. Kurulun zaten varsa ilerlemen korunarak güncellenir.</p></div>
-      <div class="add-prev" id="addPrev">
-        <div class="ap"><b>📚 Hazır kurullar</b><span id="apLib">Yükleniyor…</span></div>
-        <div class="ap"><b>📥 Kurul kodu</b><span><code>KRL1.eJy…</code> → yapıştır, kurulun ders, konu ve programıyla gelir</span></div>
-        <div class="ap"><b>📄 PDF Ayırıcı</b><span>Kitapçık PDF'i → Claude okur → sana kurul kodu verir</span></div>
-      </div>
-      <div class="row"><button id="saLibBtn">📚 Hazır kurullar</button><button class="btn-code" id="saCodeBtn">📥 Kurul kodu ekle</button><a class="btn-pdf" id="addAyirici" target="_blank" rel="noopener" style="display:none">📄 PDF Ayırıcı ↗</a></div>
-    </div>
+    <div data-choices="add"></div>
+    <p class="muted" style="margin:12px 0 0;font-size:13px">Kurulun zaten ekliyse aynı kurulu tekrar eklemek ilerlemeni silmez, sadece günceller.</p>
   </section>
   </div>
 
@@ -713,6 +766,8 @@
   </div>
 
   <div class="tabpane" data-pane="today">
+  <section class="card today-hero" id="todayHero" style="display:none"></section>
+  <div id="verdict"></div>
   <!-- ÖZET -->
   <section class="grid stats">
     <div class="card stat count"><div class="k">Kalan süre</div><div class="v" id="sDays">–</div><div class="d" id="sDaysD">Sınav tarihini gir</div></div>
@@ -721,8 +776,6 @@
   </section>
 
   <section class="card cd-card count" id="cdCard" style="display:none"></section>
-  <div id="verdict"></div>
-  <section class="card today-hero" id="todayHero" style="display:none"></section>
   </div>
 
   <div class="tabpane" data-pane="program" style="display:none">
@@ -808,6 +861,38 @@ const $ = id => document.getElementById(id);
 // ===== İngilizce sözlük (TR → EN). Anahtar: ekranda görünen metin (boşluklar sadeleştirilmiş).
 // {#} = sayı, {*} = herhangi bir metin. Yeni Türkçe metin eklersen buraya İngilizcesini de ekle.
 const EN = {
+  "Kurulunu ekle, sınava kadar":"Add your block and we'll tell you","her gün ne çalışacağını":"what to study every day","söyleyelim.":"until the exam.",
+  "🎬 Örnek kurulla dene":"🎬 Try with a sample block","Örnek kurul":"Sample block",
+  "🎯 İlk kurulunu ekle":"🎯 Add your first block","Çalışma planın kurulundan çıkar. Nasıl eklemek istersin?":"Your study plan is built from your block. How would you like to add it?",
+  "Hazır kurullar":"Ready-made blocks","Sınıfından biri paylaştıysa tek tıkla ekle. Önce buraya bak.":"If a classmate shared it, add it in one tap. Look here first.",
+  "Kitapçıktan oluştur":"Create from booklet","Kurul kitapçığının PDF'ini yükle, yapay zeka dersleri ve konuları çıkarsın.":"Upload the block booklet PDF and AI extracts the courses and topics.",
+  "Elle gir":"Enter manually","Sınav tarihini, dersleri ve konuları kendin yaz.":"Type the exam date, courses and topics yourself.",
+  "Elinde kurul kodu (KRL1…) mı var? Buraya yapıştır →":"Have a block code (KRL1…)? Paste it here →",
+  "Üç yoldan birini seç. Önce hazır kurullara bakmanı öneririz.":"Pick one of three ways. We recommend checking ready-made blocks first.",
+  "Kurulun zaten ekliyse aynı kurulu tekrar eklemek ilerlemeni silmez, sadece günceller.":"If your block is already added, adding it again won't erase your progress — it just updates it.",
+  "{#} kurul hazır · en yeni: {*}":"{#} blocks ready · newest: {*}","Henüz paylaşılan yok":"Nothing shared yet",
+  "📮 Bize yaz, ekleyelim":"📮 Tell us, we'll add it","📮 Kurulunu biz ekleyelim":"📮 Let us add your block",
+  "Hangi kurulu aradığını yaz; kitapçığı okutup hazır kurullara ekleyelim. Eklenince listede görürsün.":"Tell us which block you're looking for; we'll read the booklet and add it to the ready-made blocks. You'll see it in the list once added.",
+  "Hangi kurul?":"Which block?","Not (isteğe bağlı)":"Note (optional)","Gönder":"Send","Hangi kurulu aradığını yaz.":"Write which block you're looking for.",
+  "✓ İsteğin iletildi":"✓ Request sent","Kurulun eklenince hazır kurullarda görünecek":"Your block will appear in ready-made blocks once it's added","Gönderilemedi.":"Couldn't send.",
+  "İstek göndermek için giriş yapmış olmalısın.":"You need to be signed in to send a request.","Bugün çok fazla istek gönderdin.":"You've sent too many requests today.",
+  "📮 Kurul istekleri":"📮 Block requests","Hazır kurullarda bulamayanların istekleri. Ekleyince ✓ ile listeden kaldır.":"Requests from people who couldn't find their block. Remove with ✓ once added.","İstek yok.":"No requests.","Yüklenemedi.":"Couldn't load.","misafir":"guest","Eklendi, listeden kaldır":"Added, remove from list",
+  "▶ Kaldığın yerden devam et":"▶ Continue where you left off","gün kaldı":"days left","ilerleme":"progress","konu bitti":"topics done","kalan iş":"work left",
+  "🗓️ Haftalık program":"🗓️ Weekly schedule","· önümüzdeki 7 gün":"· next 7 days","Tüm program →":"Full schedule →","Bugün":"Today","Yarın":"Tomorrow","🎯 Sınav":"🎯 Exam","🏫 ders yok":"🏫 no classes",
+  "Sınav tarihini gir →":"Enter the exam date →","📚 Hazır kurul / kitapçık":"📚 Ready-made / booklet","✏️ Elle hazırla →":"✏️ Set up manually →",
+  "Kurul işlemleri":"Block actions","🌍 Kütüphaneden kaldır":"🌍 Remove from library","📥 Kod ile güncelle":"📥 Update with code","✏️ Adını değiştir":"✏️ Rename","📤 Arşivden çıkar":"📤 Unarchive","🗄️ Arşivle":"🗄️ Archive","🗑️ Kurulu sil":"🗑️ Delete block",
+  "💡 Butonlar ne işe yarar?":"💡 What do the buttons do?","çalıştım (bitti) ·":"studied (done) ·","25 dk odak sayacı ·":"25-min focus timer ·","başka konu ver":"give another topic","okulda: derse katıldım / gelmedim":"at school: attended / missed","Anladım":"Got it",
+  "📋 Bugünün dersleri bitti":"📋 Today's classes are over","Yarına geçmeden yoklamanı gir: hangi derslere katıldın? Aşağıdan tek tek ✓ / ✗ işaretle.":"Before moving to tomorrow, enter your attendance: which classes did you attend? Mark each with ✓ / ✗ below.",
+  "✓ Hepsine katıldım":"✓ I attended all","✓ Yoklama kaydedildi":"✓ Attendance saved","Yarının dersleri gösteriliyor":"Showing tomorrow's classes",
+  "Gelecekteki derse devamsızlık eklensin mi?":"Add an absence for a future class?","Henüz yapılmamış ders katıldım olarak işaretlensin mi?":"Mark a class that hasn't happened yet as attended?","Evet, işaretle":"Yes, mark it",
+  "Bu ders henüz yapılmadı ({*}). Gelmeyeceğini biliyorsan devamsızlığına şimdiden eklenir.":"This class hasn't happened yet ({*}). If you know you won't attend, it's added to your absences now.",
+  "Bu ders henüz yapılmadı ({*}). Dersten sonra işaretlemen daha doğru olur.":"This class hasn't happened yet ({*}). It's better to mark it after the class.",
+  "Yoklama hatırlatması":"Attendance reminder","Günün dersleri bittiğinde, sonraki günün programına geçilmeden önce o günün yoklamasının girilmesi istenir.":"When the day's classes end, you're asked to enter that day's attendance before moving to the next day's schedule.",
+  "Gelecek derslere işaretleme onayı":"Confirmation for future classes","Henüz yapılmamış bir derse devamsızlık veya katılım işaretlenirken onay istenir.":"Confirmation is requested when marking absence or attendance for a class that hasn't happened yet.",
+  "Örnek kurulla deneme":"Try with a sample block","Giriş ekranından kayıt olmadan, örnek verilerle doldurulmuş bir kurul açılabilir.":"From the sign-in screen, a block filled with sample data can be opened without signing up.",
+  "Yenilenen ana sayfa":"Redesigned home page","Ana sayfaya önümüzdeki 7 günün ders ve çalışma programı eklendi; “Kaldığın yerden devam et” kartı ilerleme bilgileriyle öne çıkarıldı.":"The next 7 days of classes and study plan were added to the home page; the “Continue where you left off” card was highlighted with progress information.",
+  "Kolay kurul ekleme":"Easier block adding","Kurul ekleme üç seçeneğe indirildi (Hazır kurullar, Kitapçıktan oluştur, Elle gir); bulunamayan kurullar için yöneticilere istek gönderilebilir.":"Adding a block was reduced to three options (Ready-made, From booklet, Manual); requests can be sent to admins for blocks that can't be found.",
+  "Kurul sayfası düzeni":"Block page layout","Bugün kartı en üste alındı, özet bilgiler küçültüldü, kurul işlemleri ⋯ menüsüne toplandı ve butonlar için ipucu eklendi.":"The Today card was moved to the top, summary figures were made smaller, block actions were grouped into the ⋯ menu and button hints were added.",
   "Son sayfanın hatırlanması":"Remembering the last page","Site kapatılıp yeniden açıldığında en son açık olan sayfa, kurul ve sekmeyle devam edilir.":"When the site is closed and reopened, it continues from the last open page, block and tab.",
   "👤 Misafir olarak devam et":"👤 Continue as guest","Kayıt olmadan dene. Verilerin sadece bu cihazda kalır; istediğin zaman hesap oluşturabilirsin.":"Try it without signing up. Your data stays only on this device; you can create an account any time.",
   "Hazırlanıyor…":"Preparing…","Şu an misafir girişi yapılamadı, biraz sonra tekrar dene.":"Guest sign-in isn't possible right now, try again later.",
@@ -1302,6 +1387,14 @@ document.addEventListener("click", e=>{ const u=e.target.closest("#verFoot"); if
 // KURALLAR: yeni sürüm EN ÜSTE eklenir · bir sürümde en fazla 3 madde (4. madde yeni yama sürümü açar: v1.0.1, v1.0.2…)
 // Kullanıcı görmediği sürümü açılışta bir kez görür; "Anladım" deyince root.settings.seenVer kaydedilir (cihazlar arası).
 const UPDATE_LOG = [
+  { ver:"v1.2.6", date:"2026-12-01", items:[
+    ["YENİ","Yoklama hatırlatması","Günün dersleri bittiğinde, sonraki günün programına geçilmeden önce o günün yoklamasının girilmesi istenir."],
+    ["DEĞİŞİKLİK","Gelecek derslere işaretleme onayı","Henüz yapılmamış bir derse devamsızlık veya katılım işaretlenirken onay istenir."],
+    ["YENİ","Örnek kurulla deneme","Giriş ekranından kayıt olmadan, örnek verilerle doldurulmuş bir kurul açılabilir."]]},
+  { ver:"v1.2.5", date:"2026-12-01", items:[
+    ["YENİ","Yenilenen ana sayfa","Ana sayfaya önümüzdeki 7 günün ders ve çalışma programı eklendi; “Kaldığın yerden devam et” kartı ilerleme bilgileriyle öne çıkarıldı."],
+    ["DEĞİŞİKLİK","Kolay kurul ekleme","Kurul ekleme üç seçeneğe indirildi (Hazır kurullar, Kitapçıktan oluştur, Elle gir); bulunamayan kurullar için yöneticilere istek gönderilebilir."],
+    ["DEĞİŞİKLİK","Kurul sayfası düzeni","Bugün kartı en üste alındı, özet bilgiler küçültüldü, kurul işlemleri ⋯ menüsüne toplandı ve butonlar için ipucu eklendi."]]},
   { ver:"v1.2.4", date:"2026-11-26", items:[
     ["DEĞİŞİKLİK","Son sayfanın hatırlanması","Site kapatılıp yeniden açıldığında en son açık olan sayfa, kurul ve sekmeyle devam edilir."]]},
   { ver:"v1.2.3", date:"2026-11-25", items:[
@@ -1929,6 +2022,31 @@ function renderTodaySum(){
     </div>`;
 }
 const courseOfF = (f,t) => (f.courses.find(c=>c.id===t.courseId)||{}).name || "";
+// 📅 Bu hafta: önümüzdeki 7 gün — okuldaki dersler + planlanan çalışma
+function renderHomeWeek(){
+  const el=$("homeWeek"); if(!el) return;
+  const f = root.folders.find(x=>x.id===root.activeId && x.courses.length && !x.archived) || sortedFolders().find(x=>x.courses.length && !x.archived);
+  if(!f){ el.style.display="none"; return; }
+  const keep=state; let c=null; try{ state=f; c=compute(); } catch(e){} finally{ state=keep; }
+  const S=f.sessions||[], days=c&&c.sim?c.sim.days:[];
+  const cols=[...Array(7)].map((_,i)=>{ const d=todayStart(); d.setDate(d.getDate()+i); const iso=toISO(d);
+    const ses=S.filter(r=>r.date===iso).sort((a,b)=>(a.time||"").localeCompare(b.time||""));
+    const crs=[]; ses.forEach(r=>{ const n=shortCourse(r.course); const x=crs.find(y=>y.n===n); if(x) x.h++; else crs.push({n, h:1, t:(r.time||"").split("-")[0]}); });
+    const st=(days[i]&&days[i].items)||[]; const sh=st.reduce((a,x)=>a+x.h,0);
+    const exam = f.examDate===iso;
+    return {d, iso, crs, st, sh, exam, i}; });
+  if(!cols.some(x=>x.crs.length||x.st.length||x.exam)){ el.style.display="none"; return; }
+  el.style.display="";
+  el.innerHTML=`<div class="ts-h"><div><div class="lbl">🗓️ Haftalık program</div><b>${esc(f.name)}</b> <span class="muted">· önümüzdeki 7 gün</span></div><button class="ghost" data-goto-prog="${f.id}">Tüm program →</button></div>
+    <div class="hw">${cols.map(x=>`<button class="hw-day ${x.i===0?"today":""} ${x.exam?"exam":""}" data-goto-prog="${f.id}">
+      <span class="hw-d"><b>${x.i===0?"Bugün":x.i===1?"Yarın":x.d.toLocaleDateString(LOC(),{weekday:"short"})}</b><small>${x.d.toLocaleDateString(LOC(),{day:"numeric",month:"short"})}</small></span>
+      ${x.exam?`<span class="hw-exam">🎯 Sınav</span>`:""}
+      ${x.crs.length?`<span class="hw-sec">🏫 ${x.crs.map(y=>`<i style="--h:${hueByName(y.n)}">${esc(y.n)}${y.h>1?` <small>${y.h}s</small>`:""}</i>`).join("")}</span>`:(x.exam?"":`<span class="hw-sec muted">🏫 ders yok</span>`)}
+      ${x.sh?`<span class="hw-st">📚 <b>${fmtH(x.sh)}</b> ${esc(x.st.slice(0,2).map(y=>y.topic?y.topic.name:y.name).join(", "))}${x.st.length>2?" …":""}</span>`:""}
+    </button>`).join("")}</div>`;
+}
+document.addEventListener("click", e=>{ const b=e.target.closest("#sDaysD [data-fsetup]"); if(b) setupWizard(); });
+document.addEventListener("click", e=>{ const b=e.target.closest("[data-goto-prog]"); if(!b) return; switchTo(b.dataset.gotoProg); showTab("program"); });
 document.addEventListener("click", e=>{ const b=e.target.closest("[data-goto-today]"); if(!b) return; switchTo(b.dataset.gotoToday); showTab("today"); });
 // ---- 🏆 Rozetler: verilerden hesaplanır; bir kez kazanılan rozet kalır (root.badges = {id: tarih})
 const BADGES = [
@@ -2026,18 +2144,25 @@ function renderHome(){
   $("accountBody").innerHTML = body;
   $("acctExtra").innerHTML = btns;
   $("deviceBtn").style.display = (SA || claudeMode) ? "none" : "";
-  $("homeEmpty").style.display = root.folders.some(f=>f.courses.length) ? "none" : "";
-  renderTodaySum(); renderStats(); renderBadges();
+  $("homeEmpty").style.display = root.folders.some(f=>f.courses.length) ? "none" : ""; renderChoices();
+  renderTodaySum(); renderHomeWeek(); renderStats(); renderBadges();
   // kaldığın yerden devam: en son açılan kurul
   const last = root.folders.find(f=>f.id===root.activeId && f.courses.length) || sortedFolders().find(f=>f.courses.length && !f.archived);
   const hc=$("homeContinue");
   if(last){
     const days = last.examDate ? dayDiffOf(last.examDate) : null;
     const tot = last.topics.length, dn = last.topics.filter(t=>t.done>=100).length;
+    const keep=state; let pct=0, left=0; try{ state=last; const H=last.topics.reduce((a,t)=>a+topicHours(t),0); pct=H?Math.round(last.topics.reduce((a,t)=>a+topicHours(t)*t.done,0)/H):0; left=last.topics.reduce((a,t)=>a+remHours(t),0); } catch(e){} finally{ state=keep; }
     hc.style.display="";
-    hc.innerHTML = `<div><div class="lbl">Kaldığın yerden devam et</div><b class="nm">${esc(last.name)}</b>
-      <div class="muted" style="font-size:13px">${tot?`${dn}/${tot} konu bitti`:""}${days!=null && days>=0?`<span class="count"> · sınava ${days} gün</span>`:""}</div></div>
-      <button data-continue="${last.id}">Devam et →</button>`;
+    hc.innerHTML = `<div class="cont-top"><div class="lbl">▶ Kaldığın yerden devam et</div><b class="nm">${esc(last.name)}</b></div>
+      <div class="cont-stats">
+        ${days!=null && days>=0?`<div class="count"><b>${days}</b><span>gün kaldı</span></div>`:""}
+        <div><b>%${pct}</b><span>ilerleme</span></div>
+        ${tot?`<div><b>${dn}/${tot}</b><span>konu bitti</span></div>`:""}
+        ${left?`<div><b>${fmtH(left)}</b><span>kalan iş</span></div>`:""}
+      </div>
+      <div class="cont-bar"><i style="width:${pct}%"></i></div>
+      <button class="cont-go" data-continue="${last.id}">Devam et →</button>`;
   } else hc.style.display="none";
   if($("hCopy")) $("hCopy").onclick = async ()=>{ try{ await navigator.clipboard.writeText(CUR); $("hSt").textContent="Kopyalandı ✓"; }catch(e){ $("hSt").textContent=CUR; } };
   if($("hSwitch")) $("hSwitch").onclick = openSwitchAccount;
@@ -2207,7 +2332,7 @@ const setupSteps = f => [
   {k:"course",t:"İlk dersini ekle",     done: f.courses.length>0},
   {k:"topics",t:"Konularını ekle",      done: f.topics.some(t=>!isPlaceholder(t))}
 ];
-const setupMissing = f => f.manual && setupSteps(f).some(x=>!x.done);
+const setupMissing = f => (f.manual || f.isDefault) && setupSteps(f).some(x=>!x.done);
 function setupWizard(){
   const f=state; let i=Math.max(0, setupSteps(f).findIndex(x=>!x.done)); if(i<0) return;
   const el=document.createElement("div"); el.className="modal-bg"; el.style.zIndex=80; document.body.append(el);
@@ -2257,16 +2382,18 @@ function newKurulDialog(){
   el.onclick=e=>{ if(e.target===el) return done("0"); const b=e.target.closest("[data-nk]"); if(b) done(b.dataset.nk); };
   inp.onkeydown=e=>{ if(e.key==="Enter") done("1"); if(e.key==="Escape") done("0"); };
 }
+let fMenu=false;
+document.addEventListener("click", e=>{ if(!fMenu || e.target.closest("[data-fmore]")) return; fMenu=false; if(view==="kurul") renderFolders(); });
+document.addEventListener("click", e=>{ if(!e.target.closest("[data-fmore]")) return; fMenu=!fMenu; renderFolders(); });
 function renderFolders(){
   $("demoBtn").style.display = (state.isDefault || (state.name==="1. Kurul" && !state.courses.length)) ? "" : "none";
   const d = state.examDate ? new Date(state.examDate+"T00:00:00").toLocaleDateString(LOC(),{day:"numeric",month:"long"}) : "";
   const title = folderForm ? `<form class="folder-form" id="folderForm"><input id="fName" placeholder="${folderForm==="new"?"Yeni kurul adı, ör. Dönem 2 – 3. Kurul":""}" value="${folderForm==="rename"?esc(state.name):""}" required><button type="submit">${folderForm==="rename"?"Kaydet":"Kurulu oluştur"}</button><button type="button" class="ghost" data-fcancel="1">Vazgeç</button></form>`
     : `<h2>${esc(state.name)}</h2>${d?`<span class="muted">Sınav: ${d}</span>`:""}${gradeChip(state)}${analysisChip(state)}`;
-  const tools = folderForm ? "" : `<div class="folder-tools">${SA && state.courses.length && !state.fromLib ? (state.publishedId ? `<button class="ghost pub-on" data-funpub="1" title="Kütüphaneden kaldır">🌍 Kütüphanede · Kaldır</button>` : `<button class="ghost" data-fpub="1">🌍 Kütüphaneye paylaş</button>`) : ""}<button class="ghost" data-fshare="1">🔗 Paylaş</button><button class="ghost" data-fcode="1">Kod ile ekle</button><button class="ghost" data-frename="1">Adını değiştir</button><button class="ghost" data-farch="1">${state.archived?"Arşivden çıkar":"Arşivle"}</button>${
-    `<button class="ghost" data-fdel="1">Kurulu sil</button>`}</div>`;
+  const tools = folderForm ? "" : `<div class="folder-tools"><button class="ghost more-btn" data-fmore="1" title="Kurul işlemleri" aria-label="Kurul işlemleri" aria-expanded="${fMenu?"true":"false"}">⋯</button>${fMenu?`<div class="fmenu">${SA && state.courses.length && !state.fromLib ? (state.publishedId ? `<button data-funpub="1">🌍 Kütüphaneden kaldır</button>` : `<button data-fpub="1">🌍 Kütüphaneye paylaş</button>`) : ""}<button data-fshare="1">🔗 Paylaş</button><button data-fcode="1">📥 Kod ile güncelle</button><button data-frename="1">✏️ Adını değiştir</button><button data-farch="1">${state.archived?"📤 Arşivden çıkar":"🗄️ Arşivle"}</button><button class="danger" data-fdel="1">🗑️ Kurulu sil</button></div>`:""}</div>`;
   const banner = state.archived && !folderForm ? `<div class="arch-banner">Bu kurul arşivde — menüde "Sınav takibi" yerine "Arşiv" altında duruyor. <button class="ghost" data-farch="1">Arşivden çıkar</button></div>` : "";
   const setup = setupMissing(state) && !folderForm ? `<div class="setup-banner"><div><b>Kurulunu hazırla</b> <span class="muted">· planın çıkması için:</span>
-      <div class="row" style="gap:12px;margin-top:4px">${setupSteps(state).map(x=>`<span class="${x.done?"ok":""}">${x.done?"✓":"○"} ${x.t}</span>`).join("")}</div></div><button data-fsetup="1">Devam et →</button></div>` : "";
+      <div class="row" style="gap:12px;margin-top:4px">${setupSteps(state).map(x=>`<span class="${x.done?"ok":""}">${x.done?"✓":"○"} ${x.t}</span>`).join("")}</div></div><div class="row" style="gap:8px">${state.isDefault && !state.courses.length ? `<button class="ghost" data-goadd="1">📚 Hazır kurul / kitapçık</button><button data-fsetup="1">✏️ Elle hazırla →</button>` : `<button data-fsetup="1">Devam et →</button>`}</div></div>` : "";
   $("folders").innerHTML = `<div class="kurul-title" style="flex:1">${title}</div>` + tools + banner + setup;
   if(folderForm){ const i=$("fName"); i.focus(); i.select(); }
 }
@@ -2443,7 +2570,7 @@ function render(){
   renderCountdown();
 
   // Özet
-  if(c.days==null){ $("sDays").textContent="–"; $("sDaysD").textContent="Sınav tarihini gir"; }
+  if(c.days==null){ $("sDays").textContent="–"; $("sDaysD").innerHTML=`<button class="link-btn" data-fsetup="1" style="padding:0">Sınav tarihini gir →</button>`; }
   else if(c.days<0){ $("sDays").textContent="Geçti"; $("sDaysD").textContent="Yeni bir tarih seç"; }
   else { $("sDays").textContent = c.days + " gün"; $("sDaysD").textContent = c.studyDays + " çalışma günü" + (revDays(c.days) ? ` + ${revDays(c.days)} gün tekrar`:""); }
   $("sProg").textContent = c.progress + "%";
@@ -2600,12 +2727,17 @@ function renderToday(c){
   const endOf = r => ((r.time||"").split("-")[1]||(r.time||"").split("-")[0]||"23:59");
   const todays=all.filter(r=>r.date===iso);
   const doneToday = todays.length && todays.every(r=>endOf(r) < hm0);
+  // Dersler bittiyse yarına geçmeden önce yoklama sor (işaretlenmemiş ders varsa)
+  const unmarked = todays.filter(r=>!(state.attend||{})[attKey(r)]);
+  const askAtt = settings().attend && doneToday && unmarked.length && !((state.attSkip||{})[iso]);
   // Bugünün dersleri bittiyse (ya da bugün ders yoksa) sıradaki okul gününü göster
   let showISO = iso;
-  if(!todays.length || doneToday){ const nxt=[...new Set(all.map(r=>r.date))].filter(d=>d>iso).sort()[0]; if(nxt) showISO=nxt; }
+  if((!todays.length || doneToday) && !askAtt){ const nxt=[...new Set(all.map(r=>r.date))].filter(d=>d>iso).sort()[0]; if(nxt) showISO=nxt; }
   const dd=dayDiff(showISO);
   const dayLabel = showISO===iso ? "Okulda" : dd===1 ? "Yarın okulda" : new Date(showISO+"T00:00:00").toLocaleDateString(LOC(),{weekday:"long",day:"numeric",month:"short"})+" okulda";
-  const preNote = showISO===iso ? "" : `<p class="muted" style="margin:-4px 0 10px">${doneToday?"Bugünün dersleri bitti ✓":"Bugün ders yok 🎉"}</p>`;
+  const preNote = askAtt ? `<div class="att-ask"><b>📋 Bugünün dersleri bitti</b><span>Yarına geçmeden yoklamanı gir: hangi derslere katıldın? Aşağıdan tek tek ✓ / ✗ işaretle.</span>
+      <div class="row" style="gap:8px;margin-top:8px"><button data-attall="${esc(unmarked.map(attKey).join(","))}">✓ Hepsine katıldım</button><button class="ghost" data-attskip="${iso}">Sonra</button></div></div>`
+    : showISO===iso ? "" : `<p class="muted" style="margin:-4px 0 10px">${doneToday?"Bugünün dersleri bitti ✓":"Bugün ders yok 🎉"}</p>`;
   const dayKeys = all.filter(r=>r.date===showISO).map(attKey);
   const dayAtt = dayKeys.length ? `<div class="dayatt-row"><span class="muted">Bütün gün:</span>${attBtns(dayKeys).replace('title="Katıldım"','title="Bütün gün katıldım"').replace('title="Gelmedim"','title="Bütün gün gelmedim"').replace('>✓<','>✓ katıldım<').replace('>✗<','>✗ gelmedim<')}</div>` : "";
   const ses0=all.filter(r=>r.date===showISO).sort((a,b)=>(a.time||"").localeCompare(b.time||""));
@@ -2629,8 +2761,11 @@ function renderToday(c){
   const study = (doneRows||planRows) ? `<ul class="study">${doneRows}${planRows}</ul>
       <div class="total">${doneH?`✓ ${fmtH(doneH)} yapıldı · `:""}${total?`kalan ${fmtH(total)}`:"bugünlük bitti 🎉"} · ✓ çalıştım, ⇄ başka konu</div>`
     : `<p class="muted" style="margin:0">Bugün için planlanmış çalışma yok — soru çöz ya da tekrar yap.</p>`;
+  const tip = root.settings && root.settings.tipToday ? "" : `<div class="tip-box"><div><b>💡 Butonlar ne işe yarar?</b>
+      <span><i class="tb">✓</i> çalıştım (bitti) · <i class="tb">▶</i> 25 dk odak sayacı · <i class="tb">⇄</i> başka konu ver</span>
+      ${ses.length?`<span><i class="tb">✓</i> / <i class="tb">✗</i> okulda: derse katıldım / gelmedim</span>`:""}</div><button class="ghost" data-tipok="1">Anladım</button></div>`;
   el.innerHTML = `<div class="hero-h"><h2>Bugün · ${todayStart().toLocaleDateString(LOC(),{day:"numeric",month:"long",weekday:"long"})}</h2>
-      <span class="muted"><span class="count">Sınava <b>${c.days} gün</b> · </span>${esc(state.name)}</span></div>
+      <span class="muted"><span class="count">Sınava <b>${c.days} gün</b> · </span>${esc(state.name)}</span></div>${tip}
     <div class="hero-b"><div class="hero-col"><h3>🏫 ${esc(dayLabel)}</h3>${preNote}${dayAtt}${classes}</div><div class="hero-col"><h3>📚 Okul sonrası çalış</h3>${hoursCtl(0)}${study}</div></div>`;
 }
 
@@ -2714,6 +2849,15 @@ document.addEventListener("click", e=>{
 // Her ders saati için: "p" = katıldım, "a" = gelmedim, yok = işaretlenmedi
 const attKey = r => `${r.date}|${(r.time||"").replace(/\s/g,"")}|${norm(r.course)}`;
 const attOf = keys => { const A=state.attend||{}; const v=keys.map(k=>A[k]); return v.every(x=>x==="p")?"p":v.every(x=>x==="a")?"a":v.some(Boolean)?"mix":""; };
+document.addEventListener("click", e=>{
+  const a=e.target.closest("[data-attall]"), sk=e.target.closest("[data-attskip]"), tp=e.target.closest("[data-tipok]");
+  if(tp){ (root.settings=root.settings||{}).tipToday=1; save(); renderToday(lastC); return; }
+  if(a){ state.attend=state.attend||{}; a.dataset.attall.split(",").forEach(k=>{ if(!state.attend[k]) state.attend[k]="p"; }); save(); renderToday(lastC); renderWeek(); renderAbsence(); toast("✓ Yoklama kaydedildi","Yarının dersleri gösteriliyor"); return; }
+  if(sk){ state.attSkip=state.attSkip||{}; const t=toISO(todayStart()); Object.keys(state.attSkip).forEach(k=>{ if(k<t) delete state.attSkip[k]; }); state.attSkip[sk.dataset.attskip]=1; save(); renderToday(lastC); }
+});
+// Henüz yapılmamış (gelecekteki) ders mi?
+const keyFuture = k => { const [d,t]=k.split("|"); const iso=toISO(todayStart()); if(d>iso) return true; if(d<iso) return false;
+  const st=(t||"").split("-")[0]; if(!st) return false; const n=new Date(); return st > String(n.getHours()).padStart(2,"0")+":"+String(n.getMinutes()).padStart(2,"0"); };
 function attBtns(keys){
   const st=attOf(keys), k=keys.join(",");
   return `<span class="att" data-attkeys="${esc(k)}"><button class="${st==="p"?"on p":""}" data-att="p" title="Katıldım">✓</button><button class="${st==="a"?"on a":""}" data-att="a" title="Gelmedim">✗</button></span>`;
@@ -2722,8 +2866,17 @@ document.addEventListener("click", e=>{
   const b=e.target.closest("[data-att]"); if(!b) return; const box=b.closest("[data-attkeys]"); if(!box) return;
   e.stopPropagation(); const keys=box.dataset.attkeys.split(","); state.attend=state.attend||{};
   const v=b.dataset.att, cur=attOf(keys);
-  keys.forEach(k=>{ if(cur===v) delete state.attend[k]; else state.attend[k]=v; });   // aynı butona tekrar basınca işaret kalkar
-  save(); renderToday(lastC); renderWeek(); renderAbsence();
+  const apply=()=>{ keys.forEach(k=>{ if(cur===v) delete state.attend[k]; else state.attend[k]=v; });   // aynı butona tekrar basınca işaret kalkar
+    save(); renderToday(lastC); renderWeek(); renderAbsence(); };
+  if(cur!==v && keys.some(keyFuture)){   // gelecekteki derse işaret → onay
+    const fd=keys.filter(keyFuture).map(k=>k.split("|")[0]).sort()[0];
+    const dl=new Date(fd+"T00:00:00").toLocaleDateString(LOC(),{day:"numeric",month:"long",weekday:"long"});
+    askConfirm(v==="a"?"Gelecekteki derse devamsızlık eklensin mi?":"Henüz yapılmamış ders katıldım olarak işaretlensin mi?",
+      `Bu ders henüz yapılmadı (${dl}). ${v==="a"?"Gelmeyeceğini biliyorsan devamsızlığına şimdiden eklenir.":"Dersten sonra işaretlemen daha doğru olur."}`,
+      "Evet, işaretle", "var(--accent)").then(ok=>{ if(ok) apply(); });
+    return;
+  }
+  apply();
 });
 function renderAbsence(){
   const el=$("absCard"); const S=state.sessions||[];
@@ -3275,6 +3428,14 @@ async function checkAdmin(){
   try{ const r=await fetch("/api/admin?check=1&code="+encodeURIComponent(CUR),{cache:"no-store"}); const j=await r.json(); if(r.ok && typeof j.admin==="boolean"){ IS_ADMIN=j.admin; lsSet(ck, IS_ADMIN?"1":""); } }catch(e){}
   if($("navAdmin")) $("navAdmin").style.display = IS_ADMIN ? "" : "none";
 }
+async function loadAdmReqs(){
+  const B=$("admReqs"); if(!B) return;
+  try{ const r=await fetch(`/api/library?requests=1&me=${encodeURIComponent(CUR)}`,{cache:"no-store"}); const j=await r.json(); const it=j.items||[];
+    B.innerHTML = it.length ? it.map(x=>`<div class="day" style="display:flex;gap:10px;align-items:flex-start;justify-content:space-between"><div style="min-width:0"><b>${esc(x.kurul)}</b> <span class="muted">· ${esc(x.name||"misafir")} · ${new Date(x.at).toLocaleDateString(LOC())}</span>${x.note?`<div class="muted" style="font-size:13px;overflow-wrap:anywhere">${esc(x.note)}</div>`:""}</div><button class="ghost" data-reqdone="${esc(x.id)}" title="Eklendi, listeden kaldır">✓</button></div>`).join("") : `<div class="empty">İstek yok.</div>`;
+  }catch(e){ B.innerHTML=`<div class="empty">Yüklenemedi.</div>`; }
+}
+document.addEventListener("click", async e=>{ const b=e.target.closest("[data-reqdone]"); if(!b) return; b.disabled=true;
+  await fetch("/api/library",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"reqdone",code:CUR,id:b.dataset.reqdone})}).catch(()=>{}); loadAdmReqs(); });
 async function renderAdmin(){
   const B=$("adminBody"); if(!B) return;
   if(!IS_ADMIN){ B.innerHTML=`<div class="empty">Bu sayfa sadece yöneticiler için.</div>`; return; }
@@ -3285,7 +3446,9 @@ async function renderAdmin(){
       <p class="muted" style="margin:6px 0 8px;font-size:13px">Kodunu kaybeden biri takma adını söylerse buradan bulup kodunu ilet. ⚠️ Kodlar hesabın şifresidir; sadece sahibine ver.</p>
       <input id="admQ" placeholder="Ara: takma ad ya da kod…" value="${esc(admQ)}">
       <div id="admList" style="margin-top:8px"><div class="empty">Yükleniyor…</div></div></section>
+    <section class="card" style="margin-top:14px"><h3 style="margin:0">📮 Kurul istekleri</h3><p class="muted" style="margin:6px 0 8px;font-size:13px">Hazır kurullarda bulamayanların istekleri. Ekleyince ✓ ile listeden kaldır.</p><div id="admReqs"><div class="empty">Yükleniyor…</div></div></section>
     <section class="card" style="margin-top:14px"><div class="row" style="justify-content:space-between;align-items:center"><h3 style="margin:0">🚫 Yasaklılar</h3></div><div id="admBans" style="margin-top:8px"><div class="empty">Yükleniyor…</div></div></section>`;
+  loadAdmReqs();
   $("admQ").oninput=e=>{ admQ=e.target.value; drawAdmUsers(); };
   $("admRefresh").onclick=()=>{ admUsers=null; renderAdmin(); };
   $("admContactSave").onclick=async()=>{ const r=await fetch("/api/admin",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({code:CUR,contact:$("admContact").value})}); toast(r.ok?"✓ İletişim bilgisi kaydedildi":"Olmadı"); };
@@ -3369,7 +3532,7 @@ function openWelcomeSA(){
   if($("welcome")) return;
   const el=document.createElement("div"); el.id="welcome"; el.className="modal-bg";
   const box="font:inherit;width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)";
-  el.innerHTML=`<div class="modal w-box"><h2>👋 Sınav Haftası Asistanı</h2>
+  el.innerHTML=`<div class="modal w-box"><h2>👋 Sınav Haftası Asistanı</h2><p class="w-tag">Kurulunu ekle, sınava kadar <b>her gün ne çalışacağını</b> söyleyelim.</p>
     <div class="w-lang-row" style="margin-top:12px"><span>Dil / Language</span><div class="seg3 w-lang" data-noi18n><button type="button" data-wlang="tr">Türkçe</button><button type="button" data-wlang="en">English</button></div></div>
     <div class="w-tabs"><button type="button" data-wt="reg" class="on">Kayıt ol</button><button type="button" data-wt="login">Giriş yap</button></div>
     <div id="wReg">
@@ -3389,7 +3552,7 @@ function openWelcomeSA(){
       <div class="row"><button class="link-btn" id="wForgot" type="button">Şifremi unuttum</button></div>
     </div>
     <div data-gwrap><div class="w-or"><span>ya da</span></div><div id="wGoogle" class="w-google"></div></div>
-    <div class="w-guest"><button type="button" class="ghost" id="wGuest">👤 Misafir olarak devam et</button>
+    <div class="w-guest"><button type="button" class="ghost" id="wGuest">👤 Misafir olarak devam et</button><button type="button" class="ghost" id="wDemo">🎬 Örnek kurulla dene</button>
       <p class="muted">Kayıt olmadan dene. Verilerin sadece bu cihazda kalır; istediğin zaman hesap oluşturabilirsin.</p><p class="nm-err" id="wGSt"></p></div>
     <div id="wGName" style="display:none">
       <p class="w-taken" style="margin-top:12px">Google hesabın doğrulandı. Son adım: bir <b>takma ad</b> seç.</p>
@@ -3429,10 +3592,13 @@ function openWelcomeSA(){
   };
   $("wLoginGo").onclick=login; ["wId","wLPw"].forEach(id=>$(id).onkeydown=e=>{ if(e.key==="Enter") login(); });
   $("wForgot").onclick=showForgot;
-  $("wGuest").onclick=async ()=>{ const b=$("wGuest"); b.disabled=true; $("wGSt").textContent="Hazırlanıyor…";
+  const guestGo=async demo=>{ const b=$(demo?"wDemo":"wGuest"); b.disabled=true; $("wGSt").textContent="Hazırlanıyor…";
     try{ const r=await fetch("/api/new",{method:"POST"}); const j=await r.json(); if(!r.ok||!j.code) throw new Error(j.error||"Şu an misafir girişi yapılamadı, biraz sonra tekrar dene.");
+      if(demo){ $("demoBtn").click(); state.name="Örnek kurul"; (root.settings=root.settings||{}).kurulGuide="done";
+        try{ localStorage.setItem("sa-last", JSON.stringify({v:"kurul", id:state.id, t:"today"})); }catch(e){} }
       await startNewAccount(j.code, null); }
     catch(err){ b.disabled=false; $("wGSt").textContent=err.message||"Şu an misafir girişi yapılamadı, biraz sonra tekrar dene."; } };
+  $("wGuest").onclick=()=>guestGo(false); $("wDemo").onclick=()=>guestGo(true);
   try{ if(localStorage.getItem("sa-wtab")==="login"){ localStorage.removeItem("sa-wtab"); tab("login"); } }catch(e){}
   // --- Google
   let gCred=null;
@@ -3577,7 +3743,7 @@ function maybeKurulGuide(){
 // Hazır kurullarda bulamayınca: PDF'ten okut ya da boş kurul
 function libMissingBox(){
   return `<div class="lib-miss"><b>🤔 Aradığın kurul yok mu?</b><p class="muted">Kitapçığı PDF'ten okutabilir ya da boş bir kurul açıp dersleri kendin girebilirsin.</p>
-    <div class="row" style="gap:8px;flex-wrap:wrap">${AYIRICI_URL?`<button data-libmiss="pdf">📄 PDF'ten okut</button>`:""}<button class="ghost" data-libmiss="empty">✏️ Boş kurul oluştur</button></div></div>`;
+    <div class="row" style="gap:8px;flex-wrap:wrap">${AYIRICI_URL?`<button data-libmiss="pdf">📄 PDF'ten okut</button>`:""}<button class="ghost" data-libmiss="empty">✏️ Boş kurul oluştur</button>${CUR?`<button class="ghost" data-libmiss="req">📮 Bize yaz, ekleyelim</button>`:""}</div></div>`;
 }
 function pdfGuide(){
   window.open(AYIRICI_URL, "_blank", "noopener");
@@ -3595,11 +3761,26 @@ function pdfGuide(){
 }
 document.addEventListener("click", e=>{ const b=e.target.closest("[data-libmiss]"); if(!b) return;
   $("sharePanel").style.display="none";
-  if(b.dataset.libmiss==="pdf") pdfGuide(); else newKurulDialog(); });
+  if(b.dataset.libmiss==="pdf") pdfGuide(); else if(b.dataset.libmiss==="req") openKurulRequest(); else newKurulDialog(); });
+function openKurulRequest(){
+  const el=document.createElement("div"); el.className="modal-bg"; el.style.zIndex=80;
+  el.innerHTML=`<div class="modal confirm-box"><h2>📮 Kurulunu biz ekleyelim</h2>
+    <p class="muted" style="margin:0 0 10px">Hangi kurulu aradığını yaz; kitapçığı okutup hazır kurullara ekleyelim. Eklenince listede görürsün.</p>
+    <label class="f">Hangi kurul?<input id="krK" maxlength="120" placeholder="ör. Dönem 2 – 3. Kurul, Sakarya Üni."></label>
+    <label class="f" style="margin-top:8px">Not (isteğe bağlı)<textarea id="krN" maxlength="400" rows="3" placeholder="ör. Kitapçığın linki, sınav tarihi…" style="width:100%;font:inherit;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)"></textarea></label>
+    <p class="nm-err" id="krSt" style="margin:8px 0 0"></p>
+    <div class="row" style="justify-content:flex-end;margin-top:12px;gap:8px"><button class="ghost" data-kr="0">Vazgeç</button><button data-kr="1">Gönder</button></div></div>`;
+  document.body.append(el); setTimeout(()=>$("krK").focus(),30);
+  el.onclick=async e=>{ if(e.target===el) return el.remove(); const b=e.target.closest("[data-kr]"); if(!b) return; if(b.dataset.kr==="0") return el.remove();
+    const k=$("krK").value.trim(); if(!k){ $("krSt").textContent="Hangi kurulu aradığını yaz."; return; }
+    b.disabled=true; try{ const r=await fetch("/api/library",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"request",code:CUR,kurul:k,note:$("krN").value})}); const j=await r.json().catch(()=>({}));
+      if(!r.ok) throw new Error(j.error||"Gönderilemedi."); el.remove(); toast("✓ İsteğin iletildi","Kurulun eklenince hazır kurullarda görünecek"); }
+    catch(err){ b.disabled=false; $("krSt").textContent=err.message; } };
+}
 async function loadAddPreview(){
-  const el=$("apLib"); if(!el || !SA) return;
+  renderChoices(); const el=$("apLib"); if(!el || !SA) return;
   try{ const r=await fetch("/api/library",{cache:"no-store"}); const j=await r.json(); const it=j.items||[];
-    el.innerHTML = it.length ? `<b>${it.length}</b> kurul hazır · en yeni: <i>${esc(it[0].name)}</i>${it[0].school?` <span class="muted">(${esc(it[0].school)})</span>`:""}` : "Henüz paylaşılan yok — ilk sen paylaş";
+    el.innerHTML = it.length ? `<b>${it.length}</b> kurul hazır · en yeni: ${esc(it[0].name)}` : "Henüz paylaşılan yok";
   }catch(e){ el.textContent="Şu an ulaşılamadı"; }
 }
 async function openLibrary(){
@@ -3685,12 +3866,25 @@ function openPublish(){
   };
 }
 if(SA){
-  $("saLibBtn").onclick = openLibrary;
   $("deviceBtn").onclick = openAccountPanel;
   $("saCard").style.display="";
-  $("saCodeBtn").onclick = openCodeImport;
-  if(AYIRICI_URL){ $("addAyirici").href = AYIRICI_URL; $("addAyirici").style.display = "inline-flex"; }
 }
+// Kurul ekleme seçenekleri (ana sayfa boşken + Kurul ekle sayfası)
+function choicesHTML(where){
+  return `<div class="choices">
+    <button class="choice c-lib" data-choice="lib"><span class="ci">📚</span><b>Hazır kurullar</b><small>Sınıfından biri paylaştıysa tek tıkla ekle. Önce buraya bak.</small>${where==="add"?`<em id="apLib">Yükleniyor…</em>`:""}</button>
+    ${AYIRICI_URL?`<button class="choice c-pdf" data-choice="pdf"><span class="ci">📄</span><b>Kitapçıktan oluştur</b><small>Kurul kitapçığının PDF'ini yükle, yapay zeka dersleri ve konuları çıkarsın.</small></button>`:""}
+    <button class="choice c-man" data-choice="manual"><span class="ci">✏️</span><b>Elle gir</b><small>Sınav tarihini, dersleri ve konuları kendin yaz.</small></button>
+  </div>
+  <button class="link-btn choice-code" data-choice="code">Elinde kurul kodu (KRL1…) mı var? Buraya yapıştır →</button>`;
+}
+function renderChoices(){ document.querySelectorAll("[data-choices]").forEach(el=>{ if(!el.dataset.done){ el.innerHTML=choicesHTML(el.dataset.choices); el.dataset.done="1"; } }); }
+document.addEventListener("click", e=>{ const b=e.target.closest("[data-choice]"); if(!b) return; const k=b.dataset.choice;
+  if(k!=="pdf" && k!=="manual" && view!=="add"){ showView("add"); lastBtn=$("saCard"); }   // panel Kurul ekle sayfasında açılsın
+  if(k==="lib") openLibrary();
+  else if(k==="pdf") pdfGuide();
+  else if(k==="manual") newKurulDialog();
+  else if(k==="code") openCodeImport(); });
 
 // ---- İlk açılış sihirbazı ----
 let wiz = null;
