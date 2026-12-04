@@ -8,6 +8,15 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - Cevaplar Türkçe, kısa, adım adım. Değişiklikten sonra ne değiştiğini maddelerle söyle.
 - Her değişikliği test et (headless Chrome + sahte API ile), sonra commit et; **push'u Yasin "yayınla" deyince yap** (Netlify her yayında 15 kredi yer). Netlify (ve Vercel) main'den otomatik yayınlar (~1 dk).
 
+## Sohbet düzeni (hak tasarrufu)
+- Yasin her işe **yeni sohbet** açar; başlangıç metni "Sohbet Başlatıcı" sayfasından gelir (https://claude.ai/artifact/496TrRXXLFD4CyT7qdwRwh, kenar çubuğunda sabitli). Bu notu + aşağıdaki "Son durum"u okuyup başla. Büyük dosyaların tamamını okuma, `grep -n` ile gereken yeri bul.
+- Yayınlanmamış işler `onizleme` dalında durur. Klonladıktan sonra `git fetch origin onizleme`; onizleme main'i içeriyorsa oradan devam et (`git checkout -B main origin/onizleme`).
+- Yasin **"bitti"** deyince: "Son durum"u güncelle (kalıcı bilgiyi ilgili bölüme taşı; yarım kalan/sıradaki işler en fazla 5 kısa madde; eskiyen maddeleri sil, notu şişirme), commit et, `git push origin main:onizleme` (0 kredi). Cevap tek satır: "Kaydedildi, yeni sohbete geçebilirsin."
+- **"yayınla"** deyince: `git push origin main` (Netlify, 15 kredi).
+
+## Son durum
+- Yarım kalan iş yok.
+
 ## Parçalar
 | Parça | Nerede | Not |
 |---|---|---|
