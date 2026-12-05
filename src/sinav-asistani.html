@@ -799,7 +799,9 @@ table.wk td.tdy .cell{box-shadow:0 0 0 2px var(--accent)}
 #kurulView #todayHero .hero-col:first-child{display:none}
 #kurulView #todayHero .hero-col+.hero-col{border:0}
 @media(max-width:700px){ .k-top{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px} }
-#kurulView .verdict{flex-direction:column;gap:4px;margin-bottom:14px}
+#kurulView .verdict{flex-direction:column;gap:6px;margin-bottom:14px}
+.v-why{align-self:flex-start;background:transparent;color:inherit;border:1px solid currentColor;border-radius:99px;padding:4px 12px;font-size:12.5px;font-weight:700}
+.verdict small[hidden]{display:none!important}
 /* çalışma planı sekmesi */
 .pl-head{display:flex;flex-direction:column;gap:4px;margin-bottom:14px} .pl-head h2{margin:0} .pl-head .muted{font-size:13px}
 #kurulView .pl-day{display:flex;gap:14px;padding:14px;border-radius:16px;background:color-mix(in srgb,var(--accent) 3%,var(--card))}
@@ -817,6 +819,23 @@ table.wk td.tdy .cell{box-shadow:0 0 0 2px var(--accent)}
 .pl-tag:hover{border-color:var(--accent);color:var(--accent)}
 .pl-hrs{display:inline-flex;align-items:center;gap:4px;font-size:12px;color:var(--muted)} .pl-hrs input{width:62px;padding:3px 6px;font-size:12px;border-radius:8px}
 .pl-empty{color:var(--muted);font-size:13.5px}
+.pl-add{margin-top:10px} .pl-open{width:100%;border:1.5px dashed var(--line);color:var(--accent);font-weight:700}
+.pl-open:hover{border-color:var(--accent)}
+.pk{border:1.5px solid var(--accent);border-radius:14px;padding:12px;background:var(--card);display:flex;flex-direction:column;gap:10px}
+.pk-h{display:flex;align-items:center;gap:8px;font-size:13px} .pk-h .icon,.pk-h .link-btn{margin-left:auto}
+.pk-cs{display:flex;gap:6px;flex-wrap:wrap}
+.pk-c{display:inline-flex;align-items:center;gap:4px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:6px 12px;font-size:13px;font-weight:600}
+.pk-c small{color:var(--muted);font-weight:500} .pk-c.on{border-color:hsl(var(--h) 60% 50%);background:hsl(var(--h) 60% 50% / .16)}
+.pk-ts{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px;max-height:320px;overflow:auto}
+.pk-t{display:flex;gap:10px;align-items:center;text-align:left;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-left:4px solid hsl(var(--h) 60% 50%);border-radius:10px;padding:8px 10px;font-size:13.5px;font-weight:600}
+.pk-t small{display:block;color:var(--muted);font-weight:500;font-size:11.5px}
+.pk-box{flex:none;width:20px;height:20px;border-radius:6px;border:2px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:12px;color:#fff}
+.pk-t.on{border-color:var(--accent);background:var(--accent-soft)} .pk-t.on .pk-box{background:var(--accent);border-color:var(--accent)}
+.pk-t.had{opacity:.45} .pk-t.had .pk-box{background:var(--muted);border-color:var(--muted)}
+.pk-f{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px}
+.pl-del{color:var(--bad)} .pl-del:hover{border-color:var(--bad);color:var(--bad)}
+#kurulView .pl-day.today{border:2px solid var(--accent)}
+#pModeSeg button.on{background:var(--accent);color:#fff}
 #kurulView .day.review{display:block}
 @media(max-width:600px){ #kurulView .pl-day{gap:10px;padding:10px} .pl-date{width:46px} .pl-date b{font-size:20px} }
 /* sonraki günler */
@@ -963,7 +982,7 @@ table.wk td.tdy .cell{box-shadow:0 0 0 2px var(--accent)}
   <div class="tabpane" data-pane="plan" style="display:none">
   <div id="verdict"></div>
   <section class="card k-next">
-    <div class="pl-head"><h2>Sonraki günler</h2><span class="muted">Konunun zorluğuna, önemine ya da süresine basarak değiştirebilirsin; plan hemen yeniden hesaplanır.</span></div>
+    <div class="pl-head"><div class="row" style="justify-content:space-between;gap:10px"><h2>Çalışma planı</h2><div class="seg3" id="pModeSeg"><button data-pmode="manual">✍️ Elle</button><button data-pmode="auto">⚡ Otomatik</button></div></div><span class="muted" id="pModeHint"></span></div>
     <div id="plan"></div>
   </section>
   </div>
@@ -1215,7 +1234,7 @@ const EN = {
 "\"{*}\" kurulu silinsin mi?":"Delete the block \"{*}\"?","İçindeki bütün dersler, konular ve ilerlemen silinecek.":"All courses, topics and your progress in it will be deleted.",
 "+ Aldığım notu yaz":"+ Enter my grade","Bu kurul sınavından kaç aldın?":"What did you score on this block exam?","Notu sil":"Delete grade","· not girilmedi":"· no grade entered","ör. 78,5":"e.g. 78.5",
 // --- kurul sayfası
-"Kurul sayfası yenilendi":"Block page redesigned","Çalışma planı":"Study plan","gün gün ne çalışacağın":"what to study day by day","Konunun zorluğuna, önemine ya da süresine basarak değiştirebilirsin; plan hemen yeniden hesaplanır.":"Tap a topic's difficulty, importance or duration to change it; the plan is recalculated right away.","✓ bu gün biter":"✓ finishes this day","önem: {*}":"importance: {*}","toplam":"total","Zorluk — değiştirmek için bas":"Difficulty — tap to change","Önem — değiştirmek için bas":"Importance — tap to change","🚫 Devamsızlık":"🚫 Absences","hakkını gir ▾":"enter allowance ▾","kalan hak ▾":"allowance left ▾","{#} sa aştın":"{#} h over","Bugün ve Program sekmeleri tek bir Program sekmesinde birleştirildi; sonraki günlerin planı ayrı Çalışma planı sekmesine taşındı ve oradan konuların zorluk, önem ve süresi değiştirilebilir.":"The Today and Timetable tabs were merged into a single Timetable tab; the plan for the coming days moved to a separate Study plan tab, where topic difficulty, importance and duration can be changed.","Üstte özet kutuları":"Summary tiles on top","Sınava kalan süre, ilerleme, kalan iş ve devamsızlık üstte küçük kutularda gösterilir; devamsızlık tablosu kutuya basınca açılır.":"Time to the exam, progress, remaining work and absences are shown in small tiles at the top; tap the absences tile to open the table.","Haftalık programda bugün":"Today in the weekly timetable","Bugünün dersleri haftalık programda vurgulanır; Bugün kartında yalnızca çalışma listesi kalır.":"Today's lectures are highlighted in the weekly timetable; the Today card now only shows the study list.","Bugün":"Today","Konular":"Topics","Program":"Timetable","günün dersleri ve çalışman":"today's lectures and your study","dersler, konular, ilerleme":"courses, topics, progress","ders programı ve sonraki günler":"timetable and the coming days",
+"Kurul sayfası yenilendi":"Block page redesigned","Ne yapmalıyım? ▾":"What should I do? ▾","Gizle ▴":"Hide ▴","Çalışma planı":"Study plan","✍️ Elle":"✍️ Manual","⚡ Otomatik":"⚡ Automatic","Konular otomatik dağıtılır. Zorluk, önem ya da süreye basarak değiştirebilirsin; plan hemen yeniden hesaplanır.":"Topics are distributed automatically. Tap difficulty, importance or duration to change them; the plan is recalculated right away.","Her güne çalışacağın konuları kendin ekle. Bugüne eklediklerin Program sekmesindeki Bugün kartında ✓ ile işaretlenir.":"Add the topics you will study to each day yourself. Topics added for today can be ticked ✓ on the Today card in the Timetable tab.","{#} konu · {*} / {*}":"{#} topics · {*} / {*}","fazla":"too much","bu gün":"this day","✕ Çıkar":"✕ Remove","Bu günden çıkar":"Remove from this day","Henüz konu eklemedin.":"No topics added yet.","+ Konu ekle":"+ Add topics","1 · Ders seç":"1 · Pick a course","2 · Konuları seç":"2 · Pick topics","(birden fazla seçebilirsin)":"(you can pick several)","Hepsini seç":"Select all","Seçimi kaldır":"Clear selection","{#} konu seçili":"{#} topics selected","Güne ekle":"Add to day","Güne ekle ({#})":"Add to day ({#})","%{#} bitti · ~{*} kaldı":"{#}% done · ~{*} left","Kalan konu yok 🎉":"No topics left 🎉","✓ {#} konu eklendi":"✓ {#} topics added","Bu günde zaten var":"Already on this day","Henüz hiçbir güne eklenmemiş konular ({#}): {*}":"Topics not added to any day yet ({#}): {*}","{*} · %{#} bitti":"{*} · {#}% done","Bu gün bu konuya kaç saat?":"How many hours on this topic this day?","gün gün ne çalışacağın":"what to study day by day","Konunun zorluğuna, önemine ya da süresine basarak değiştirebilirsin; plan hemen yeniden hesaplanır.":"Tap a topic's difficulty, importance or duration to change it; the plan is recalculated right away.","✓ bu gün biter":"✓ finishes this day","önem: {*}":"importance: {*}","toplam":"total","Zorluk — değiştirmek için bas":"Difficulty — tap to change","Önem — değiştirmek için bas":"Importance — tap to change","🚫 Devamsızlık":"🚫 Absences","hakkını gir ▾":"enter allowance ▾","kalan hak ▾":"allowance left ▾","{#} sa aştın":"{#} h over","Bugün ve Program sekmeleri tek bir Program sekmesinde birleştirildi. Yeni Çalışma planı sekmesinde konular günlere elle eklenir; istenirse otomatik dağıtım seçilebilir.":"The Today and Timetable tabs were merged into a single Timetable tab. In the new Study plan tab you add topics to days yourself; automatic distribution can be chosen instead.","Üstte özet kutuları":"Summary tiles on top","Sınava kalan süre, ilerleme, kalan iş ve devamsızlık üstte küçük kutularda gösterilir; devamsızlık tablosu kutuya basınca açılır.":"Time to the exam, progress, remaining work and absences are shown in small tiles at the top; tap the absences tile to open the table.","Haftalık programda bugün":"Today in the weekly timetable","Bugünün dersleri haftalık programda vurgulanır; Bugün kartında yalnızca çalışma listesi kalır.":"Today's lectures are highlighted in the weekly timetable; the Today card now only shows the study list.","Bugün":"Today","Konular":"Topics","Program":"Timetable","günün dersleri ve çalışman":"today's lectures and your study","dersler, konular, ilerleme":"courses, topics, progress","ders programı ve sonraki günler":"timetable and the coming days",
 "Sınav tarihini gir":"Enter the exam date","Sınav haftası başlangıcı":"Exam week starts","Günde kaç saat çalışabilirsin?":"How many hours can you study per day?",
 "1 saat ders = kaç saat çalışma?":"1 lecture hour = how many study hours?","{#} saat ders = kaç saat çalışma?":"{#} lecture hour = how many study hours?","Son günü genel tekrara ayır":"Keep the last day for general review",
 "Kurul (dersler) başlangıcı":"Block (lectures) start","Kurul (dersler) başlangıcı — isteğe bağlı":"Block (lectures) start — optional",
@@ -1576,7 +1595,7 @@ document.addEventListener("click", e=>{ const u=e.target.closest("#verFoot"); if
 // Kullanıcı görmediği sürümü açılışta bir kez görür; "Anladım" deyince root.settings.seenVer kaydedilir (cihazlar arası).
 const UPDATE_LOG = [
   { ver:"v1.3.0", date:"2026-12-06", items:[
-    ["DEĞİŞİKLİK","Kurul sayfası yenilendi","Bugün ve Program sekmeleri tek bir Program sekmesinde birleştirildi; sonraki günlerin planı ayrı Çalışma planı sekmesine taşındı ve oradan konuların zorluk, önem ve süresi değiştirilebilir."],
+    ["DEĞİŞİKLİK","Kurul sayfası yenilendi","Bugün ve Program sekmeleri tek bir Program sekmesinde birleştirildi. Yeni Çalışma planı sekmesinde konular günlere elle eklenir; istenirse otomatik dağıtım seçilebilir."],
     ["DEĞİŞİKLİK","Üstte özet kutuları","Sınava kalan süre, ilerleme, kalan iş ve devamsızlık üstte küçük kutularda gösterilir; devamsızlık tablosu kutuya basınca açılır."],
     ["DEĞİŞİKLİK","Haftalık programda bugün","Bugünün dersleri haftalık programda vurgulanır; Bugün kartında yalnızca çalışma listesi kalır."]]},
   { ver:"v1.2.9", date:"2026-12-05", items:[
@@ -2702,6 +2721,15 @@ function parseLine(line, fallbackDate){
 
 // Planı gün gün simüle et: konu işlenmeden plana girmez, dersler gün içinde karışık dağıtılır
 // ---- Bugünün kaydı: ✓ yapılanlar, ⇄ değiştirilenler ----
+// Elle plan: state.planMode "manual"(varsayılan)|"auto"; state.mplan = {"YYYY-MM-DD":[{t:konuId,h:saat}]}
+const isManual = () => (state.planMode||"manual")==="manual";
+function applyManual(sim, studyDays){
+  const MP=state.mplan||{}, doneIds=new Set(todayLog().done.map(x=>x.id));
+  for(let i=0;i<Math.max(studyDays,sim.days.length);i++){ const iso=isoIn(i);
+    const items=(MP[iso]||[]).map((e,mi)=>{ const t=state.topics.find(x=>x.id===e.t); return t?{name:t.name,h:e.h,last:false,cid:t.courseId,topic:t,_mi:mi}:null; })
+      .filter(x=>x && !(i===0 && doneIds.has(x.topic.id)));
+    if(!sim.days[i]) sim.days[i]={items:[],newly:[]}; sim.days[i].items=items; }
+}
 function todayLog(){
   const iso=toISO(todayStart());
   if(!state.today || state.today.date!==iso) state.today={date:iso, done:[], pins:[], skips:[]};
@@ -2785,6 +2813,7 @@ function compute(){
   const studyDays = days==null? 0 : Math.max(0, days - revDays(days));
   let capacity=0; for(let i=0;i<studyDays;i++) capacity+=hoursOn(i);
   const sim = days!=null && days>0 ? simulate(studyDays) : null;
+  if(sim && isManual()) applyManual(sim, studyDays);
   const untaught = state.topics.filter(t=>t.done<100 && notTaught(t));
   return {days, total, need, progress, studyDays, capacity, sim, untaught};
 }
@@ -2866,6 +2895,8 @@ function render(){
     }
   }
 
+  { const vd=v.querySelector(".verdict"); if(vd && vd.querySelector("small")){ const sm=vd.querySelector("small"); sm.hidden=!verdictOpen;
+      vd.insertAdjacentHTML("beforeend",`<button class="v-why" data-vwhy="1">${verdictOpen?"Gizle ▴":"Ne yapmalıyım? ▾"}</button>`); } }
   renderTopics();
   renderPlan(c);
   renderToday(c);
@@ -2986,6 +3017,7 @@ $("todayHero").addEventListener("click", e=>{
 $("todayHero").addEventListener("change", e=>{
   const k=e.target.dataset.swapsel; if(k===undefined || !e.target.value || !lastC) return;
   const it=lastC.sim.days[0]?.items[+k]; if(!it) return; const TL=todayLog();
+  if(isManual()){ const L=(state.mplan||{})[isoIn(0)]; if(L && L[it._mi]) L[it._mi].t=e.target.value; swapOpen=null; save(); render(); return; }
   if(!TL.skips.includes(it.topic.id)) TL.skips.push(it.topic.id);
   TL.pins = TL.pins.filter(p=>p.id!==it.topic.id);
   TL.pins.push({id:e.target.value, h:it.h}); swapOpen=null; save(); render();
@@ -3194,6 +3226,8 @@ document.addEventListener("change", e=>{ const k=e.target.dataset && e.target.da
 document.addEventListener("click", e=>{ const b=e.target.closest("[data-pdiff],[data-pw]"); if(!b) return; const t=state.topics.find(x=>x.id===(b.dataset.pdiff||b.dataset.pw)); if(!t) return;
   if(b.dataset.pdiff) t.diff=(t.diff||2)%3+1; else t.weight=(t.weight||2)%3+1; save(); render(); });
 document.addEventListener("change", e=>{ const id=e.target.dataset && e.target.dataset.phours; if(!id) return; const t=state.topics.find(x=>x.id===id); if(!t) return; const v=parseFloat(e.target.value); t.hours=v>0?v:0; save(); render(); });
+let verdictOpen=false;
+document.addEventListener("click", e=>{ if(!e.target.closest("[data-vwhy]")) return; verdictOpen=!verdictOpen; render(); });
 let absOpen=false;
 $("absMini").addEventListener("click", ()=>{ absOpen=!absOpen; renderAbsence(); });
 document.addEventListener("click", e=>{ const b=e.target.closest("[data-absmode]"); if(!b) return; state.absMode=b.dataset.absmode; save(); renderAbsence(); });
@@ -3302,12 +3336,67 @@ addEventListener("beforeinstallprompt", e=>{ e.preventDefault(); installEvt=e; i
 addEventListener("appinstalled", ()=>{ installEvt=null; if(root && root.settings){ root.settings.a2hs="done"; save(); } toast("✓ Uygulama yüklendi", "Ana ekranından açabilirsin"); });
 if(SA && "serviceWorker" in navigator && (location.protocol==="https:" || location.hostname==="localhost")) addEventListener("load", ()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));
 let planAll=false;
+// Konu seçici: önce ders, sonra kalan konulardan birden fazla seç
+const PICK={day:null, course:null, sel:new Set()};
+function pickerHTML(iso,L){
+  const inDay=new Set(L.map(e=>e.t));
+  const cs=state.courses.filter(co=>state.topics.some(t=>t.courseId===co.id && t.done<100));
+  if(!cs.length) return `<div class="pk"><p class="muted" style="margin:0">Kalan konu yok 🎉</p><button class="ghost" data-mpclose="1">Kapat</button></div>`;
+  if(!PICK.course || !cs.some(c=>c.id===PICK.course)) PICK.course=cs[0].id;
+  const ts=state.topics.filter(t=>t.courseId===PICK.course && t.done<100);
+  return `<div class="pk"><div class="pk-h"><b>1 · Ders seç</b><button class="icon" data-mpclose="1" title="Kapat">✕</button></div>
+    <div class="pk-cs">${cs.map(co=>{ const n=state.topics.filter(t=>t.courseId===co.id && t.done<100).length;
+      return `<button class="pk-c${co.id===PICK.course?" on":""}" style="--h:${hueOf(co.id)}" data-pkc="${co.id}"><span class="dot"></span>${esc(co.name)} <small>${n}</small></button>`; }).join("")}</div>
+    <div class="pk-h"><b>2 · Konuları seç</b> <span class="muted">(birden fazla seçebilirsin)</span><button class="link-btn" data-pkall="1">${ts.every(t=>PICK.sel.has(t.id)||inDay.has(t.id))?"Seçimi kaldır":"Hepsini seç"}</button></div>
+    <div class="pk-ts">${ts.map(t=>{ const had=inDay.has(t.id), on=PICK.sel.has(t.id);
+      return `<button class="pk-t${on?" on":""}${had?" had":""}" style="--h:${hueOf(t.courseId)}" data-pkt="${t.id}" ${had?"disabled title=\"Bu günde zaten var\"":""}><span class="pk-box">${on||had?"✓":""}</span><span class="pk-n">${esc(t.name)}<small>%${t.done} bitti · ~${fmtH(remHours(t))} kaldı</small></span></button>`; }).join("")}</div>
+    <div class="pk-f"><span class="muted">${PICK.sel.size} konu seçili</span><button data-pkadd="${iso}" ${PICK.sel.size?"":"disabled"}>Güne ekle${PICK.sel.size?` (${PICK.sel.size})`:""}</button></div></div>`;
+}
+document.addEventListener("click", e=>{ const b=e.target.closest("[data-mpopen],[data-mpclose],[data-pkc],[data-pkt],[data-pkall],[data-pkadd]"); if(!b) return; const D=b.dataset;
+  if(D.mpopen){ PICK.day=D.mpopen; PICK.sel=new Set(); }
+  else if(D.mpclose){ PICK.day=null; PICK.sel=new Set(); }
+  else if(D.pkc){ PICK.course=D.pkc; }
+  else if(D.pkt){ PICK.sel.has(D.pkt)?PICK.sel.delete(D.pkt):PICK.sel.add(D.pkt); }
+  else if(D.pkall){ const inDay=new Set(((state.mplan||{})[PICK.day]||[]).map(x=>x.t)); const ts=state.topics.filter(t=>t.courseId===PICK.course && t.done<100 && !inDay.has(t.id));
+    if(ts.every(t=>PICK.sel.has(t.id))) ts.forEach(t=>PICK.sel.delete(t.id)); else ts.forEach(t=>PICK.sel.add(t.id)); }
+  else if(D.pkadd){ state.mplan=state.mplan||{}; const L=state.mplan[D.pkadd]=state.mplan[D.pkadd]||[];
+    PICK.sel.forEach(id=>{ const t=state.topics.find(x=>x.id===id); if(t && !L.some(x=>x.t===id)) L.push({t:id,h:Math.max(0.5,Math.min(2,Math.round(remHours(t)*2)/2))}); });
+    const n=PICK.sel.size; PICK.day=null; PICK.sel=new Set(); save(); render(); toast("✓ "+n+" konu eklendi",""); return; }
+  if(lastC) renderPlan(lastC); });
+function renderManualPlan(c, el){
+  const MP=state.mplan||{}, n=c.days;
+  let html=`<p class="muted" style="margin:0 0 12px;font-size:13px">Her güne çalışacağın konuları kendin ekle. Bugüne eklediklerin Program sekmesindeki Bugün kartında ✓ ile işaretlenir.</p>`;
+  for(let i=0;i<n;i++){ const iso=isoIn(i), dt=todayStart(); dt.setDate(dt.getDate()+i); const L=MP[iso]||[];
+    const tot=L.reduce((a,e)=>a+(+e.h||0),0), cap=hoursOn(i);
+    const ses=(state.sessions||[]).filter(r=>r.date===iso);
+    const school=ses.length?`<details class="classes"><summary>🏫 Okulda ${ses.length} saat ders: ${[...new Set(ses.map(r=>r.course))].map(esc).join(", ")}</summary><ul>${ses.sort((a,b)=>(a.time||"").localeCompare(b.time||"")).map(r=>`<li><span class="t">${esc((r.time||"").split("-")[0])}</span> <b>${esc(r.course)}</b>${r.topic?` — ${esc(r.topic)}`:""}</li>`).join("")}</ul></details>`:"";
+    const list=L.map((e,k)=>{ const t=state.topics.find(x=>x.id===e.t); if(!t) return ""; const co=courseOf(t);
+      return `<li class="pl-it" style="--h:${hueOf(t.courseId)}"><div class="pl-main"><b>${esc(t.name)}</b><span>${esc(co?co.name:"")} · %${t.done} bitti</span></div>
+        <div class="pl-ed"><button class="pl-tag" data-pdiff="${t.id}" title="Zorluk — değiştirmek için bas">${DIFF[t.diff]||"Orta"}</button><button class="pl-tag" data-pw="${t.id}" title="Önem — değiştirmek için bas">önem: ${WEIGHT[t.weight]||"Orta"}</button><label class="pl-hrs" title="Bu gün bu konuya kaç saat?">bu gün <input type="number" min="0.25" step="0.5" data-mph="${iso}|${k}" value="${e.h}"> sa</label><button class="pl-tag pl-del" data-mpdel="${iso}|${k}" title="Bu günden çıkar">✕ Çıkar</button></div>
+        <b class="pl-h">${fmtH(+e.h||0)}</b></li>`; }).join("");
+    html+=`<div class="day pl-day${i===0?" today":""}"><div class="pl-date"><b>${dt.getDate()}</b><small>${dt.toLocaleDateString(LOC(),{month:"short"})}</small><span>${dt.toLocaleDateString(LOC(),{weekday:"short"})}</span></div>
+      <div class="pl-body"><div class="pl-top"><div><b>${i===0?"Bugün":i===1?"Yarın":dt.toLocaleDateString(LOC(),{weekday:"long"})}</b> <span class="muted">· ${L.length} konu · ${fmtH(tot)} / ${fmtH(cap)}</span>${tot>cap?` <span class="abs-left warn">fazla</span>`:""}</div>${hoursCtl(i)}</div>${school}
+      <ul class="pl-list">${list||`<li class="pl-empty">Henüz konu eklemedin.</li>`}</ul>
+      <div class="pl-add">${PICK.day===iso?pickerHTML(iso,L):`<button class="ghost pl-open" data-mpopen="${iso}">+ Konu ekle</button>`}</div></div></div>`; }
+  const planned=new Set(Object.entries(MP).filter(([d])=>d>=isoIn(0)).flatMap(([,L])=>L.map(e=>e.t)));
+  const miss=state.topics.filter(t=>t.done<100 && !planned.has(t.id));
+  if(miss.length) html+=`<div class="verdict tight" style="margin:10px 0 0">Henüz hiçbir güne eklenmemiş konular (${miss.length}): ${miss.map(t=>esc(t.name)).join(", ")}</div>`;
+  el.innerHTML=html;
+}
+document.addEventListener("change", e=>{ const D=e.target.dataset||{};
+  if(D.mph!=null){ const [iso,k]=D.mph.split("|"), L=(state.mplan||{})[iso]; if(!L||!L[+k]) return; const v=parseFloat(e.target.value); L[+k].h=v>0?v:0.5; save(); render(); } });
+document.addEventListener("click", e=>{ const b=e.target.closest("[data-mpdel],[data-pmode]"); if(!b) return;
+  if(b.dataset.pmode){ state.planMode=b.dataset.pmode; save(); render(); return; }
+  const [iso,k]=b.dataset.mpdel.split("|"), L=(state.mplan||{})[iso]; if(!L) return; L.splice(+k,1); if(!L.length) delete state.mplan[iso]; save(); render(); });
 function renderPlan(c){
-  const el = $("plan");
+  const el = $("plan"); const man=isManual();
+  document.querySelectorAll("#pModeSeg [data-pmode]").forEach(b=>b.classList.toggle("on",(b.dataset.pmode==="manual")===man));
+  $("pModeHint").textContent = man ? "" : "Konular otomatik dağıtılır. Zorluk, önem ya da süreye basarak değiştirebilirsin; plan hemen yeniden hesaplanır.";
   if(c.days==null){ el.innerHTML = `<div class="empty">Plan için sınav tarihini gir.</div>`; return; }
   if(c.days<=0){ el.innerHTML = `<div class="empty">Sınav tarihi bugün ya da geçmiş.</div>`; return; }
   if(!state.topics.length){ el.innerHTML = `<div class="empty">Plan için konu ekle.</div>`; return; }
   const {days, leftover} = c.sim;
+  if(isManual()){ renderManualPlan(c, el); return; }
   const fmtD = i => { const d=todayStart(); d.setDate(d.getDate()+i);
     return d.toLocaleDateString(LOC(),{weekday:"long", day:"numeric", month:"short"}); };
   const pendingLater = i => state.topics.some(t=>t.done<100 && availDay(t)>i);
