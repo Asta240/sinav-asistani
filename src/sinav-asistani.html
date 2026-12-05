@@ -743,6 +743,9 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
 /* ===== v1.3.2 Kurul notları ===== */
 .note-chip{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:var(--accent-soft);border:1px solid var(--accent);color:var(--ink);font-size:13.5px;font-weight:700;text-decoration:none}
 .note-chip:hover{background:var(--accent);color:#fff}
+#kurulView:has([data-pane=notes]:not([style*="none"])) :is(#kSteps,#tabTip){display:none!important}
+#notesWrap iframe{display:block;width:100%;height:calc(100vh - 150px);min-height:560px;border:0;border-radius:16px;background:#fff;box-shadow:0 10px 30px -18px rgba(0,0,0,.6)}
+.tabs3{overflow-x:auto;scrollbar-width:none}.tabs3::-webkit-scrollbar{display:none}.tabs3 button{flex:0 0 auto}
 /* ===== v1.3.1 Anlaşılırlık ===== */
 .k-steps{display:flex;gap:6px 8px;flex-wrap:wrap;align-items:center;margin:0 0 12px;padding:10px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:13.5px}
 .k-steps>b{width:100%;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
@@ -959,6 +962,7 @@ table.wk td.tdy .cell{box-shadow:0 0 0 2px var(--accent)}
     <button data-tab="today" class="on"><span>🗓️</span>Program<small>ders programı ve sonraki günler</small></button>
     <button data-tab="plan"><span>📋</span>Çalışma planı<small>gün gün ne çalışacağın</small></button>
     <button data-tab="topics"><span>📚</span>Konular<small>dersler, konular, ilerleme</small></button>
+    <button data-tab="notes" id="notesTab" style="display:none"><span>📘</span>Slayt notları<small>konu anlatımı, testler, yanlışlar</small></button>
   </div>
   <div class="tip-box" id="tabTip" style="display:none"></div>
 
@@ -997,6 +1001,8 @@ table.wk td.tdy .cell{box-shadow:0 0 0 2px var(--accent)}
   <section class="card" id="weekCard" style="display:none;margin-bottom:16px"></section>
   <section class="card today-hero" id="todayHero" style="display:none"></section>
   </div>
+
+  <div class="tabpane" data-pane="notes" style="display:none"><div id="notesWrap"></div></div>
 
   <div class="tabpane" data-pane="plan" style="display:none">
   <div id="verdict"></div>
@@ -1077,7 +1083,7 @@ const $ = id => document.getElementById(id);
 // ===== İngilizce sözlük (TR → EN). Anahtar: ekranda görünen metin (boşluklar sadeleştirilmiş).
 // {#} = sayı, {*} = herhangi bir metin. Yeni Türkçe metin eklersen buraya İngilizcesini de ekle.
 const EN = {
-"Kurul 2 - Slayt Notları":"Block 2 - Slide Notes","Kurul slayt notları":"Block slide notes","Notu hazır olan kurulların sayfasında, kurul adının yanında slayt notları bağlantısı gösterilir. Notlarda konu anlatımları, testler ve yanlış defteri bulunur. İlk olarak Kurul 2 notları eklendi.":"Blocks with ready notes show a slide-notes link next to the block name. The notes include topic summaries, tests and a mistakes notebook. Block 2 notes were added first.",
+"Kurul 2 - Slayt Notları":"Block 2 - Slide Notes","Slayt notları":"Slide notes","konu anlatımı, testler, yanlışlar":"summaries, tests, mistakes","Kurul slayt notları":"Block slide notes","Notu hazır olan kurulların sayfasında Konular’ın yanında “Slayt notları” sekmesi gösterilir. Notlarda konu anlatımları, testler ve yanlış defteri bulunur. İlk olarak Kurul 2 notları eklendi.":"Blocks with ready notes show a “Slide notes” tab next to Topics. The notes include topic summaries, tests and a mistakes notebook. Block 2 notes were added first.",
 "Konuları işaretledikçe artar":"Grows as you mark topics","Bitirmen gereken toplam çalışma":"Total study you need to finish",
 "Çalışma planın henüz boş. Konuları günlere otomatik dağıtabilir ya da kendin seçebilirsin.":"Your study plan is empty. You can spread topics over the days automatically or pick them yourself.",
 "⚡ Otomatik plan yap":"⚡ Make plan automatically","✍️ Kendim seçeyim":"✍️ I'll pick myself","Bugüne konu eklemedin. İstersen soru çöz ya da tekrar yap.":"You haven't added a topic for today. You can solve questions or review.","✍️ Plana konu ekle":"✍️ Add topic to plan",
@@ -1624,7 +1630,7 @@ document.addEventListener("click", e=>{ const u=e.target.closest("#verFoot"); if
 // Kullanıcı görmediği sürümü açılışta bir kez görür; "Anladım" deyince root.settings.seenVer kaydedilir (cihazlar arası).
 const UPDATE_LOG = [
   { ver:"v1.3.2", date:"2026-12-06", items:[
-    ["YENİ","Kurul slayt notları","Notu hazır olan kurulların sayfasında, kurul adının yanında slayt notları bağlantısı gösterilir. Notlarda konu anlatımları, testler ve yanlış defteri bulunur. İlk olarak Kurul 2 notları eklendi."]]},
+    ["YENİ","Kurul slayt notları","Notu hazır olan kurulların sayfasında Konular’ın yanında “Slayt notları” sekmesi gösterilir. Notlarda konu anlatımları, testler ve yanlış defteri bulunur. İlk olarak Kurul 2 notları eklendi."]]},
   { ver:"v1.3.1", date:"2026-12-06", items:[
     ["YENİ","Başlarken adımları","Kurul sayfasının üstünde, kurulu kullanmaya başlamak için gereken üç adım ve hangi adımda olunduğu gösterilir."],
     ["DEĞİŞİKLİK","Daha anlaşılır kurul sayfası","Sekmeler ve özet kutuları kısa açıklamalarla gösterilir; ders programı olmayan kurullarda programın nasıl ekleneceği anlatılır."],
@@ -2086,7 +2092,8 @@ function switchTo(id){ setTimeout(()=>checkPublished(root.folders.find(f=>f.id==
 
 // ---- Görünüm: ana sayfa / kurul sayfası + yan menü ----
 let view = "home", navOpen = false, archOpen = false, tab = "today";
-function showTab(t){ if(t==="program") t="today"; tab=t; document.querySelectorAll("#kTabs [data-tab]").forEach(b=>b.classList.toggle("on", b.dataset.tab===t));
+function showTab(t){ if(t==="program") t="today"; if(t==="notes" && !notesOf(state)) t="today"; tab=t;
+  if(t==="notes"){ const n=notesOf(state), w=$("notesWrap"), fr=w.querySelector("iframe"); if(!fr || fr.getAttribute("src")!==n.u) w.innerHTML=`<iframe src="${n.u}" title="${esc(n.t)}"></iframe>`; } document.querySelectorAll("#kTabs [data-tab]").forEach(b=>b.classList.toggle("on", b.dataset.tab===t));
   document.querySelectorAll(".tabpane").forEach(p=>p.style.display = p.dataset.pane===t ? "" : "none"); saveLast(); }
 // Siteyi kapatıp açınca en son açık sayfaya dön (localStorage sa-last)
 const LAST_VIEWS=["home","add","settings","faq","updates","notes","kurul","track","arch"];
@@ -2702,7 +2709,7 @@ function renderFolders(){
   $("demoBtn").style.display = (state.isDefault || (state.name==="1. Kurul" && !state.courses.length)) ? "" : "none";
   const d = state.examDate ? new Date(state.examDate+"T00:00:00").toLocaleDateString(LOC(),{day:"numeric",month:"long"}) : "";
   const title = folderForm ? `<form class="folder-form" id="folderForm"><input id="fName" placeholder="${folderForm==="new"?"Yeni kurul adı, ör. Dönem 2 – 3. Kurul":""}" value="${folderForm==="rename"?esc(state.name):""}" required><button type="submit">${folderForm==="rename"?"Kaydet":"Kurulu oluştur"}</button><button type="button" class="ghost" data-fcancel="1">Vazgeç</button></form>`
-    : `<button class="ghost back-btn" data-fback="1" title="Kurul listesine dön">${state.archived?"← Arşiv":"← Kurullar"}</button><h2>${esc(state.name)}</h2>${d?`<span class="muted">Sınav: ${d}</span>`:""}${notesOf(state)?`<a class="note-chip" href="${notesOf(state).u}" target="_blank" rel="noopener">📘 ${esc(notesOf(state).t)}</a>`:""}${gradeChip(state)}${analysisChip(state)}`;
+    : `<button class="ghost back-btn" data-fback="1" title="Kurul listesine dön">${state.archived?"← Arşiv":"← Kurullar"}</button><h2>${esc(state.name)}</h2>${d?`<span class="muted">Sınav: ${d}</span>`:""}${gradeChip(state)}${analysisChip(state)}`;
   const tools = folderForm ? "" : `<div class="folder-tools"><button class="ghost more-btn" data-fmore="1" title="Kurul işlemleri" aria-label="Kurul işlemleri" aria-expanded="${fMenu?"true":"false"}">⋯</button>${fMenu?`<div class="fmenu">${SA && state.courses.length && !state.fromLib ? (state.publishedId ? `<button data-funpub="1">🌍 Kütüphaneden kaldır</button>` : `<button data-fpub="1">🌍 Kütüphaneye paylaş</button>`) : ""}<button data-fshare="1">🔗 Paylaş</button><button data-fcode="1">📥 Kod ile güncelle</button><button data-frename="1">✏️ Adını değiştir</button><button data-farch="1">${state.archived?"📤 Arşivden çıkar":"🗄️ Arşivle"}</button><button class="danger" data-fdel="1">🗑️ Kurulu sil</button></div>`:""}</div>`;
   const banner = state.archived && !folderForm ? `<div class="arch-banner">Bu kurul arşivde — menüde "Kurullarım" yerine "Arşiv" altında duruyor. <button class="ghost" data-farch="1">Arşivden çıkar</button></div>` : "";
   const setup = setupMissing(state) && !folderForm ? `<div class="setup-banner"><div><b>Kurulunu hazırla</b> <span class="muted">· planın çıkması için:</span>
@@ -2938,6 +2945,7 @@ function render(){
   renderWeek();
   renderAbsence();
   renderSteps(c);
+  { const n=notesOf(state); $("notesTab").style.display = n ? "" : "none"; if(!n && tab==="notes") showTab("today"); }
   $("aiCard").style.display = (aiReady && state.topics.length) ? "" : "none";
 }
 

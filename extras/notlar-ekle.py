@@ -16,6 +16,8 @@ shim = ('<script>/* Sınav Asistanı: bu not sayfasının kayıtları (testler, 
         'S.getItem=function(k){return g.call(this,P+k)};S.setItem=function(k,v){return s.call(this,P+k,v)};'
         'S.removeItem=function(k){return r.call(this,P+k)}}catch(e){}})();</script>' % no)
 h = re.sub(r"(<head[^>]*>)", r"\1\n" + shim.replace("\\", "\\\\"), h, count=1)
+if "/*SA-menu*/" not in h:
+    h = h.replace("</body>", '<script>/*SA-menu*/addEventListener("load",function(){try{document.getElementById("mbtn").click()}catch(e){}});</script>\n</body>', 1)
 out = R / "notlar" / f"kurul-{no}.html"
 out.write_text(h, encoding="utf-8")
 p = R / "src" / "sinav-asistani.html"; s = p.read_text(encoding="utf-8")
