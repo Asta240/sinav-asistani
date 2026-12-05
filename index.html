@@ -740,6 +740,15 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
 .tb{font-style:normal;display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:12px;font-weight:800}
 .att-ask{border:1px solid var(--warn,#f59e0b);background:color-mix(in srgb,#f59e0b 12%,transparent);border-radius:12px;padding:12px 14px;margin:0 0 12px;font-size:14px}
 .att-ask b{display:block}.att-ask span{color:var(--muted);font-size:13px}
+.pl-week{margin:0 0 12px;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--card) 70%,transparent)}
+.pl-week>summary{cursor:pointer;list-style:none;padding:12px 16px;display:flex;gap:6px 10px;align-items:baseline;flex-wrap:wrap}
+.pl-week>summary::-webkit-details-marker{display:none}
+.pl-week>summary::before{content:"▸";color:var(--accent);display:inline-block;transition:transform .2s}
+.pl-week[open]>summary::before{transform:rotate(90deg)}
+.pl-week>summary b{font-size:16px}
+.pl-wk-s{margin-left:auto;font-size:13px;font-weight:700;color:var(--accent)}
+.pl-wk-b{padding:0 10px 6px}
+@media(max-width:600px){.pl-wk-b{padding:0 6px 4px}.pl-week>summary{padding:12px}}
 /* ===== v1.3.2 Kurul notları ===== */
 .note-chip{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:var(--accent-soft);border:1px solid var(--accent);color:var(--ink);font-size:13.5px;font-weight:700;text-decoration:none}
 .note-chip:hover{background:var(--accent);color:#fff}
@@ -1342,7 +1351,7 @@ const EN = {
 "📖 Bugün derste: {*}":"📖 In lecture today: {*}","— {#} sa":"— {#} h","— {#} sa ✓ biter":"— {#} h ✓ finishes","✓ biter":"✓ finishes","{*} · yapıldı":"{*} · done",
 "Sonraki günler":"Coming days","Kalan {*} günü göster":"Show the remaining {*} days","Genel tekrar: özetler, kendi notların, çıkmış sorular":"General review: summaries, your notes, past questions",
 "sınavdan önceki gün":"the day before the exam","Kalan günlerde soru çöz ve tekrar yap.":"Solve questions and review in the remaining days.","🎉 Her şey bitmiş!":"🎉 Everything is done!",
-"Bu hafta":"This week","Bu hafta ders yok.":"No lectures this week.","‹ Önceki":"‹ Previous","Sonraki ›":"Next ›","Saat":"Time","Ders":"Course","Konu":"Topic",
+"Bu hafta":"This week","{#}. hafta":"Week {#}","Gelecek hafta":"Next week","{#} konu · {*}":"{#} topics · {*}","Bu hafta ders yok.":"No lectures this week.","‹ Önceki":"‹ Previous","Sonraki ›":"Next ›","Saat":"Time","Ders":"Course","Konu":"Topic",
 "Ders programı yok. PDF Ayırıcı'dan aldığın kurul kodunu yukarıdaki \"📥 Kurul kodu ekle\" ile yükle — ilerlemen silinmeden saat, ders, konu ve hoca buraya gelir.":"No timetable. Load the block code from the PDF Splitter with \"📥 Add block code\" above — times, courses, topics and lecturers appear here without losing your progress.",
 "Devamsızlık":"Absence","Katıldım":"Attended","Gelmedim":"Absent","✓ katıldım":"✓ attended","✗ gelmedim":"✗ absent","Bütün gün:":"Whole day:","Bütün gün katıldım":"Attended the whole day","Bütün gün gelmedim":"Absent the whole day",
 "Hakkım (saat)":"Allowance (hours)","Programda ya da Bugün kartında ✓ katıldım / ✗ gelmedim işaretle.":"Mark ✓ attended / ✗ absent in the timetable or on the Today card.",
@@ -3492,10 +3501,23 @@ document.addEventListener("click", e=>{ const b=e.target.closest("[data-mpopen],
     PICK.sel.forEach(id=>{ const t=state.topics.find(x=>x.id===id); if(t && !L.some(x=>x.t===id)) L.push({t:id,h:Math.max(0.5,Math.min(2,Math.round(remHours(t)*2)/2))}); });
     const n=PICK.sel.size; PICK.day=null; PICK.sel=new Set(); save(); render(); toast("✓ "+n+" konu eklendi",""); return; }
   if(lastC) renderPlan(lastC); });
+// Çalışma planı haftalara bölünür (Pazartesi–Pazar); açık/kapalı durumu hatırlanır
+const PLAN_WK=new Set();
+function weekGroups(statsOf){ let cur=null, n=0; 
+  return { at(dt){ const mo=mondayOf(dt), m=toISO(mo); if(m===cur) return ""; const close=cur?`</div></details>`:""; cur=m; n++;
+      const end=new Date(mo); end.setDate(end.getDate()+6); const st=statsOf(m);
+      const open = PLAN_WK.has(m) ? true : PLAN_WK.has("x"+m) ? false : n===1;
+      const rng = mo.getMonth()===end.getMonth() ? `${mo.getDate()}–${end.toLocaleDateString(LOC(),{day:"numeric",month:"short"})}` : `${mo.toLocaleDateString(LOC(),{day:"numeric",month:"short"})} – ${end.toLocaleDateString(LOC(),{day:"numeric",month:"short"})}`;
+      return close+`<details class="pl-week" data-wk="${m}"${open?" open":""}><summary><b>${(w=>w<=0?"Bu hafta":w===1?"Gelecek hafta":(w+1)+". hafta")(Math.round((mo-mondayOf(todayStart()))/(7*864e5)))}</b><span class="muted">${rng}</span><span class="pl-wk-s">${st.k} konu · ${fmtH(st.h)}</span></summary><div class="pl-wk-b">`; },
+    end(){ return cur?`</div></details>`:""; } }; }
+const wkStats = (pairs) => { const M={}; pairs.forEach(([dt,k,h])=>{ const m=toISO(mondayOf(dt)); const o=M[m]||(M[m]={k:0,h:0}); o.k+=k; o.h+=h; }); return m=>M[m]||{k:0,h:0}; };
+document.addEventListener("toggle", e=>{ const d=e.target; if(!d.matches || !d.matches(".pl-week")) return; const m=d.dataset.wk;
+  PLAN_WK.delete(m); PLAN_WK.delete("x"+m); PLAN_WK.add(d.open?m:"x"+m); }, true);
 function renderManualPlan(c, el){
   const MP=state.mplan||{}, n=c.days;
   let html=`<p class="muted" style="margin:0 0 12px;font-size:13px">Her güne çalışacağın konuları kendin ekle. Bugüne eklediklerin Program sekmesindeki Bugün kartında ✓ ile işaretlenir.</p>`;
-  for(let i=0;i<n;i++){ const iso=isoIn(i), dt=todayStart(); dt.setDate(dt.getDate()+i); const L=MP[iso]||[];
+  const WG=weekGroups(wkStats([...Array(n)].map((_,i)=>{ const dt=todayStart(); dt.setDate(dt.getDate()+i); const L=MP[isoIn(i)]||[]; return [dt, L.length, L.reduce((a,e)=>a+(+e.h||0),0)]; })));
+  for(let i=0;i<n;i++){ const iso=isoIn(i), dt=todayStart(); dt.setDate(dt.getDate()+i); const L=MP[iso]||[]; html+=WG.at(dt);
     const tot=L.reduce((a,e)=>a+(+e.h||0),0), cap=hoursOn(i);
     const ses=(state.sessions||[]).filter(r=>r.date===iso);
     const school=ses.length?`<details class="classes"><summary>🏫 Okulda ${ses.length} saat ders: ${[...new Set(ses.map(r=>r.course))].map(esc).join(", ")}</summary><ul>${ses.sort((a,b)=>(a.time||"").localeCompare(b.time||"")).map(r=>`<li><span class="t">${esc((r.time||"").split("-")[0])}</span> <b>${esc(r.course)}</b>${r.topic?` — ${esc(r.topic)}`:""}</li>`).join("")}</ul></details>`:"";
@@ -3507,6 +3529,7 @@ function renderManualPlan(c, el){
       <div class="pl-body"><div class="pl-top"><div><b>${i===0?"Bugün":i===1?"Yarın":dt.toLocaleDateString(LOC(),{weekday:"long"})}</b> <span class="muted">· ${L.length} konu · ${fmtH(tot)} / ${fmtH(cap)}</span>${tot>cap?` <span class="abs-left warn">fazla</span>`:""}</div>${hoursCtl(i)}</div>${school}
       <ul class="pl-list">${list||`<li class="pl-empty">Henüz konu eklemedin.</li>`}</ul>
       <div class="pl-add">${PICK.day===iso?pickerHTML(iso,L):`<button class="ghost pl-open" data-mpopen="${iso}">+ Konu ekle</button>`}</div></div></div>`; }
+  html+=WG.end();
   const planned=new Set(Object.entries(MP).filter(([d])=>d>=isoIn(0)).flatMap(([,L])=>L.map(e=>e.t)));
   const miss=state.topics.filter(t=>t.done<100 && !planned.has(t.id));
   if(miss.length) html+=`<div class="verdict tight" style="margin:10px 0 0">Henüz hiçbir güne eklenmemiş konular (${miss.length}): ${miss.map(t=>esc(t.name)).join(", ")}</div>`;
@@ -3533,8 +3556,10 @@ function renderPlan(c){
   if(!state.startDate && state.topics.some(t=>!t.date && t.done<100))
     html += `<p class="muted" style="margin:0 0 10px">💡 Yukarıya <b>kurul başlangıcını</b> girersen, tarihi olmayan konuların ne zaman işleneceğini tahmin edip plana ona göre koyarım.</p>`;
   const show = planAll ? days.length : Math.min(days.length, 8);
+  const WG=weekGroups(wkStats(days.slice(1,show).map((d,j)=>{ const dt=todayStart(); dt.setDate(dt.getDate()+j+1); return [dt, d.items.length, d.items.reduce((a,it)=>a+it.h,0)]; })));
   for(let i=1;i<show;i++){
     const d = days[i];
+    { const x=todayStart(); x.setDate(x.getDate()+i); html+=WG.at(x); }
     const dayISO = (()=>{ const x=todayStart(); x.setDate(x.getDate()+i); return toISO(x); })();
     const ses = (state.sessions||[]).filter(r=>r.date===dayISO).sort((a,b)=>(a.time||"").localeCompare(b.time||""));
     const newly = ses.length
@@ -3551,6 +3576,7 @@ function renderPlan(c){
     html += `<div class="day pl-day"><div class="pl-date"><b>${dt.getDate()}</b><small>${dt.toLocaleDateString(LOC(),{month:"short"})}</small><span>${dt.toLocaleDateString(LOC(),{weekday:"short"})}</span></div>
       <div class="pl-body"><div class="pl-top"><div><b>${i===1?"Yarın":dt.toLocaleDateString(LOC(),{weekday:"long"})}</b> <span class="muted">· ${d.items.length} konu · ${fmtH(tot)}</span></div>${hoursCtl(i)}</div>${newly}<ul class="pl-list">${list}</ul></div></div>`;
   }
+  html+=WG.end();
   if(days.length>show) html += `<button class="ghost" id="planMore" style="width:100%;margin-bottom:10px">Kalan ${days.length-show} günü göster</button>`;
   else if(planAll && days.length>8) html += `<button class="ghost" id="planMore" style="width:100%;margin-bottom:10px">Daha az göster</button>`;
   for(let k=c.days-revDays(c.days); k<c.days; k++){
