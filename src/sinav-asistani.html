@@ -773,13 +773,6 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
 /* bugün kartı */
 #kurulView .today-hero .hero-h{background:color-mix(in srgb,var(--accent) 7%,transparent)}
 #kurulView .today-hero .hero-h h2{font-size:21px}
-/* yetişir mi: küçük hap, basınca ayrıntı */
-#kurulView #verdict .verdict{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;max-width:100%;padding:6px 14px;border-radius:99px;font-size:13px;margin:0 0 14px;cursor:pointer;user-select:none}
-#kurulView #verdict .verdict::after{content:"▾";opacity:.6;font-size:11px}
-#kurulView #verdict .verdict small{display:none}
-#kurulView #verdict.open .verdict{border-radius:14px;padding:10px 14px}
-#kurulView #verdict.open .verdict small{display:block;flex-basis:100%;margin:2px 0 0}
-#kurulView #verdict.open .verdict::after{content:"▴"}
 /* v1.3.1 sade şablon: üstte 4 küçük kutu */
 .k-top{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:14px}
 .k-top .stats{display:contents}
@@ -806,6 +799,26 @@ table.wk td.tdy .cell{box-shadow:0 0 0 2px var(--accent)}
 #kurulView #todayHero .hero-col:first-child{display:none}
 #kurulView #todayHero .hero-col+.hero-col{border:0}
 @media(max-width:700px){ .k-top{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px} }
+#kurulView .verdict{flex-direction:column;gap:4px;margin-bottom:14px}
+/* çalışma planı sekmesi */
+.pl-head{display:flex;flex-direction:column;gap:4px;margin-bottom:14px} .pl-head h2{margin:0} .pl-head .muted{font-size:13px}
+#kurulView .pl-day{display:flex;gap:14px;padding:14px;border-radius:16px;background:color-mix(in srgb,var(--accent) 3%,var(--card))}
+.pl-date{flex:none;width:58px;text-align:center;border-radius:14px;padding:8px 4px;background:var(--accent-soft);align-self:flex-start}
+.pl-date b{display:block;font-size:24px;line-height:1;color:var(--accent)} .pl-date small{display:block;font-size:11px;color:var(--muted);text-transform:uppercase}
+.pl-date span{display:block;margin-top:4px;font-size:12px;font-weight:700}
+.pl-body{flex:1;min-width:0}
+.pl-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px} .pl-top .hrs-ctl{margin:0}
+.pl-list{list-style:none;margin:6px 0 0;padding:0!important;display:flex;flex-direction:column;gap:8px}
+.pl-it{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;padding:10px 12px;border-radius:12px;border:1px solid var(--line);border-left:4px solid hsl(var(--h) 60% 50%);background:var(--card)}
+.pl-main b{display:block;font-size:14.5px} .pl-main span{font-size:12.5px;color:var(--muted)} .pl-end{font-style:normal;color:var(--good);font-weight:700}
+.pl-h{grid-row:1;grid-column:2;font-size:15px;background:hsl(var(--h) 60% 50% / .15);color:hsl(var(--h) 70% 60%);padding:4px 10px;border-radius:99px;white-space:nowrap}
+.pl-ed{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.pl-tag{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:3px 10px;font-size:12px;font-weight:600}
+.pl-tag:hover{border-color:var(--accent);color:var(--accent)}
+.pl-hrs{display:inline-flex;align-items:center;gap:4px;font-size:12px;color:var(--muted)} .pl-hrs input{width:62px;padding:3px 6px;font-size:12px;border-radius:8px}
+.pl-empty{color:var(--muted);font-size:13.5px}
+#kurulView .day.review{display:block}
+@media(max-width:600px){ #kurulView .pl-day{gap:10px;padding:10px} .pl-date{width:46px} .pl-date b{font-size:20px} }
 /* sonraki günler */
 #kurulView .day{border-radius:14px}
 @media(max-width:600px){ #folders{padding:14px 14px 16px} #folders .kurul-title h2{font-size:21px;padding-right:44px} #folders .folder-tools{top:10px;right:10px} #kurulView .tabs3 button{font-size:14px;padding:9px 6px} .k-top{gap:12px} }
@@ -907,6 +920,7 @@ table.wk td.tdy .cell{box-shadow:0 0 0 2px var(--accent)}
   <nav class="folders" id="folders"></nav>
   <div class="tabs3" id="kTabs">
     <button data-tab="today" class="on"><span>🗓️</span>Program<small>ders programı ve sonraki günler</small></button>
+    <button data-tab="plan"><span>📋</span>Çalışma planı<small>gün gün ne çalışacağın</small></button>
     <button data-tab="topics"><span>📚</span>Konular<small>dersler, konular, ilerleme</small></button>
   </div>
 
@@ -941,12 +955,15 @@ table.wk td.tdy .cell{box-shadow:0 0 0 2px var(--accent)}
     <button class="card stat abs-mini" id="absMini" type="button" style="display:none"></button>
   </section>
   </div>
-  <div id="verdict"></div>
   <section class="card att-card" id="absCard" style="display:none"></section>
   <section class="card" id="weekCard" style="display:none;margin-bottom:16px"></section>
   <section class="card today-hero" id="todayHero" style="display:none"></section>
+  </div>
+
+  <div class="tabpane" data-pane="plan" style="display:none">
+  <div id="verdict"></div>
   <section class="card k-next">
-    <h2>Sonraki günler</h2>
+    <div class="pl-head"><h2>Sonraki günler</h2><span class="muted">Konunun zorluğuna, önemine ya da süresine basarak değiştirebilirsin; plan hemen yeniden hesaplanır.</span></div>
     <div id="plan"></div>
   </section>
   </div>
@@ -1198,7 +1215,7 @@ const EN = {
 "\"{*}\" kurulu silinsin mi?":"Delete the block \"{*}\"?","İçindeki bütün dersler, konular ve ilerlemen silinecek.":"All courses, topics and your progress in it will be deleted.",
 "+ Aldığım notu yaz":"+ Enter my grade","Bu kurul sınavından kaç aldın?":"What did you score on this block exam?","Notu sil":"Delete grade","· not girilmedi":"· no grade entered","ör. 78,5":"e.g. 78.5",
 // --- kurul sayfası
-"Kurul sayfası yenilendi":"Block page redesigned","🚫 Devamsızlık":"🚫 Absences","hakkını gir ▾":"enter allowance ▾","kalan hak ▾":"allowance left ▾","{#} sa aştın":"{#} h over","Bugün ve Program sekmeleri tek bir Program sekmesinde birleştirildi; kurul açıldığında ilk bu sekme görünür.":"The Today and Timetable tabs were merged into a single Timetable tab, which opens first when you open a block.","Üstte özet kutuları":"Summary tiles on top","Sınava kalan süre, ilerleme, kalan iş ve devamsızlık üstte küçük kutularda gösterilir; devamsızlık tablosu kutuya basınca açılır.":"Time to the exam, progress, remaining work and absences are shown in small tiles at the top; tap the absences tile to open the table.","Haftalık programda bugün":"Today in the weekly timetable","Bugünün dersleri haftalık programda vurgulanır; Bugün kartında yalnızca çalışma listesi kalır.":"Today's lectures are highlighted in the weekly timetable; the Today card now only shows the study list.","Bugün":"Today","Konular":"Topics","Program":"Timetable","günün dersleri ve çalışman":"today's lectures and your study","dersler, konular, ilerleme":"courses, topics, progress","ders programı ve sonraki günler":"timetable and the coming days",
+"Kurul sayfası yenilendi":"Block page redesigned","Çalışma planı":"Study plan","gün gün ne çalışacağın":"what to study day by day","Konunun zorluğuna, önemine ya da süresine basarak değiştirebilirsin; plan hemen yeniden hesaplanır.":"Tap a topic's difficulty, importance or duration to change it; the plan is recalculated right away.","✓ bu gün biter":"✓ finishes this day","önem: {*}":"importance: {*}","toplam":"total","Zorluk — değiştirmek için bas":"Difficulty — tap to change","Önem — değiştirmek için bas":"Importance — tap to change","🚫 Devamsızlık":"🚫 Absences","hakkını gir ▾":"enter allowance ▾","kalan hak ▾":"allowance left ▾","{#} sa aştın":"{#} h over","Bugün ve Program sekmeleri tek bir Program sekmesinde birleştirildi; sonraki günlerin planı ayrı Çalışma planı sekmesine taşındı ve oradan konuların zorluk, önem ve süresi değiştirilebilir.":"The Today and Timetable tabs were merged into a single Timetable tab; the plan for the coming days moved to a separate Study plan tab, where topic difficulty, importance and duration can be changed.","Üstte özet kutuları":"Summary tiles on top","Sınava kalan süre, ilerleme, kalan iş ve devamsızlık üstte küçük kutularda gösterilir; devamsızlık tablosu kutuya basınca açılır.":"Time to the exam, progress, remaining work and absences are shown in small tiles at the top; tap the absences tile to open the table.","Haftalık programda bugün":"Today in the weekly timetable","Bugünün dersleri haftalık programda vurgulanır; Bugün kartında yalnızca çalışma listesi kalır.":"Today's lectures are highlighted in the weekly timetable; the Today card now only shows the study list.","Bugün":"Today","Konular":"Topics","Program":"Timetable","günün dersleri ve çalışman":"today's lectures and your study","dersler, konular, ilerleme":"courses, topics, progress","ders programı ve sonraki günler":"timetable and the coming days",
 "Sınav tarihini gir":"Enter the exam date","Sınav haftası başlangıcı":"Exam week starts","Günde kaç saat çalışabilirsin?":"How many hours can you study per day?",
 "1 saat ders = kaç saat çalışma?":"1 lecture hour = how many study hours?","{#} saat ders = kaç saat çalışma?":"{#} lecture hour = how many study hours?","Son günü genel tekrara ayır":"Keep the last day for general review",
 "Kurul (dersler) başlangıcı":"Block (lectures) start","Kurul (dersler) başlangıcı — isteğe bağlı":"Block (lectures) start — optional",
@@ -1559,7 +1576,7 @@ document.addEventListener("click", e=>{ const u=e.target.closest("#verFoot"); if
 // Kullanıcı görmediği sürümü açılışta bir kez görür; "Anladım" deyince root.settings.seenVer kaydedilir (cihazlar arası).
 const UPDATE_LOG = [
   { ver:"v1.3.0", date:"2026-12-06", items:[
-    ["DEĞİŞİKLİK","Kurul sayfası yenilendi","Bugün ve Program sekmeleri tek bir Program sekmesinde birleştirildi; kurul açıldığında ilk bu sekme görünür."],
+    ["DEĞİŞİKLİK","Kurul sayfası yenilendi","Bugün ve Program sekmeleri tek bir Program sekmesinde birleştirildi; sonraki günlerin planı ayrı Çalışma planı sekmesine taşındı ve oradan konuların zorluk, önem ve süresi değiştirilebilir."],
     ["DEĞİŞİKLİK","Üstte özet kutuları","Sınava kalan süre, ilerleme, kalan iş ve devamsızlık üstte küçük kutularda gösterilir; devamsızlık tablosu kutuya basınca açılır."],
     ["DEĞİŞİKLİK","Haftalık programda bugün","Bugünün dersleri haftalık programda vurgulanır; Bugün kartında yalnızca çalışma listesi kalır."]]},
   { ver:"v1.2.9", date:"2026-12-05", items:[
@@ -2052,7 +2069,7 @@ function restoreLast(){
   let L=null; try{ L=JSON.parse(localStorage.getItem("sa-last")||"null"); }catch(e){}
   if(!L || !LAST_VIEWS.includes(L.v) || L.v==="home"){ try{ history.replaceState({v:"home"},""); }catch(e){} return; }
   RESTORING=true;
-  try{ if(L.v==="kurul"){ const f=(root.folders||[]).find(x=>x.id===L.id); if(f){ switchTo(f.id); if(["today","topics","program"].includes(L.t)) showTab(L.t); } }
+  try{ if(L.v==="kurul"){ const f=(root.folders||[]).find(x=>x.id===L.id); if(f){ switchTo(f.id); if(["today","topics","program","plan"].includes(L.t)) showTab(L.t); } }
     else showView(L.v); }
   finally{ RESTORING=false; saveLast(); try{ history.replaceState(view==="kurul"?{v:"kurul",id:root.activeId}:{v:view},""); }catch(e){} }
 }
@@ -2857,7 +2874,6 @@ function render(){
   $("aiCard").style.display = (aiReady && state.topics.length) ? "" : "none";
 }
 
-$("verdict").addEventListener("click", ()=>$("verdict").classList.toggle("open"));
 function skimList(c){
   // En düşük öncelikliden başlayarak açığı kapatacak kadar konu seç
   let gap = c.need - c.capacity, out=[];
@@ -3175,6 +3191,9 @@ document.addEventListener("change", e=>{ const k=e.target.dataset && e.target.da
   if(k==="__total"){ if(isNaN(v)) delete state.absLimitTotal; else state.absLimitTotal=v; }
   else { state.absLimit=state.absLimit||{}; if(isNaN(v)) delete state.absLimit[k]; else state.absLimit[k]=v; }
   save(); renderAbsence(); });
+document.addEventListener("click", e=>{ const b=e.target.closest("[data-pdiff],[data-pw]"); if(!b) return; const t=state.topics.find(x=>x.id===(b.dataset.pdiff||b.dataset.pw)); if(!t) return;
+  if(b.dataset.pdiff) t.diff=(t.diff||2)%3+1; else t.weight=(t.weight||2)%3+1; save(); render(); });
+document.addEventListener("change", e=>{ const id=e.target.dataset && e.target.dataset.phours; if(!id) return; const t=state.topics.find(x=>x.id===id); if(!t) return; const v=parseFloat(e.target.value); t.hours=v>0?v:0; save(); render(); });
 let absOpen=false;
 $("absMini").addEventListener("click", ()=>{ absOpen=!absOpen; renderAbsence(); });
 document.addEventListener("click", e=>{ const b=e.target.closest("[data-absmode]"); if(!b) return; state.absMode=b.dataset.absmode; save(); renderAbsence(); });
@@ -3305,9 +3324,14 @@ function renderPlan(c){
           ses.map(r=>`<li><span class="t">${esc((r.time||"").split("-")[0])}</span> <b>${esc(r.course)}</b>${r.topic?` — ${esc(r.topic)}`:""}${r.type==="uygulama"?` <span class="muted">(uygulama)</span>`:""}</li>`).join("")}</ul></details>
         <div class="muted" style="margin:6px 0 2px">📚 Okul sonrası çalışma:</div>`
       : d.newly.length ? `<div class="muted" style="margin-bottom:4px">📖 Bugün derste: ${d.newly.map(esc).join(", ")}</div>` : "";
-    const list = d.items.length ? d.items.map(it=>`<li style="--h:${hueOf(it.cid)}"><span class="dot"></span><b>${esc(it.name)}</b> — ${fmtH(it.h)}${it.last?" ✓ biter":""}</li>`).join("")
-      : `<li>${pendingLater(i) ? "İşlenmiş konuların hepsi planlandı — tekrar yap / soru çöz, yeni konular derste işlenince plana girecek" : "Boş — soru çöz / zayıf konuları tekrar et"}</li>`;
-    html += `<div class="day ${i===0?"today":""}"><div class="day-h">${i===0?"Bugün":fmtD(i)}<span>${i===0?fmtD(0):""}</span></div>${hoursCtl(i)}${newly}<ul>${list}</ul></div>`;
+    const tot=d.items.reduce((a,it)=>a+it.h,0), dt=todayStart(); dt.setDate(dt.getDate()+i);
+    const list = d.items.length ? d.items.map(it=>{ const t=it.topic||{}, c=courseOf(t);
+        return `<li class="pl-it" style="--h:${hueOf(it.cid)}"><div class="pl-main"><b>${esc(it.name)}</b><span>${esc(c?c.name:"")}${it.last?` · <em class="pl-end">✓ bu gün biter</em>`:""}</span></div>
+          <div class="pl-ed"><button class="pl-tag" data-pdiff="${t.id}" title="Zorluk — değiştirmek için bas">${DIFF[t.diff]||"Orta"}</button><button class="pl-tag" data-pw="${t.id}" title="Önem — değiştirmek için bas">önem: ${WEIGHT[t.weight]||"Orta"}</button><label class="pl-hrs" title="Bu konunun toplam süresi (saat)">toplam <input type="number" min="0.25" step="0.5" data-phours="${t.id}" value="${Math.round(topicHours(t)*2)/2}"> sa</label></div>
+          <b class="pl-h">${fmtH(it.h)}</b></li>`; }).join("")
+      : `<li class="pl-empty">${pendingLater(i) ? "İşlenmiş konuların hepsi planlandı — tekrar yap / soru çöz, yeni konular derste işlenince plana girecek" : "Boş — soru çöz / zayıf konuları tekrar et"}</li>`;
+    html += `<div class="day pl-day"><div class="pl-date"><b>${dt.getDate()}</b><small>${dt.toLocaleDateString(LOC(),{month:"short"})}</small><span>${dt.toLocaleDateString(LOC(),{weekday:"short"})}</span></div>
+      <div class="pl-body"><div class="pl-top"><div><b>${i===1?"Yarın":dt.toLocaleDateString(LOC(),{weekday:"long"})}</b> <span class="muted">· ${d.items.length} konu · ${fmtH(tot)}</span></div>${hoursCtl(i)}</div>${newly}<ul class="pl-list">${list}</ul></div></div>`;
   }
   if(days.length>show) html += `<button class="ghost" id="planMore" style="width:100%;margin-bottom:10px">Kalan ${days.length-show} günü göster</button>`;
   else if(planAll && days.length>8) html += `<button class="ghost" id="planMore" style="width:100%;margin-bottom:10px">Daha az göster</button>`;
