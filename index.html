@@ -741,6 +741,53 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
 .tb{font-style:normal;display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:12px;font-weight:800}
 .att-ask{border:1px solid var(--warn,#f59e0b);background:color-mix(in srgb,#f59e0b 12%,transparent);border-radius:12px;padding:12px 14px;margin:0 0 12px;font-size:14px}
 .att-ask b{display:block}.att-ask span{color:var(--muted);font-size:13px}
+/* ===== v1.3.0 Kurul sayfası yenileme ===== */
+#kurulView{--kr:20px}
+#kurulView .card{border-radius:var(--kr);box-shadow:0 1px 0 color-mix(in srgb,var(--ink) 4%,transparent),0 10px 30px -22px color-mix(in srgb,var(--accent) 60%,transparent)}
+#kurulView h2{letter-spacing:-.015em}
+#kurulView .card>h2,#kurulView .k-next>h2{display:flex;align-items:center;gap:10px}
+#kurulView .card>h2::before{content:"";width:4px;height:18px;border-radius:4px;background:var(--accent);flex:none}
+/* başlık bandı */
+#folders{position:relative;padding:18px 20px;border-radius:var(--kr);border:1px solid color-mix(in srgb,var(--accent) 30%,var(--line));
+  background:radial-gradient(120% 140% at 0% 0%,color-mix(in srgb,var(--accent) 22%,transparent),transparent 60%),linear-gradient(135deg,color-mix(in srgb,var(--accent) 10%,var(--card)),var(--card));margin-bottom:16px}
+#folders .kurul-title{margin:0;row-gap:6px}
+#folders .kurul-title h2{font-size:26px;font-weight:800;flex-basis:100%;order:2}
+#folders .kurul-title .back-btn{order:1;background:color-mix(in srgb,var(--card) 70%,transparent);border-radius:99px;padding:5px 12px;font-size:13px}
+#folders .kurul-title>.muted{order:3;background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--ink);border-radius:99px;padding:4px 11px;font-size:13px;font-weight:600}
+#folders .kurul-title>*:not(h2):not(.back-btn):not(.muted){order:4}
+#folders .folder-tools{position:absolute;top:14px;right:14px}
+#folders .setup-banner,#folders .arch-banner{margin-top:12px}
+/* sekmeler: tam genişlik */
+#kurulView .tabs3{display:flex;width:100%;padding:5px;margin-bottom:18px}
+#kurulView .tabs3 button{flex:1;justify-content:center;padding:10px 12px;font-size:15px;transition:background .15s,color .15s}
+#kurulView .tabs3 button.on{box-shadow:0 6px 18px -8px var(--accent)}
+/* üst sıra: devamsızlık + geri sayım */
+.k-top{display:grid;gap:16px;margin-bottom:16px;align-items:stretch}
+.k-top>.card{margin:0!important}
+@media(min-width:1100px){ .k-top:has(#absCard:not([style*="none"])):has(#cdCard:not([style*="none"])){grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)} }
+#kurulView .cd-card{background:linear-gradient(150deg,color-mix(in srgb,var(--accent) 16%,var(--card)),var(--card) 70%);border-color:color-mix(in srgb,var(--accent) 35%,var(--line))}
+#kurulView .cd-card .lbl{font-weight:800;font-size:15px}
+#kurulView .cd-nums{gap:8px}
+#kurulView .cd-nums div{background:color-mix(in srgb,var(--card) 55%,transparent);border:1px solid color-mix(in srgb,var(--accent) 25%,transparent)}
+#kurulView .att-card h2{font-size:18px}
+#kurulView .abs{width:100%}
+/* geri sayım varken "Kalan süre" kutusu tekrar etmesin */
+#kurulView .stats{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+#kurulView .k-top:has(#cdCard:not([style*="none"])) ~ .stats .stat.count{display:none}
+#kurulView .stat .bar{height:8px;border-radius:99px}
+/* bugün kartı */
+#kurulView .today-hero .hero-h{background:color-mix(in srgb,var(--accent) 7%,transparent)}
+#kurulView .today-hero .hero-h h2{font-size:21px}
+/* yetişir mi: küçük hap, basınca ayrıntı */
+#kurulView #verdict .verdict{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;max-width:100%;padding:6px 14px;border-radius:99px;font-size:13px;margin:0 0 14px;cursor:pointer;user-select:none}
+#kurulView #verdict .verdict::after{content:"▾";opacity:.6;font-size:11px}
+#kurulView #verdict .verdict small{display:none}
+#kurulView #verdict.open .verdict{border-radius:14px;padding:10px 14px}
+#kurulView #verdict.open .verdict small{display:block;flex-basis:100%;margin:2px 0 0}
+#kurulView #verdict.open .verdict::after{content:"▴"}
+/* sonraki günler */
+#kurulView .day{border-radius:14px}
+@media(max-width:600px){ #folders{padding:14px 14px 16px} #folders .kurul-title h2{font-size:21px;padding-right:44px} #folders .folder-tools{top:10px;right:10px} #kurulView .tabs3 button{font-size:14px;padding:9px 6px} .k-top{gap:12px} }
 </style>
 </head>
 <body data-view="home">
@@ -838,9 +885,8 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
   <div id="kurulView" style="display:none">
   <nav class="folders" id="folders"></nav>
   <div class="tabs3" id="kTabs">
-    <button data-tab="today" class="on"><span>📅</span>Bugün<small>günün dersleri ve çalışman</small></button>
+    <button data-tab="today" class="on"><span>🗓️</span>Program<small>ders programı ve sonraki günler</small></button>
     <button data-tab="topics"><span>📚</span>Konular<small>dersler, konular, ilerleme</small></button>
-    <button data-tab="program"><span>🗓️</span>Program<small>ders programı ve sonraki günler</small></button>
   </div>
 
   <div class="tabpane" data-pane="topics" style="display:none">
@@ -865,8 +911,12 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
   </div>
 
   <div class="tabpane" data-pane="today">
-  <section class="card today-hero" id="todayHero" style="display:none"></section>
+  <div class="k-top">
+  <section class="card att-card" id="absCard" style="display:none"></section>
+  <section class="card cd-card count" id="cdCard" style="display:none"></section>
+  </div>
   <div id="verdict"></div>
+  <section class="card today-hero" id="todayHero" style="display:none"></section>
   <!-- ÖZET -->
   <section class="grid stats">
     <div class="card stat count"><div class="k">Kalan süre</div><div class="v" id="sDays">–</div><div class="d" id="sDaysD">Sınav tarihini gir</div></div>
@@ -874,13 +924,8 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
     <div class="card stat"><div class="k">Kalan iş</div><div class="v" id="sNeed">0 sa</div><div class="d" id="sNeedD">Elindeki süre: –</div><div class="d" id="sSlides" style="display:none"></div></div>
   </section>
 
-  <section class="card cd-card count" id="cdCard" style="display:none"></section>
-  </div>
-
-  <div class="tabpane" data-pane="program" style="display:none">
   <section class="card" id="weekCard" style="display:none;margin-bottom:16px"></section>
-  <section class="card att-card" id="absCard" style="display:none;margin-bottom:16px"></section>
-  <section class="card">
+  <section class="card k-next">
     <h2>Sonraki günler</h2>
     <div id="plan"></div>
   </section>
@@ -959,7 +1004,7 @@ const $ = id => document.getElementById(id);
 // {#} = sayı, {*} = herhangi bir metin. Yeni Türkçe metin eklersen buraya İngilizcesini de ekle.
 const EN = {
   "Sabit yan menü ve yeni renkler":"Pinned side menu and new colours","Bilgisayar ve tablette yan menü sürekli açık durur; arayüz daha canlı renklerle yenilendi.":"On computers and tablets the side menu stays open; the interface has been refreshed with livelier colours.",
-  "Bugünlük bitti 🎉":"All done for today 🎉","📌 Bugün · {*}":"📌 Today · {*}","{#} konu · {*}":"{#} topics · {*}","Başla →":"Start →","Geç":"Skip","Sade görünüm":"Simple view","Ana sayfada söz, hafta, istatistik ve rozet kutularını gizler":"Hides the quote, week, stats and badge boxes on the home page","Akşam hatırlatması":"Evening reminder","Saat 19.00'dan sonra bugün bitmemiş konu varsa bildirim gösterir (site ya da uygulama açıkken / açıldığında)":"After 7 pm, shows a notification if today's topics aren't finished (while the site or app is open / when opened)","Bu tarayıcı bildirimleri desteklemiyor":"This browser doesn't support notifications","Bildirim izni verilmedi":"Notification permission was not granted","Bugün {#} konu kaldı ({*}). Hadi bitirelim!":"{#} topics left today ({*}). Let's finish them!","Bugünün planı":"Today's plan","Çalıştım say":"Mark as studied","Soldaki menüden sayfalar arasında geçersin: ana sayfa, kurul ekle, kurullarım…":"Use the menu on the left to move between pages: home, add block, my blocks…","Sol üstteki ☰ menüden sayfalar arasında geçersin: ana sayfa, kurul ekle, kurullarım…":"Use the ☰ menu at the top left to move between pages: home, add block, my blocks…","Bugün kaç konu ve kaç saat çalışacağın burada. “Başla”ya basınca kurulunun Bugün sekmesi açılır.":"Here you see how many topics and hours you'll study today. Tap “Start” to open your block's Today tab.","Bugün sekmesinde bir konuyu bitirince ✓'ye bas. İlerlemen, istatistiğin ve rozetlerin buna göre işlenir.":"When you finish a topic on the Today tab, tap ✓. Your progress, stats and badges are updated from it.","Son {#} gün modu":"Last {#} days mode","· sadece bitmemiş konular gösteriliyor":"· only unfinished topics are shown","· tüm konular gösteriliyor":"· all topics are shown","Sadece eksikler":"Only unfinished","Sade görünüm, ilk tur ve hatırlatma":"Simple view, first tour and reminder","Ana sayfanın en üstünde bugünün planı gösterilir; Ayarlar'a sade görünüm ve akşam hatırlatması eklendi; ilk girişte kısa bir tanıtım turu yapılır.":"Today's plan is shown at the top of the home page; simple view and an evening reminder were added to Settings; a short tour is shown on first use.","Son 3 gün modu":"Last 3 days mode","Sınava 3 gün veya daha az kaldığında Konular sekmesinde yalnızca bitmemiş konular gösterilir; yeni kullanıcıya ana sayfada yalnızca gerekli kutular görünür.":"When 3 days or fewer remain until the exam, the Topics tab shows only unfinished topics; new users see only the necessary boxes on the home page.",
+  "Bugünlük bitti 🎉":"All done for today 🎉","📌 Bugün · {*}":"📌 Today · {*}","{#} konu · {*}":"{#} topics · {*}","Başla →":"Start →","Geç":"Skip","Sade görünüm":"Simple view","Ana sayfada söz, hafta, istatistik ve rozet kutularını gizler":"Hides the quote, week, stats and badge boxes on the home page","Akşam hatırlatması":"Evening reminder","Saat 19.00'dan sonra bugün bitmemiş konu varsa bildirim gösterir (site ya da uygulama açıkken / açıldığında)":"After 7 pm, shows a notification if today's topics aren't finished (while the site or app is open / when opened)","Bu tarayıcı bildirimleri desteklemiyor":"This browser doesn't support notifications","Bildirim izni verilmedi":"Notification permission was not granted","Bugün {#} konu kaldı ({*}). Hadi bitirelim!":"{#} topics left today ({*}). Let's finish them!","Bugünün planı":"Today's plan","Çalıştım say":"Mark as studied","Soldaki menüden sayfalar arasında geçersin: ana sayfa, kurul ekle, kurullarım…":"Use the menu on the left to move between pages: home, add block, my blocks…","Sol üstteki ☰ menüden sayfalar arasında geçersin: ana sayfa, kurul ekle, kurullarım…":"Use the ☰ menu at the top left to move between pages: home, add block, my blocks…","Bugün kaç konu ve kaç saat çalışacağın burada. “Başla”ya basınca kurulunun Program sekmesi açılır.":"Here you see how many topics and hours you'll study today. Tap “Start” to open your block's Timetable tab.","Program sekmesinde bir konuyu bitirince ✓'ye bas. İlerlemen, istatistiğin ve rozetlerin buna göre işlenir.":"When you finish a topic on the Timetable tab, tap ✓. Your progress, stats and badges are updated from it.","Son {#} gün modu":"Last {#} days mode","· sadece bitmemiş konular gösteriliyor":"· only unfinished topics are shown","· tüm konular gösteriliyor":"· all topics are shown","Sadece eksikler":"Only unfinished","Sade görünüm, ilk tur ve hatırlatma":"Simple view, first tour and reminder","Ana sayfanın en üstünde bugünün planı gösterilir; Ayarlar'a sade görünüm ve akşam hatırlatması eklendi; ilk girişte kısa bir tanıtım turu yapılır.":"Today's plan is shown at the top of the home page; simple view and an evening reminder were added to Settings; a short tour is shown on first use.","Son 3 gün modu":"Last 3 days mode","Sınava 3 gün veya daha az kaldığında Konular sekmesinde yalnızca bitmemiş konular gösterilir; yeni kullanıcıya ana sayfada yalnızca gerekli kutular görünür.":"When 3 days or fewer remain until the exam, the Topics tab shows only unfinished topics; new users see only the necessary boxes on the home page.",
   "Arşiv sayfası ve sıralama":"Archive page and sorting","Arşiv de ayrı bir sayfada açılır; kurullar sayfanın üstündeki seçeneklerle ya da sürükleyerek sıralanabilir.":"The archive also opens as a separate page; blocks can be sorted with the options at the top or by dragging.",  "Sınav geçti":"Exam passed","Sınav bugün":"Exam today","{#} gün kaldı":"{#} days left","Sınav tarihi yok":"No exam date","KURUL":"BLOCK","%{#} tamamlandı":"{#}% done","📅 {*}":"📅 {*}",
   "Sırala:":"Sort:","Kendi sıranı yap":"Make your own order","Kartı tutup sürükle ya da oklarla taşı.":"Drag a card or move it with the arrows.","Sınavı geçmiş ya da kaldırdığın kurullar. Birine bas, kurul sayfası açılsın.":"Blocks whose exam has passed or that you archived. Tap one to open its page.","Arşivde kurul yok.":"No archived blocks.","← Arşiv":"← Archive","Yukarı":"Up","Aşağı":"Down",
   "Sınav takibi sayfası":"Exam tracker page","Sınav takibi artık kurulların listelendiği ayrı bir sayfada açılır; kurul sayfasından bu listeye geri dönülebilir.":"The exam tracker now opens as a separate page listing your blocks; you can return to it from a block page.",
@@ -1134,7 +1179,7 @@ const EN = {
 "\"{*}\" kurulu silinsin mi?":"Delete the block \"{*}\"?","İçindeki bütün dersler, konular ve ilerlemen silinecek.":"All courses, topics and your progress in it will be deleted.",
 "+ Aldığım notu yaz":"+ Enter my grade","Bu kurul sınavından kaç aldın?":"What did you score on this block exam?","Notu sil":"Delete grade","· not girilmedi":"· no grade entered","ör. 78,5":"e.g. 78.5",
 // --- kurul sayfası
-"Bugün":"Today","Konular":"Topics","Program":"Timetable","günün dersleri ve çalışman":"today's lectures and your study","dersler, konular, ilerleme":"courses, topics, progress","ders programı ve sonraki günler":"timetable and the coming days",
+"Kurul sayfası yenilendi":"Block page redesigned","Bugün ve Program sekmeleri tek bir Program sekmesinde birleştirildi; kurul açıldığında ilk bu sekme görünür.":"The Today and Timetable tabs were merged into a single Timetable tab, which opens first when you open a block.","Devamsızlık ve geri sayım üstte":"Attendance and countdown on top","Devamsızlık tablosu ve sınava kalan süre sayfanın en üstünde yan yana gösterilir.":"The attendance table and the time left until the exam are shown side by side at the top of the page.","Yeni görünüm":"New look","Kurul sayfasının başlığı, sekmeleri ve kartları daha sade ve okunaklı hâle getirildi.":"The block page header, tabs and cards were made cleaner and easier to read.","Bugün":"Today","Konular":"Topics","Program":"Timetable","günün dersleri ve çalışman":"today's lectures and your study","dersler, konular, ilerleme":"courses, topics, progress","ders programı ve sonraki günler":"timetable and the coming days",
 "Sınav tarihini gir":"Enter the exam date","Sınav haftası başlangıcı":"Exam week starts","Günde kaç saat çalışabilirsin?":"How many hours can you study per day?",
 "1 saat ders = kaç saat çalışma?":"1 lecture hour = how many study hours?","{#} saat ders = kaç saat çalışma?":"{#} lecture hour = how many study hours?","Son günü genel tekrara ayır":"Keep the last day for general review",
 "Kurul (dersler) başlangıcı":"Block (lectures) start","Kurul (dersler) başlangıcı — isteğe bağlı":"Block (lectures) start — optional",
@@ -1198,7 +1243,7 @@ const EN = {
 "Bir konu bana daha uzun/kısa geliyor.":"A topic takes me longer/shorter.","Konular sekmesinde o konunun altındaki":"In the Topics tab, type your own time into the",
 "kutusuna kendi süreni yaz; plan ona göre değişir. Zorluk ve önemi de üstlerine tıklayarak değiştirebilirsin.":"box under that topic; the plan adjusts. You can also change difficulty and importance by clicking them.",
 "Çalıştığımı nasıl işaretlerim?":"How do I mark what I studied?",
-"Bugün sekmesinde “Okul sonrası çalış” listesinde ✓'ye bas — konunun ilerlemesine eklenir. ⇄ ile o konuyu başka bir konuyla değiştirebilirsin. Konular sekmesinde Hiç / Az / Yarı / Çoğu / Bitti ile de işaretleyebilirsin.":"In the Today tab, press ✓ in the “Study after school” list — it is added to the topic's progress. With ⇄ you can swap it for another topic. In the Topics tab you can also mark None / Little / Half / Most / Done.",
+"Program sekmesinde “Okul sonrası çalış” listesinde ✓'ye bas — konunun ilerlemesine eklenir. ⇄ ile o konuyu başka bir konuyla değiştirebilirsin. Konular sekmesinde Hiç / Az / Yarı / Çoğu / Bitti ile de işaretleyebilirsin.":"In the Timetable tab, press ✓ in the “Study after school” list — it is added to the topic's progress. With ⇄ you can swap it for another topic. In the Topics tab you can also mark None / Little / Half / Most / Done.",
 "“Yetişmez” uyarısı stres yapıyor.":"The “won't make it” warning stresses me out.","Ayarlar → Sınav stresi":"Settings → Exam stress",
 "'nden yetişir mi uyarısını, geri sayımı ve öncelik etiketlerini kapatabilirsin. Plan arkada aynı şekilde çalışmaya devam eder.":"lets you turn off the warning, the countdown and the priority labels. The plan keeps working the same way in the background.",
 "Devamsızlığımı nasıl takip ederim?":"How do I track my absences?",
@@ -1226,7 +1271,7 @@ const EN = {
 "📅 Sınav ne zaman?":"📅 When is the exam?","⏱️ Günde kaç saat çalışabilirsin?":"⏱️ How many hours can you study per day?","Gerçekçi ol — plan buna göre çıkacak. Sonra değiştirebilirsin.":"Be realistic — the plan is based on this. You can change it later.",
 "Saat / gün":"Hours / day","📚 İlk dersini ekle":"📚 Add your first course","İlk dersini ekle":"Add your first course","Diğer dersleri sonra Konular sekmesinden eklersin.":"You'll add the other courses later in the Topics tab.",
 "Konularını ekle":"Add your topics","Her satıra bir konu. Sonuna tarih yazabilirsin (ör. \"Mide - 20.11\").":"One topic per line. You can add a date at the end (e.g. \"Stomach - 20.11\").","En az bir konu yazmalısın.":"You must enter at least one topic.",
-"✓ Kurulun hazır!":"✓ Your block is ready!","Bugün sekmesinde planın çıktı":"Your plan is ready in the Today tab","Konular — her satıra bir konu (sonuna tarih yazabilirsin)":"Topics — one per line (you can add a date at the end)",
+"✓ Kurulun hazır!":"✓ Your block is ready!","Program sekmesinde planın çıktı":"Your plan is ready in the Timetable tab","Konular — her satıra bir konu (sonuna tarih yazabilirsin)":"Topics — one per line (you can add a date at the end)",
 "Zorluk (isteğe bağlı)":"Difficulty (optional)","Önem (isteğe bağlı)":"Importance (optional)","İşlenme tarihi (satırda yoksa)":"Teaching date (if not on the line)","Bu konu derste ne zaman işleniyor?":"When is this topic taught?",
 "Ne kadar bitti?":"How much is done?","Başlangıç":"Start","Sınav":"Exam","Kurul":"Block","Ders ders":"Course by course","📝 {*} konuları":"📝 {*} topics",
 // --- yönlendirme / boş durum
@@ -1265,7 +1310,7 @@ const EN = {
 "kurul hazır · en yeni:":"blocks ready · newest:","Henüz paylaşılan yok — ilk sen paylaş":"Nothing shared yet — be the first","Şu an ulaşılamadı":"Unavailable right now",
 "Menü grupları":"Menu groups","Menüdeki bölümler “Çalışma”, “Bilgi” ve “Geçmiş” başlıkları altında gruplandı.":"Menu sections are grouped under “Study”, “Info” and “History”.",
 "Kurul ekleme önizlemesi":"Add-block previews","Kurul ekle sayfasında her yöntemin ne işe yaradığı kısa önizlemelerle gösterilir; hazır kurul sayısı ve en yeni paylaşılan kurul görünür.":"The Add block page shows short previews of what each method does, including the number of ready-made blocks and the newest shared one.",
-"Canlı geri sayım":"Live countdown","Bugün sekmesinde sınava kalan süre gün, saat, dakika ve saniye olarak gösterilir. Balon takvimde geçen günler dolu, sınav günü 🎯 ile işaretlenir.":"The Today tab shows the time until the exam in days, hours, minutes and seconds. In the balloon calendar past days are filled and the exam day is marked with 🎯.",
+"Canlı geri sayım":"Live countdown","Program sekmesinde sınava kalan süre gün, saat, dakika ve saniye olarak gösterilir. Balon takvimde geçen günler dolu, sınav günü 🎯 ile işaretlenir.":"The Timetable tab shows the time until the exam in days, hours, minutes and seconds. In the balloon calendar past days are filled and the exam day is marked with 🎯.",
 "Odak sayacı":"Focus timer","Bugünkü çalışma listesindeki ▶ düğmesiyle 25 dakikalık odak ve 5 dakikalık mola sayacı başlatılır; tamamlanan odak süresi konunun ilerlemesine eklenir.":"The ▶ button in today's study list starts a 25-minute focus and 5-minute break timer; completed focus time is added to the topic's progress.",
 "Sınav analizi":"Exam analysis","Sınavı geçmiş kurullarda her ders için soru ve doğru sayısı girilerek ders bazında başarı grafiği görüntülenir; en zayıf ders belirtilir.":"For blocks whose exam has passed, entering the number of questions and correct answers per course shows a per-course success chart and highlights the weakest course.",
 "Hesap":"Account","Hesabımı sil":"Delete my account","Hesabın, kurulların, ilerlemen ve rozetlerin kalıcı olarak silinir; takma adın serbest kalır.":"Your account, blocks, progress and badges are deleted permanently; your nickname becomes available.",
@@ -1354,7 +1399,7 @@ const EN = {
 "✓ Takma adın kaydedildi":"✓ Nickname saved","+ Takma ad ekle":"+ Add nickname","Takma adı değiştir":"Change nickname","· kişisel kodun":"· your personal code",
 "Günaydın, {*}":"Good morning, {*}","İyi günler, {*}":"Good afternoon, {*}","İyi akşamlar, {*}":"Good evening, {*}","İyi geceler, {*}":"Good night, {*}",
 "/ {#} sa":"/ {#} h","Bugün toplam çalışılan:":"Studied today:","“{*}”":"“{*}”","Dil / Language":"Language / Dil","Hesabım ·":"My account ·","Takma ad":"Nickname","Hesap oluştururken takma ad seçilir; ana sayfada selamlamada ve hesap kartında görünür. Ana sayfadaki ✏️ düğmesiyle değiştirilebilir.":"A nickname is chosen when creating an account; it appears in the greeting and on the account card on the home page. It can be changed with the ✏️ button on the home page.",
-"📌 Bugünün özeti":"📌 Today's summary","Bugün sekmesi →":"Today tab →","🏫 Bugün okulda":"🏫 At school today","📚 Bugünkü çalışma":"📚 Today's study","· sınava {#} gün":"· {#} days to exam",
+"📌 Bugünün özeti":"📌 Today's summary","Program sekmesi →":"Timetable tab →","🏫 Bugün okulda":"🏫 At school today","📚 Bugünkü çalışma":"📚 Today's study","· sınava {#} gün":"· {#} days to exam",
 "{#} konu kaldı: {*}":"{#} topics left: {*}","Bugün toplam çalışılan: {*}":"Studied today: {*}",
 "🏆 Rozetler":"🏆 Badges","Kazanıldı":"Earned","🏆 Yeni rozet: {*}":"🏆 New badge: {*}","Ana sayfadaki Rozetler bölümünde":"In the Badges section on the home page",
 "İlk konu":"First topic","Bir konuyu bitir":"Finish a topic","3 gün seri":"3-day streak","3 gün üst üste çalış":"Study 3 days in a row","7 gün seri":"7-day streak","7 gün üst üste çalış":"Study 7 days in a row",
@@ -1494,6 +1539,10 @@ document.addEventListener("click", e=>{ const u=e.target.closest("#verFoot"); if
 // KURALLAR: yeni sürüm EN ÜSTE eklenir · bir sürümde en fazla 3 madde (4. madde yeni yama sürümü açar: v1.0.1, v1.0.2…)
 // Kullanıcı görmediği sürümü açılışta bir kez görür; "Anladım" deyince root.settings.seenVer kaydedilir (cihazlar arası).
 const UPDATE_LOG = [
+  { ver:"v1.3.0", date:"2026-12-06", items:[
+    ["DEĞİŞİKLİK","Kurul sayfası yenilendi","Bugün ve Program sekmeleri tek bir Program sekmesinde birleştirildi; kurul açıldığında ilk bu sekme görünür."],
+    ["DEĞİŞİKLİK","Devamsızlık ve geri sayım üstte","Devamsızlık tablosu ve sınava kalan süre sayfanın en üstünde yan yana gösterilir."],
+    ["DEĞİŞİKLİK","Yeni görünüm","Kurul sayfasının başlığı, sekmeleri ve kartları daha sade ve okunaklı hâle getirildi."]]},
   { ver:"v1.2.9", date:"2026-12-05", items:[
     ["YENİ","Sade görünüm, ilk tur ve hatırlatma","Ana sayfanın en üstünde bugünün planı gösterilir; Ayarlar'a sade görünüm ve akşam hatırlatması eklendi; ilk girişte kısa bir tanıtım turu yapılır."],
     ["YENİ","Son 3 gün modu","Sınava 3 gün veya daha az kaldığında Konular sekmesinde yalnızca bitmemiş konular gösterilir; yeni kullanıcıya ana sayfada yalnızca gerekli kutular görünür."],
@@ -1535,7 +1584,7 @@ const UPDATE_LOG = [
     ["DEĞİŞİKLİK","Kurul ekleme önizlemesi","Kurul ekle sayfasında her yöntemin ne işe yaradığı kısa önizlemelerle gösterilir; hazır kurul sayısı ve en yeni paylaşılan kurul görünür."],
   ]},
   { ver:"v1.1.0", date:"2026-11-21", items:[
-    ["YENİ","Canlı geri sayım","Bugün sekmesinde sınava kalan süre gün, saat, dakika ve saniye olarak gösterilir. Balon takvimde geçen günler dolu, sınav günü 🎯 ile işaretlenir."],
+    ["YENİ","Canlı geri sayım","Program sekmesinde sınava kalan süre gün, saat, dakika ve saniye olarak gösterilir. Balon takvimde geçen günler dolu, sınav günü 🎯 ile işaretlenir."],
     ["YENİ","Odak sayacı","Bugünkü çalışma listesindeki ▶ düğmesiyle 25 dakikalık odak ve 5 dakikalık mola sayacı başlatılır; tamamlanan odak süresi konunun ilerlemesine eklenir."],
     ["YENİ","Sınav analizi","Sınavı geçmiş kurullarda her ders için soru ve doğru sayısı girilerek ders bazında başarı grafiği görüntülenir; en zayıf ders belirtilir."],
   ]},
@@ -1947,7 +1996,7 @@ function switchTo(id){ setTimeout(()=>checkPublished(root.folders.find(f=>f.id==
 
 // ---- Görünüm: ana sayfa / kurul sayfası + yan menü ----
 let view = "home", navOpen = false, archOpen = false, tab = "today";
-function showTab(t){ tab=t; document.querySelectorAll("#kTabs [data-tab]").forEach(b=>b.classList.toggle("on", b.dataset.tab===t));
+function showTab(t){ if(t==="program") t="today"; tab=t; document.querySelectorAll("#kTabs [data-tab]").forEach(b=>b.classList.toggle("on", b.dataset.tab===t));
   document.querySelectorAll(".tabpane").forEach(p=>p.style.display = p.dataset.pane===t ? "" : "none"); saveLast(); }
 // Siteyi kapatıp açınca en son açık sayfaya dön (localStorage sa-last)
 const LAST_VIEWS=["home","add","settings","faq","updates","notes","kurul","track","arch"];
@@ -2159,7 +2208,7 @@ function renderHomeGo(){
   el.style.display="";
   el.innerHTML = P.items.length
     ? `<div><div class="hg-l">📌 Bugün · ${esc(P.f.name)}</div><b>${P.items.length} konu · ${fmtH(P.h)}</b></div><button data-goto-today="${P.f.id}">Başla →</button>`
-    : `<div><div class="hg-l">📌 Bugün · ${esc(P.f.name)}</div><b>Bugünlük bitti 🎉</b></div><button class="ghost" data-goto-today="${P.f.id}">Bugün sekmesi →</button>`;
+    : `<div><div class="hg-l">📌 Bugün · ${esc(P.f.name)}</div><b>Bugünlük bitti 🎉</b></div><button class="ghost" data-goto-today="${P.f.id}">Program sekmesi →</button>`;
 }
 function renderTodaySum(){
   const el=$("homeToday"); if(!el) return;
@@ -2174,7 +2223,7 @@ function renderTodaySum(){
   const planH=items.reduce((a,x)=>a+x.h,0), doneH=tl.reduce((a,x)=>a+(x.h||0),0), studied=(root.studyLog||{})[iso]||0;
   el.style.display="";
   el.innerHTML=`<div class="ts-h"><div><div class="lbl">📌 Bugünün özeti${newRib("today")}</div><b>${esc(f.name)}</b>${c&&c.days>0?` <span class="muted">· sınava ${c.days} gün</span>`:""}</div>
-      <button class="ghost" data-goto-today="${f.id}">Bugün sekmesi →</button></div>
+      <button class="ghost" data-goto-today="${f.id}">Program sekmesi →</button></div>
     <div class="ts-grid">
       <div class="ts-box"><div class="ts-t">🏫 Bugün okulda</div>${ses.length ? `<ul class="ts-list">${ses.map(r=>`<li><span class="t">${esc(r.start)}</span> <b>${esc(shortCourse(r.course))}</b>${r.topic?` <span class="muted">— ${esc(r.topic)}</span>`:""}</li>`).join("")}</ul>` : `<p class="muted">Bugün ders yok 🎉</p>`}</div>
       <div class="ts-box"><div class="ts-t">📚 Bugünkü çalışma</div>${items.length||tl.length ? `<div class="ts-big">${fmtH(doneH)} <span class="muted">/ ${fmtH(doneH+planH)}</span></div>
@@ -2365,7 +2414,7 @@ const FAQ = [
   ["Verilerim nerede, kaydetmem gerekiyor mu?", "Hayır, her değişiklik otomatik kaydedilir (sağ üstte “Kaydedildi” yazar). Başka cihazda aynı kodla girince her şey kaldığın yerden gelir."],
   ["Plan nasıl hesaplanıyor?", "Her konu derste işlendiği günden sonra plana girer. Konunun süresi = ders saati × “1 saat ders = kaç saat çalışma” × zorluk. O gün ya da dün işlenen konu öne alınır ki aynı gün tekrar edesin. Dersler bir güne yığılmaz, karışık dağıtılır."],
   ["Bir konu bana daha uzun/kısa geliyor.", "Konular sekmesinde o konunun altındaki <b>süre</b> kutusuna kendi süreni yaz; plan ona göre değişir. Zorluk ve önemi de üstlerine tıklayarak değiştirebilirsin."],
-  ["Çalıştığımı nasıl işaretlerim?", "Bugün sekmesinde “Okul sonrası çalış” listesinde ✓'ye bas — konunun ilerlemesine eklenir. ⇄ ile o konuyu başka bir konuyla değiştirebilirsin. Konular sekmesinde Hiç / Az / Yarı / Çoğu / Bitti ile de işaretleyebilirsin.", true],
+  ["Çalıştığımı nasıl işaretlerim?", "Program sekmesinde “Okul sonrası çalış” listesinde ✓'ye bas — konunun ilerlemesine eklenir. ⇄ ile o konuyu başka bir konuyla değiştirebilirsin. Konular sekmesinde Hiç / Az / Yarı / Çoğu / Bitti ile de işaretleyebilirsin.", true],
   ["“Yetişmez” uyarısı stres yapıyor.", "<b>Ayarlar → Sınav stresi</b>'nden yetişir mi uyarısını, geri sayımı ve öncelik etiketlerini kapatabilirsin. Plan arkada aynı şekilde çalışmaya devam eder."],
   ["Devamsızlığımı nasıl takip ederim?", "Program sekmesinde ya da Bugün kartında her dersin yanında ✓ (katıldım) / ✗ (gelmedim) var. Altındaki <b>Devamsızlık</b> tablosuna her dersin hakkını saat olarak yaz; kalanını gösterir, aşarsan uyarır."],
   ["Kurulumu arkadaşlarımla nasıl paylaşırım?", "Kurul sayfasında <b>🌍 Kütüphaneye paylaş</b> dersen herkes “Hazır kurullar”dan ekleyebilir. Sadece belirli kişilere vermek istersen <b>🔗 Paylaş</b> ile kod alıp gönder. Senin ilerlemen ve kodun paylaşılmaz."],
@@ -2538,7 +2587,7 @@ function setupWizard(){
       if(!rows.length) return err("En az bir konu yazmalısın."); rows.forEach(r=>f.topics.push({id:uid(), courseId:c.id, name:r.name, date:r.date, diff:2, weight:2, done:0})); }
     save(); render();
     const next=setupSteps(f).findIndex(x=>!x.done);
-    if(next<0){ el.remove(); showTab("today"); toast("✓ Kurulun hazır!", "Bugün sekmesinde planın çıktı"); return; }
+    if(next<0){ el.remove(); showTab("today"); toast("✓ Kurulun hazır!", "Program sekmesinde planın çıktı"); return; }
     i=next; draw();
   };
   draw();
@@ -2789,6 +2838,7 @@ function render(){
   $("aiCard").style.display = (aiReady && state.topics.length) ? "" : "none";
 }
 
+$("verdict").addEventListener("click", ()=>$("verdict").classList.toggle("open"));
 function skimList(c){
   // En düşük öncelikliden başlayarak açığı kapatacak kadar konu seç
   let gap = c.need - c.capacity, out=[];
@@ -3941,8 +3991,8 @@ function maybeTour(){
   const desk=matchMedia("(min-width:768px)").matches;
   const steps=[
     {el: desk?$("drawer"):$("menuBtn"), t:"Menü", d: desk?"Soldaki menüden sayfalar arasında geçersin: ana sayfa, kurul ekle, kurullarım…":"Sol üstteki ☰ menüden sayfalar arasında geçersin: ana sayfa, kurul ekle, kurullarım…"},
-    {el:$("homeGo"), t:"Bugünün planı", d:"Bugün kaç konu ve kaç saat çalışacağın burada. “Başla”ya basınca kurulunun Bugün sekmesi açılır."},
-    {el:$("homeGo"), t:"Çalıştım say", d:"Bugün sekmesinde bir konuyu bitirince ✓'ye bas. İlerlemen, istatistiğin ve rozetlerin buna göre işlenir."}];
+    {el:$("homeGo"), t:"Bugünün planı", d:"Bugün kaç konu ve kaç saat çalışacağın burada. “Başla”ya basınca kurulunun Program sekmesi açılır."},
+    {el:$("homeGo"), t:"Çalıştım say", d:"Program sekmesinde bir konuyu bitirince ✓'ye bas. İlerlemen, istatistiğin ve rozetlerin buna göre işlenir."}];
   let i=0; const box=document.createElement("div"); box.id="tourBox"; box.className="tour-box"; document.body.append(box);
   const clear=()=>document.querySelectorAll(".tour-hl").forEach(x=>x.classList.remove("tour-hl"));
   const end=()=>{ clear(); box.remove(); root.settings.tour="done"; save(); };
