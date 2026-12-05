@@ -261,6 +261,18 @@
   #trackList .kurul-card.on{background:var(--accent-soft)}
   #trackList .tl-edit{max-width:520px}
   .back-btn{padding:6px 12px;font-size:14px;margin-right:4px}
+  .track-tools{align-items:center;justify-content:space-between;margin-bottom:14px}
+  .ord-sort{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-left:auto;font-size:13px}
+  .ord-seg{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:99px;background:var(--card)}
+  .ord-seg button{background:transparent;color:var(--muted);padding:6px 12px;font-size:13px;border-radius:99px}
+  .ord-seg button.on{background:var(--accent);color:#fff}
+  .ord{max-width:620px;padding:18px}
+  .ord-h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px} .ord-h small{display:block;margin-top:2px}
+  .ord-item{padding:12px 12px;border-radius:12px;margin-bottom:8px;font-size:15px;transition:transform .12s,border-color .12s}
+  .ord-item:hover{border-color:var(--accent)} .ord-item .nm small{display:block;color:var(--muted);font-size:12.5px}
+  .ord-n{width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:13px;flex:none}
+  .ord-item .arrows{display:flex;gap:4px} .ord-item .arrows button{width:34px;height:34px;padding:0;border-radius:10px;font-size:15px}
+  .ord-item .arrows button:disabled{opacity:.3}
   .kurul-title{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
   .kurul-title h2{margin:0;font-size:22px;letter-spacing:-.02em}
   .tabs3{display:inline-flex;gap:4px;padding:4px;margin:0 0 16px;background:var(--card);border:1px solid var(--line);border-radius:99px;max-width:100%}
@@ -304,6 +316,16 @@
   body.hide-count .count{display:none !important}
   body.no-prio .pill{display:none}
   body.hide-quote #heroQuote{display:none}
+  body.no-kurul #homeGo,body.no-kurul #homeToday,body.no-kurul #homeWeek,body.no-kurul #homeStats,body.no-kurul #homeBadges{display:none!important}
+  body.no-study #homeBadges{display:none!important}
+  body.simple #heroQuote,body.simple #homeWeek,body.simple #homeStats,body.simple #homeBadges{display:none!important}
+  .home-go{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:16px;padding:14px 18px;margin-bottom:16px}
+  .home-go .hg-l{font-size:13px;color:var(--muted);font-weight:700} .home-go b{font-size:18px}
+  .home-go button{font-size:16px;padding:11px 20px}
+  .last3{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:var(--warn-soft);border:1px solid var(--warn);color:var(--ink);border-radius:12px;padding:12px 14px;margin-bottom:14px}
+  .home-go{position:relative} .tour-hl{z-index:71!important;box-shadow:0 0 0 3px var(--accent),0 0 0 9999px rgba(0,0,0,.55)!important;border-radius:14px}
+  .tour-box{position:fixed;z-index:72;left:50%;bottom:24px;transform:translateX(-50%);width:min(420px,calc(100vw - 32px));background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+  .tour-box .tn{font-size:12px;font-weight:800;color:var(--accent);letter-spacing:.06em}
   .arch-banner{flex-basis:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:var(--warn-soft);color:var(--warn);border-radius:10px;padding:8px 12px;font-size:13.5px;font-weight:600}
   .arch-banner button{padding:5px 10px;font-size:12.5px}
   .grade-chip{background:var(--accent-soft);color:var(--accent);padding:6px 12px;border-radius:99px;font-size:13px;font-weight:700}
@@ -652,7 +674,7 @@
 body{--k:#a78bfa;--kl:#7c3aed;--accent:var(--kl);--accent-soft:color-mix(in srgb,var(--accent) 12%,var(--card))}
 :root[data-theme=dark] body{--accent:var(--k);--accent-soft:color-mix(in srgb,var(--accent) 18%,var(--card))}
 @media (prefers-color-scheme:dark){:root:not([data-theme]) body{--accent:var(--k);--accent-soft:color-mix(in srgb,var(--accent) 18%,var(--card))}}
-body[data-view=home]{--k:#a78bfa;--kl:#7c3aed}body[data-view=add]{--k:#34d399;--kl:#059669}body[data-view=track],body[data-view=kurul]{--k:#60a5fa;--kl:#2563eb}body[data-view=notes]{--k:#fb923c;--kl:#ea580c}body[data-view=faq]{--k:#f472b6;--kl:#db2777}body[data-view=updates]{--k:#fbbf24;--kl:#d97706}body[data-view=settings]{--k:#22d3ee;--kl:#0891b2}body[data-view=admin]{--k:#f87171;--kl:#dc2626}
+body[data-view=home]{--k:#a78bfa;--kl:#7c3aed}body[data-view=add]{--k:#34d399;--kl:#059669}body[data-view=arch]{--k:#94a3b8;--kl:#475569}body[data-view=track],body[data-view=kurul]{--k:#60a5fa;--kl:#2563eb}body[data-view=notes]{--k:#fb923c;--kl:#ea580c}body[data-view=faq]{--k:#f472b6;--kl:#db2777}body[data-view=updates]{--k:#fbbf24;--kl:#d97706}body[data-view=settings]{--k:#22d3ee;--kl:#0891b2}body[data-view=admin]{--k:#f87171;--kl:#dc2626}
 html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--k:#60a5fa;--kl:#2563eb}html[data-color=yesil] body{--k:#34d399;--kl:#059669}html[data-color=turuncu] body{--k:#fb923c;--kl:#ea580c}html[data-color=pembe] body{--k:#f472b6;--kl:#db2777}
 :root[data-theme=dark] body{background:radial-gradient(900px 500px at 85% -10%,color-mix(in srgb,var(--accent) 14%,transparent),transparent 60%),radial-gradient(700px 500px at 10% 110%,rgba(59,130,246,.08),transparent 60%),var(--bg);background-attachment:fixed}
 .card{background-image:linear-gradient(160deg,color-mix(in srgb,var(--accent) 6%,transparent),transparent 45%)}
@@ -663,7 +685,7 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
 .nav-group{padding:16px 12px 4px}
 .nav-group.g1{color:#a78bfa} .nav-group.g2{color:#f472b6} #navArchLbl{color:#22d3ee}
 .nav-item.on{background:linear-gradient(90deg,var(--accent-soft),transparent);color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
-.nav-item[data-nav]::before,#navArch>span:first-child::before{content:"";display:inline-block;width:18px;height:18px;margin-right:12px;vertical-align:-3px;background:var(--ic,currentColor);-webkit-mask:var(--im) center/contain no-repeat;mask:var(--im) center/contain no-repeat;flex:none}
+.nav-item[data-nav]::before{content:"";display:inline-block;width:18px;height:18px;margin-right:12px;vertical-align:-3px;background:var(--ic,currentColor);-webkit-mask:var(--im) center/contain no-repeat;mask:var(--im) center/contain no-repeat;flex:none}
 .nav-item[data-nav]{justify-content:flex-start}
 .nav-item[data-nav=settings]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%223%22/%3E%3Cpath%20d%3D%22M12%202v3M12%2019v3M4.9%204.9l2.1%202.1M17%2017l2.1%202.1M2%2012h3M19%2012h3M4.9%2019.1L7%2017M17%207l2.1-2.1%22/%3E%3C/svg%3E");--ic:#22d3ee}
 .nav-item[data-nav=home]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2010.5L12%203l9%207.5%22/%3E%3Cpath%20d%3D%22M5%209.5V21h14V9.5%22/%3E%3Cpath%20d%3D%22M10%2021v-6h4v6%22/%3E%3C/svg%3E");--ic:#a78bfa}
@@ -673,7 +695,7 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
 .nav-item[data-nav=faq]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21%2012a8%208%200%200%201-11.6%207.1L4%2020l1-4.6A8%208%200%201%201%2021%2012z%22/%3E%3C/svg%3E");--ic:#f472b6}
 .nav-item[data-nav=updates]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%203l2.2%205.8L20%2011l-5.8%202.2L12%2019l-2.2-5.8L4%2011l5.8-2.2z%22/%3E%3C/svg%3E");--ic:#fbbf24}
 .nav-item[data-nav=admin]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%203l8%203v6c0%205-3.5%208-8%209-4.5-1-8-4-8-9V6z%22/%3E%3C/svg%3E");--ic:#f87171}
-#navArch>span:first-child::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%224%22%20width%3D%2218%22%20height%3D%225%22%20rx%3D%221%22/%3E%3Cpath%20d%3D%22M5%209v11h14V9M10%2013h4%22/%3E%3C/svg%3E");--ic:#22d3ee}
+.nav-item[data-nav=arch]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%224%22%20width%3D%2218%22%20height%3D%225%22%20rx%3D%221%22/%3E%3Cpath%20d%3D%22M5%209v11h14V9M10%2013h4%22/%3E%3C/svg%3E");--ic:#22d3ee}
 .menu-btn i{background:linear-gradient(90deg,#a78bfa,#f472b6)}
 /* PC ve tablette menü hep açık */
 @media (min-width:768px){
@@ -712,6 +734,7 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
 
   <!-- ===== ANA SAYFA ===== -->
   <div id="homeView">
+  <section class="home-go" id="homeGo" style="display:none"></section>
   <section class="hero-quote" id="heroQuote"></section>
   <section class="card first-k" id="homeEmpty" style="display:none">
     <h2>🎯 İlk kurulunu ekle</h2><p class="muted">Çalışma planın kurulundan çıkar. Nasıl eklemek istersin?</p>
@@ -787,7 +810,7 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
 
   <!-- ===== SINAV TAKİBİ (kurul listesi) ===== -->
   <div id="trackView" style="display:none">
-    <div class="page-h"><h2>Sınav takibi</h2><p class="muted">Takip ettiğin kurullar. Birine bas, kurul sayfası açılsın.</p></div>
+    <div class="page-h"><h2 id="trackTitle">Sınav takibi</h2><p class="muted" id="trackSub">Takip ettiğin kurullar. Birine bas, kurul sayfası açılsın.</p></div>
     <div id="trackList"></div>
   </div>
   <!-- ===== KURUL SAYFASI ===== -->
@@ -901,8 +924,7 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
   <button class="nav-item" id="navUpd" data-nav="updates">Sürüm notları</button>
   <button class="nav-item" id="navAdmin" data-nav="admin" style="display:none">Yönetici</button>
   <div class="nav-group" id="navArchLbl" style="display:none">Geçmiş</div>
-  <div class="nav-row" id="navArchRow" style="display:none"><button class="nav-item" id="navArch" data-navarch="1"><span>Arşiv <span class="muted" id="archCount"></span></span><span class="chev">▸</span></button><button class="nav-edit" id="navArchEdit" data-navedit="arch" title="Sırala / düzenle"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button></div>
-  <div id="navArchList" class="nav-sub" style="display:none"></div>
+  <button class="nav-item" id="navArch" data-nav="arch" style="display:none">Arşiv <span class="muted" id="archCount"></span></button>
   <div class="drawer-sig">Sınav Haftası Asistanı<br><b>CardiacAI</b> · 2026 · <span id="verSig">v1.0.0</span></div>
 </aside>
 
@@ -915,6 +937,8 @@ const $ = id => document.getElementById(id);
 // {#} = sayı, {*} = herhangi bir metin. Yeni Türkçe metin eklersen buraya İngilizcesini de ekle.
 const EN = {
   "Sabit yan menü ve yeni renkler":"Pinned side menu and new colours","Bilgisayar ve tablette yan menü sürekli açık durur; arayüz daha canlı renklerle yenilendi.":"On computers and tablets the side menu stays open; the interface has been refreshed with livelier colours.",
+  "Bugünlük bitti 🎉":"All done for today 🎉","📌 Bugün · {*}":"📌 Today · {*}","{#} konu · {*}":"{#} topics · {*}","Başla →":"Start →","Geç":"Skip","Sade görünüm":"Simple view","Ana sayfada söz, hafta, istatistik ve rozet kutularını gizler":"Hides the quote, week, stats and badge boxes on the home page","Akşam hatırlatması":"Evening reminder","Saat 19.00'dan sonra bugün bitmemiş konu varsa bildirim gösterir (site ya da uygulama açıkken / açıldığında)":"After 7 pm, shows a notification if today's topics aren't finished (while the site or app is open / when opened)","Bu tarayıcı bildirimleri desteklemiyor":"This browser doesn't support notifications","Bildirim izni verilmedi":"Notification permission was not granted","Bugün {#} konu kaldı ({*}). Hadi bitirelim!":"{#} topics left today ({*}). Let's finish them!","Bugünün planı":"Today's plan","Çalıştım say":"Mark as studied","Soldaki menüden sayfalar arasında geçersin: ana sayfa, kurul ekle, sınav takibi…":"Use the menu on the left to move between pages: home, add block, exam tracker…","Sol üstteki ☰ menüden sayfalar arasında geçersin: ana sayfa, kurul ekle, sınav takibi…":"Use the ☰ menu at the top left to move between pages: home, add block, exam tracker…","Bugün kaç konu ve kaç saat çalışacağın burada. “Başla”ya basınca kurulunun Bugün sekmesi açılır.":"Here you see how many topics and hours you'll study today. Tap “Start” to open your block's Today tab.","Bugün sekmesinde bir konuyu bitirince ✓'ye bas. İlerlemen, istatistiğin ve rozetlerin buna göre işlenir.":"When you finish a topic on the Today tab, tap ✓. Your progress, stats and badges are updated from it.","Son {#} gün modu":"Last {#} days mode","· sadece bitmemiş konular gösteriliyor":"· only unfinished topics are shown","· tüm konular gösteriliyor":"· all topics are shown","Sadece eksikler":"Only unfinished","Sade görünüm, ilk tur ve hatırlatma":"Simple view, first tour and reminder","Ana sayfanın en üstünde bugünün planı gösterilir; Ayarlar'a sade görünüm ve akşam hatırlatması eklendi; ilk girişte kısa bir tanıtım turu yapılır.":"Today's plan is shown at the top of the home page; simple view and an evening reminder were added to Settings; a short tour is shown on first use.","Son 3 gün modu":"Last 3 days mode","Sınava 3 gün veya daha az kaldığında Konular sekmesinde yalnızca bitmemiş konular gösterilir; yeni kullanıcıya ana sayfada yalnızca gerekli kutular görünür.":"When 3 days or fewer remain until the exam, the Topics tab shows only unfinished topics; new users see only the necessary boxes on the home page.",
+  "Arşiv sayfası ve sıralama":"Archive page and sorting","Arşiv de ayrı bir sayfada açılır; kurullar sayfanın üstündeki seçeneklerle ya da sürükleyerek sıralanabilir.":"The archive also opens as a separate page; blocks can be sorted with the options at the top or by dragging.",  "Sırala:":"Sort:","Kendi sıranı yap":"Make your own order","Kartı tutup sürükle ya da oklarla taşı.":"Drag a card or move it with the arrows.","Sınavı geçmiş ya da kaldırdığın kurullar. Birine bas, kurul sayfası açılsın.":"Blocks whose exam has passed or that you archived. Tap one to open its page.","Arşivde kurul yok.":"No archived blocks.","← Arşiv":"← Archive","Yukarı":"Up","Aşağı":"Down",
   "Sınav takibi sayfası":"Exam tracker page","Sınav takibi artık kurulların listelendiği ayrı bir sayfada açılır; kurul sayfasından bu listeye geri dönülebilir.":"The exam tracker now opens as a separate page listing your blocks; you can return to it from a block page.",
   "Renk teması":"Colour theme","Takip ettiğin kurullar. Birine bas, kurul sayfası açılsın.":"The blocks you follow. Tap one to open its page.","↕ Sırala":"↕ Sort","← Kurullar":"← Blocks","Kurul listesine dön":"Back to the block list","Henüz kurul yok.":"No blocks yet.","Her bölüm kendi rengiyle gösterilir; Ayarlar bölümünden tek bir renk de seçilebilir.":"Each section is shown in its own colour; a single colour can also be chosen in Settings.","Her bölüm kendi rengiyle ya da tek renk":"Each section in its own colour, or one colour","Bölüme göre":"By section","Mor":"Purple","Mavi":"Blue","Yeşil":"Green","Turuncu":"Orange","Pembe":"Pink",
   "Konularda hoca bilgisi":"Lecturer shown on topics","Konular listesinde her konunun yanında, ders programından alınan anlatan öğretim üyesinin adı gösterilir.":"In the topic list, the lecturer for each topic (taken from the timetable) is shown next to it.",
@@ -1444,6 +1468,10 @@ document.addEventListener("click", e=>{ const u=e.target.closest("#verFoot"); if
 // KURALLAR: yeni sürüm EN ÜSTE eklenir · bir sürümde en fazla 3 madde (4. madde yeni yama sürümü açar: v1.0.1, v1.0.2…)
 // Kullanıcı görmediği sürümü açılışta bir kez görür; "Anladım" deyince root.settings.seenVer kaydedilir (cihazlar arası).
 const UPDATE_LOG = [
+  { ver:"v1.2.9", date:"2026-12-05", items:[
+    ["YENİ","Sade görünüm, ilk tur ve hatırlatma","Ana sayfanın en üstünde bugünün planı gösterilir; Ayarlar'a sade görünüm ve akşam hatırlatması eklendi; ilk girişte kısa bir tanıtım turu yapılır."],
+    ["YENİ","Son 3 gün modu","Sınava 3 gün veya daha az kaldığında Konular sekmesinde yalnızca bitmemiş konular gösterilir; yeni kullanıcıya ana sayfada yalnızca gerekli kutular görünür."],
+    ["DEĞİŞİKLİK","Arşiv sayfası ve sıralama","Arşiv de ayrı bir sayfada açılır; kurullar sayfanın üstündeki seçeneklerle ya da sürükleyerek sıralanabilir."]]},
   { ver:"v1.2.8", date:"2026-12-05", items:[
     ["DEĞİŞİKLİK","Sabit yan menü ve yeni renkler","Bilgisayar ve tablette yan menü sürekli açık durur; arayüz daha canlı renklerle yenilendi."],
     ["YENİ","Renk teması","Her bölüm kendi rengiyle gösterilir; Ayarlar bölümünden tek bir renk de seçilebilir."],
@@ -1896,14 +1924,14 @@ let view = "home", navOpen = false, archOpen = false, tab = "today";
 function showTab(t){ tab=t; document.querySelectorAll("#kTabs [data-tab]").forEach(b=>b.classList.toggle("on", b.dataset.tab===t));
   document.querySelectorAll(".tabpane").forEach(p=>p.style.display = p.dataset.pane===t ? "" : "none"); saveLast(); }
 // Siteyi kapatıp açınca en son açık sayfaya dön (localStorage sa-last)
-const LAST_VIEWS=["home","add","settings","faq","updates","notes","kurul","track"];
+const LAST_VIEWS=["home","add","settings","faq","updates","notes","kurul","track","arch"];
 // Geri tuşu: sayfa geçişleri tarayıcı geçmişine yazılır
 let NAV_POP=false;
 // Sınav takibi: en son açık kurula döner; listeye "← Kurullar" ile dönüldüyse listeyi açar
-function openTrack(){ let at="list"; try{ at=localStorage.getItem("sa-track")||"list"; }catch(e){}
-  const f=at==="kurul" && (root.folders||[]).find(x=>x.id===root.activeId && !x.archived);
-  if(f) switchTo(f.id); else showView("track"); }
-function pushNav(st){ try{ if(st.v==="track") localStorage.setItem("sa-track","list"); else if(st.v==="kurul") localStorage.setItem("sa-track","kurul"); }catch(e){} if(NAV_POP||RESTORING) return; try{ const c=history.state; if(c && c.v===st.v && c.id===st.id) return; history.pushState(st,""); }catch(e){} }
+function openTrack(sec){ sec=sec||"track"; let at="list"; try{ at=localStorage.getItem("sa-"+sec)||"list"; }catch(e){}
+  const f=at==="kurul" && (root.folders||[]).find(x=>x.id===root.activeId && !!x.archived===(sec==="arch"));
+  if(f) switchTo(f.id); else showView(sec); }
+function pushNav(st){ try{ if(st.v==="track"||st.v==="arch") localStorage.setItem("sa-"+st.v,"list"); else if(st.v==="kurul") localStorage.setItem(state&&state.archived?"sa-arch":"sa-track","kurul"); }catch(e){} if(NAV_POP||RESTORING) return; try{ const c=history.state; if(c && c.v===st.v && c.id===st.id) return; history.pushState(st,""); }catch(e){} }
 window.addEventListener("popstate", e=>{ const st=e.state; if(!st||!root) return; NAV_POP=true;
   try{ if(st.v==="kurul" && root.folders.some(f=>f.id===st.id)) switchTo(st.id); else showView(st.v==="kurul"?"track":st.v); } finally{ NAV_POP=false; } });
 function saveLast(){ if(RESTORING) return; try{ localStorage.setItem("sa-last", JSON.stringify({v:view, id:root&&root.activeId, t:tab})); }catch(e){} }
@@ -1928,7 +1956,7 @@ function sortedFolders(){
   return arr;
 }
 function setManualOrder(ids){ const rest=sortedFolders().map(f=>f.id).filter(id=>!ids.includes(id)); root.kurulOrder=[...ids, ...rest]; root.kurulSort="manual"; save(); renderDrawer(); }
-function showView(v){ view=v; document.body.dataset.view=v; $("sharePanel").style.display="none"; $("homeView").style.display = v==="home"?"":"none"; $("addView").style.display = v==="add"?"":"none"; if(v==="add") loadAddPreview(); $("settingsView").style.display = v==="settings"?"":"none"; if(v==="settings") renderSettings(); $("faqView").style.display = v==="faq"?"":"none"; if(v==="faq") renderFaq(); $("updView").style.display = v==="updates"?"":"none"; if(v==="updates"){ markNewSeen("updlog"); renderUpdates(); } $("adminView").style.display = v==="admin"?"":"none"; if(v==="admin") renderAdmin(); $("notesView").style.display = v==="notes"?"":"none"; if(v==="notes"){ markNewSeen("notes"); renderNotes(); } $("kurulView").style.display = v==="kurul"?"":"none"; $("trackView").style.display = v==="track"?"":"none"; if(v!=="track" && navEdit==="track") navEdit=null; pushNav({v}); renderDrawer(); if(v==="home") renderQuote(); window.scrollTo({top:0}); saveLast(); }
+function showView(v){ view=v; document.body.dataset.view=v; $("sharePanel").style.display="none"; $("homeView").style.display = v==="home"?"":"none"; $("addView").style.display = v==="add"?"":"none"; if(v==="add") loadAddPreview(); $("settingsView").style.display = v==="settings"?"":"none"; if(v==="settings") renderSettings(); $("faqView").style.display = v==="faq"?"":"none"; if(v==="faq") renderFaq(); $("updView").style.display = v==="updates"?"":"none"; if(v==="updates"){ markNewSeen("updlog"); renderUpdates(); } $("adminView").style.display = v==="admin"?"":"none"; if(v==="admin") renderAdmin(); $("notesView").style.display = v==="notes"?"":"none"; if(v==="notes"){ markNewSeen("notes"); renderNotes(); } $("kurulView").style.display = v==="kurul"?"":"none"; $("trackView").style.display = (v==="track"||v==="arch")?"":"none"; if(v!=="track" && v!=="arch") navEdit=null; if(v==="home" && root.folders.some(f=>f.courses.length)) setTimeout(maybeTour,900); pushNav({v}); renderDrawer(); if(v==="home") renderQuote(); window.scrollTo({top:0}); saveLast(); }
 // Menü açıkken arkadaki sayfa kaymasın (mobilde parmak menüyü kaydırsın)
 let drawerScrollY=0;
 function lockScroll(on){
@@ -1938,7 +1966,7 @@ function lockScroll(on){
 }
 function openDrawer(o){ if(!o) navEdit=null; document.body.classList.toggle("drawer-open", o); $("drawer").setAttribute("aria-hidden", o?"false":"true"); lockScroll(!!o); if(o) renderDrawer(); }
 function renderDrawer(){
-  setTimeout(()=>{ if($("navArchLbl")) $("navArchLbl").style.display=$("navArchRow").style.display; },0);
+  setTimeout(()=>{ if($("navArchLbl")) $("navArchLbl").style.display=$("navArch").style.display; },0);
   if($("navNotes")){ $("navNotes").style.display = SA ? "" : "none"; $("navNotes").innerHTML = `Notlar & slaytlar${newRib("notes")}`; }
   if($("navUpd")) $("navUpd").innerHTML = `Sürüm notları${newRib("updlog")}`;
   if($("verSig")) $("verSig").textContent = LATEST; if($("verFoot")) $("verFoot").textContent = LATEST;
@@ -1949,23 +1977,24 @@ function renderDrawer(){
     if(f.grade!=null) d = `Notum: ${String(f.grade).replace(".",",")}`; else if(examPassed(f)) d += " · not girilmedi";
     return `<button class="${view==="kurul" && f.id===state.id?"on":""}" data-navk="${f.id}">${esc(f.name)}<small>${d}</small></button>`; };
   const act = sortedFolders().filter(f=>!f.archived), arch = sortedFolders().filter(f=>f.archived);
-  // kalem: sıralama / sürükle-bırak (Sınav takibi ve Arşiv için ayrı ayrı)
-  const editList = (list, sec)=>{
-    const mode=root.kurulSort||"created";
-    return `<div class="sortbar">${[["created","Eklenme"],["name","İsim"],["date","Sınav tarihi"],["manual","Elle"]].map(([v,l])=>`<button class="${mode===v?"on":""}" data-sort="${v}">${l}</button>`).join("")}</div>
-      <div class="muted" style="font-size:12px;margin:4px 0 6px">Sürükle ya da ok tuşlarıyla sırala</div>`
-      + list.map((f,i)=>`<div class="dragi" draggable="true" data-dragid="${f.id}" data-sec="${sec}"><span class="grip">⠿</span><span class="nm">${esc(f.name)}</span>
-          <span class="arrows"><button data-mv="-1" data-mvid="${f.id}" data-sec="${sec}" ${i===0?"disabled":""}>↑</button><button data-mv="1" data-mvid="${f.id}" data-sec="${sec}" ${i===list.length-1?"disabled":""}>↓</button></span></div>`).join("")
-      + `<button class="new" data-navedit="${sec}" style="margin-top:6px">✓ Bitti</button>`;
-  };
-  if($("trackList")) $("trackList").innerHTML = navEdit==="track"
-    ? `<div class="card tl-edit">${editList(act,"track")}</div>`
-    : `<div class="track-tools"><button data-navnew="1">+ Yeni kurul</button>${act.length>1?`<button class="ghost" data-navedit="track">↕ Sırala</button>`:""}</div>`
-      + (act.length ? `<div class="kurul-cards">${act.map(f=>{ const b=item(f); return b.replace('<button class="', '<button class="kurul-card '); }).join("")}</div>` : `<p class="muted">Henüz kurul yok.</p>`);
-  $("navArchRow").style.display = arch.length ? "" : "none"; $("archCount").textContent = arch.length ? `(${arch.length})` : "";
-  $("navArch").classList.toggle("open", archOpen); $("navArchEdit").classList.toggle("on", navEdit==="arch");
-  $("navArchList").style.display = arch.length && archOpen ? "" : "none";
-  $("navArchList").innerHTML = navEdit==="arch" ? editList(arch,"arch") : arch.map(item).join("");
+  // Sınav takibi / Arşiv sayfası: sıralama çipleri + kart listesi; "Elle" → sürükle-bırak listesi
+  const SORTS=[["created","Eklenme"],["name","İsim"],["date","Sınav tarihi"],["manual","Elle"]];
+  const sortChips = sec => { const mode=root.kurulSort||"created";
+    return `<div class="ord-sort"><span class="muted">Sırala:</span><div class="ord-seg">${SORTS.map(([v,l])=>`<button class="${mode===v?"on":""}" data-sort="${v}" data-sec="${sec}">${l}</button>`).join("")}</div></div>`; };
+  const fdate = f => f.examDate ? new Date(f.examDate+"T00:00:00").toLocaleDateString(LOC(),{day:"numeric",month:"long"}) : "";
+  const editList = (list, sec)=> `<div class="ord card"><div class="ord-h"><div><b>Kendi sıranı yap</b><small class="muted">Kartı tutup sürükle ya da oklarla taşı.</small></div><button data-navedit="${sec}">✓ Bitti</button></div>
+      ${list.map((f,i)=>`<div class="dragi ord-item" draggable="true" data-dragid="${f.id}" data-sec="${sec}"><span class="ord-n">${i+1}</span><span class="grip" aria-hidden="true">⠿</span>
+        <span class="nm"><b>${esc(f.name)}</b>${fdate(f)?`<small>Sınav: ${fdate(f)}</small>`:""}</span>
+        <span class="arrows"><button class="ghost" data-mv="-1" data-mvid="${f.id}" data-sec="${sec}" ${i===0?"disabled":""} aria-label="Yukarı">↑</button><button class="ghost" data-mv="1" data-mvid="${f.id}" data-sec="${sec}" ${i===list.length-1?"disabled":""} aria-label="Aşağı">↓</button></span></div>`).join("")}</div>`;
+  const listSec = view==="arch" ? "arch" : "track", L = listSec==="arch" ? arch : act;
+  if($("trackTitle")){ $("trackTitle").textContent = listSec==="arch" ? "Arşiv" : "Sınav takibi";
+    $("trackSub").textContent = listSec==="arch" ? "Sınavı geçmiş ya da kaldırdığın kurullar. Birine bas, kurul sayfası açılsın." : "Takip ettiğin kurullar. Birine bas, kurul sayfası açılsın."; }
+  if($("trackList")) $("trackList").innerHTML =
+    `<div class="track-tools">${listSec==="track"?`<button data-navnew="1">+ Yeni kurul</button>`:""}${L.length>1?sortChips(listSec):""}</div>`
+    + (navEdit===listSec ? editList(L,listSec)
+      : L.length ? `<div class="kurul-cards">${L.map(f=>{ const b=item(f); return b.replace('<button class="', '<button class="kurul-card '); }).join("")}</div>` : `<p class="muted">${listSec==="arch"?"Arşivde kurul yok.":"Henüz kurul yok."}</p>`);
+  $("navArch").style.display = arch.length ? "" : "none"; $("archCount").textContent = arch.length ? `(${arch.length})` : "";
+  $("navArch").classList.toggle("on", view==="arch" || (view==="kurul" && !!(state&&state.archived)));
 }
 // ---- Saat başı değişen söz (CardiacAI) ----
 const QUOTES = [
@@ -2072,6 +2101,22 @@ document.addEventListener("click", e=>{ if(e.target.closest("[data-eye]")){ code
 
 function streakDays(){ const L=root.studyLog||{}; let n=0; const c=todayStart(); if(!L[toISO(c)]) c.setDate(c.getDate()-1); while(L[toISO(c)]>0){ n++; c.setDate(c.getDate()-1); } return n; }
 // ---- 📌 Bugünün özeti (ana sayfa): son açılan kurulun bugünkü dersleri + bugünkü çalışma planı
+// Bugünkü plan (ana sayfa şeridi + akşam hatırlatması)
+function todayPlan(){
+  const f = root.folders.find(x=>x.id===root.activeId && x.courses.length && !x.archived) || sortedFolders().find(x=>x.courses.length && !x.archived);
+  if(!f) return null;
+  const keep=state; let c=null; try{ state=f; c=compute(); } catch(e){} finally{ state=keep; }
+  const items=(c && c.sim && c.sim.days[0] && c.sim.days[0].items)||[];
+  return { f, items, h: items.reduce((a,x)=>a+x.h,0) };
+}
+function renderHomeGo(){
+  const el=$("homeGo"); if(!el) return; const P=todayPlan();
+  if(!P){ el.style.display="none"; return; }
+  el.style.display="";
+  el.innerHTML = P.items.length
+    ? `<div><div class="hg-l">📌 Bugün · ${esc(P.f.name)}</div><b>${P.items.length} konu · ${fmtH(P.h)}</b></div><button data-goto-today="${P.f.id}">Başla →</button>`
+    : `<div><div class="hg-l">📌 Bugün · ${esc(P.f.name)}</div><b>Bugünlük bitti 🎉</b></div><button class="ghost" data-goto-today="${P.f.id}">Bugün sekmesi →</button>`;
+}
 function renderTodaySum(){
   const el=$("homeToday"); if(!el) return;
   const f = root.folders.find(x=>x.id===root.activeId && x.courses.length && !x.archived) || sortedFolders().find(x=>x.courses.length && !x.archived);
@@ -2221,7 +2266,10 @@ function renderHome(){
   $("acctExtra").innerHTML = btns;
   $("deviceBtn").style.display = (SA || claudeMode) ? "none" : "";
   $("homeEmpty").style.display = root.folders.some(f=>f.courses.length) ? "none" : ""; renderChoices();
-  renderTodaySum(); renderHomeWeek(); renderStats(); renderBadges();
+  const hasK=root.folders.some(f=>f.courses.length), B=document.body.classList;
+  B.toggle("no-kurul", !hasK); B.toggle("no-study", !Object.keys(root.studyLog||{}).length && !Object.keys(root.badges||{}).length);
+  renderHomeGo(); renderTodaySum(); renderHomeWeek(); renderStats(); renderBadges();
+  if(hasK) setTimeout(maybeTour, 900);
   // kaldığın yerden devam: en son açılan kurul
   const last = root.folders.find(f=>f.id===root.activeId && f.courses.length) || sortedFolders().find(f=>f.courses.length && !f.archived);
   const hc=$("homeContinue");
@@ -2247,11 +2295,11 @@ function renderHome(){
 document.addEventListener("click", e=>{ if(e.target.closest("[data-goadd]")) showView("add"); const c=e.target.closest("[data-continue]"); if(c) switchTo(c.dataset.continue); if(e.target.closest("[data-gofaq]")) showView("faq"); });
 
 // ---- Ayarlar ----
-const SET_DEF = { verdict:true, count:true, prio:true, quote:true, attend:true, theme:"dark" }; // varsayılan tema: koyu
+const SET_DEF = { verdict:true, count:true, prio:true, quote:true, attend:true, theme:"dark", simple:false, remind:false }; // varsayılan tema: koyu
 const settings = () => Object.assign({}, SET_DEF, root.settings||{});
 function applySettings(){
   const st=settings(), B=document.body.classList;
-  B.toggle("hide-verdict", !st.verdict); B.toggle("hide-count", !st.count); B.toggle("no-prio", !st.prio); B.toggle("hide-quote", !st.quote); B.toggle("no-attend", !st.attend);
+  B.toggle("hide-verdict", !st.verdict); B.toggle("hide-count", !st.count); B.toggle("no-prio", !st.prio); B.toggle("hide-quote", !st.quote); B.toggle("no-attend", !st.attend); B.toggle("simple", !!st.simple);
   if(st.theme==="auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", st.theme);
   document.documentElement.setAttribute("data-color", st.color||"auto");
 }
@@ -2302,6 +2350,8 @@ function renderSettings(){
     <section class="card set-card"><h3>Görünüm</h3>
       <div class="set-row"><div><b>Tema</b><small>Açık, koyu ya da cihazına göre</small></div><div class="seg3">${[["auto","Otomatik"],["light","Açık"],["dark","Koyu"]].map(([v,l])=>`<button class="${st.theme===v?"on":""}" data-theme-set="${v}">${l}</button>`).join("")}</div></div>
       <div class="set-row"><div><b>Renk teması${newRib("color")}</b><small>Her bölüm kendi rengiyle ya da tek renk</small></div><div class="colsel">${[["auto","Bölüme göre",""],["mor","Mor","#a78bfa"],["mavi","Mavi","#60a5fa"],["yesil","Yeşil","#34d399"],["turuncu","Turuncu","#fb923c"],["pembe","Pembe","#f472b6"]].map(([v,l,c])=>`<button class="${v==="auto"?"auto ":""}${(st.color||"auto")===v?"on":""}" style="--sw:${c}" data-color-set="${v}" title="${l}" aria-label="${l}"></button>`).join("")}</div></div>
+      ${row("simple","Sade görünüm","Ana sayfada söz, hafta, istatistik ve rozet kutularını gizler")}
+      ${row("remind","Akşam hatırlatması","Saat 19.00'dan sonra bugün bitmemiş konu varsa bildirim gösterir (site ya da uygulama açıkken / açıldığında)")}
       ${row("quote","Motivasyon sözü","Ana sayfadaki saatlik söz")}
     </section>
     <section class="card set-card"><h3>Takip</h3>
@@ -2320,7 +2370,8 @@ document.getElementById("settingsBody").addEventListener("click", e=>{
   if(e.target.closest("#installBtn")){ installApp(); return; }
   if(e.target.closest("#delAccBtn")){ deleteMyAccount(); return; }
   const sw=e.target.closest("[data-sw]"), th=e.target.closest("[data-theme-set]"), cs=e.target.closest("[data-color-set]");
-  if(sw){ const st=settings(); st[sw.dataset.sw]=!st[sw.dataset.sw]; root.settings=st; }
+  if(sw){ const st=settings(); st[sw.dataset.sw]=!st[sw.dataset.sw]; root.settings=st;
+    if(sw.dataset.sw==="remind" && st.remind){ askRemindPerm(); } }
   else if(th){ const st=settings(); st.theme=th.dataset.themeSet; root.settings=st; }
   else if(cs){ const st=settings(); st.color=cs.dataset.colorSet; root.settings=st; markNewSeen("color"); }
   else return;
@@ -2342,12 +2393,11 @@ $("drawerBg").onclick = ()=>openDrawer(false);
 document.addEventListener("keydown", e=>{ if(e.key==="Escape") openDrawer(false); });
 function navClick(e){
   const b=e.target.closest("button"); if(!b) return; const d=b.dataset;
-  if(d.nav){ openDrawer(false); if(d.nav==="track") openTrack(); else showView(d.nav); }
+  if(d.nav){ openDrawer(false); if(d.nav==="track"||d.nav==="arch") openTrack(d.nav); else showView(d.nav); }
   else if(d.navset){ openDrawer(false); showView("settings"); }
   else if(d.navtoggle){ navOpen=!navOpen; if(!navOpen && navEdit==="track") navEdit=null; renderDrawer(); }
-  else if(d.navarch){ archOpen=!archOpen; if(!archOpen && navEdit==="arch") navEdit=null; renderDrawer(); }
   else if(d.navedit){ const sec=d.navedit; navEdit = navEdit===sec ? null : sec; if(navEdit==="arch") archOpen=true; renderDrawer(); }
-  else if(d.sort){ root.kurulSort=d.sort; if(d.sort==="manual" && !root.kurulOrder) root.kurulOrder=sortedFolders().map(f=>f.id); save(); renderDrawer(); }
+  else if(d.sort){ root.kurulSort=d.sort; if(d.sort==="manual"){ if(!root.kurulOrder) root.kurulOrder=sortedFolders().map(f=>f.id); navEdit=d.sec||null; } else navEdit=null; save(); renderDrawer(); }
   else if(d.mv){ const arc=d.sec==="arch"; const ids=sortedFolders().filter(f=>!!f.archived===arc).map(f=>f.id); const i=ids.indexOf(d.mvid), j=i+(+d.mv); if(j<0||j>=ids.length) return; [ids[i],ids[j]]=[ids[j],ids[i]]; setManualOrder(ids); }
   else if(d.navnew){ openDrawer(false); newKurulDialog(); }
   else if(d.navk){ openDrawer(false); switchTo(d.navk); }
@@ -2469,7 +2519,7 @@ function renderFolders(){
   $("demoBtn").style.display = (state.isDefault || (state.name==="1. Kurul" && !state.courses.length)) ? "" : "none";
   const d = state.examDate ? new Date(state.examDate+"T00:00:00").toLocaleDateString(LOC(),{day:"numeric",month:"long"}) : "";
   const title = folderForm ? `<form class="folder-form" id="folderForm"><input id="fName" placeholder="${folderForm==="new"?"Yeni kurul adı, ör. Dönem 2 – 3. Kurul":""}" value="${folderForm==="rename"?esc(state.name):""}" required><button type="submit">${folderForm==="rename"?"Kaydet":"Kurulu oluştur"}</button><button type="button" class="ghost" data-fcancel="1">Vazgeç</button></form>`
-    : `<button class="ghost back-btn" data-fback="1" title="Kurul listesine dön">← Kurullar</button><h2>${esc(state.name)}</h2>${d?`<span class="muted">Sınav: ${d}</span>`:""}${gradeChip(state)}${analysisChip(state)}`;
+    : `<button class="ghost back-btn" data-fback="1" title="Kurul listesine dön">${state.archived?"← Arşiv":"← Kurullar"}</button><h2>${esc(state.name)}</h2>${d?`<span class="muted">Sınav: ${d}</span>`:""}${gradeChip(state)}${analysisChip(state)}`;
   const tools = folderForm ? "" : `<div class="folder-tools"><button class="ghost more-btn" data-fmore="1" title="Kurul işlemleri" aria-label="Kurul işlemleri" aria-expanded="${fMenu?"true":"false"}">⋯</button>${fMenu?`<div class="fmenu">${SA && state.courses.length && !state.fromLib ? (state.publishedId ? `<button data-funpub="1">🌍 Kütüphaneden kaldır</button>` : `<button data-fpub="1">🌍 Kütüphaneye paylaş</button>`) : ""}<button data-fshare="1">🔗 Paylaş</button><button data-fcode="1">📥 Kod ile güncelle</button><button data-frename="1">✏️ Adını değiştir</button><button data-farch="1">${state.archived?"📤 Arşivden çıkar":"🗄️ Arşivle"}</button><button class="danger" data-fdel="1">🗑️ Kurulu sil</button></div>`:""}</div>`;
   const banner = state.archived && !folderForm ? `<div class="arch-banner">Bu kurul arşivde — menüde "Sınav takibi" yerine "Arşiv" altında duruyor. <button class="ghost" data-farch="1">Arşivden çıkar</button></div>` : "";
   const setup = setupMissing(state) && !folderForm ? `<div class="setup-banner"><div><b>Kurulunu hazırla</b> <span class="muted">· planın çıkması için:</span>
@@ -2722,7 +2772,9 @@ function renderTopics(){
   const TM=teacherMap();
   $("topicCount").textContent = state.courses.length? `(${state.courses.length} ders, ${state.topics.length} konu)` : "";
   if(!state.courses.length){ $("courses").innerHTML = `<div class="empty">Henüz ders yok. "+ Yeni ders"e bas ya da "Örnek veri yükle"yi dene.</div>`; return; }
-  $("courses").innerHTML = state.courses.map(c=>{
+  const dd = state.examDate ? dayDiffOf(state.examDate) : null, L3m = dd!=null && dd>=0 && dd<=3, L3 = L3m && !show3all;
+  const b3 = L3m ? `<div class="last3"><span>⏳ <b>Son ${dd||"0"} gün modu</b> · ${L3?"sadece bitmemiş konular gösteriliyor":"tüm konular gösteriliyor"}</span><button class="ghost" data-show3="1">${L3?"Hepsini göster":"Sadece eksikler"}</button></div>` : "";
+  $("courses").innerHTML = b3 + state.courses.map(c=>{
     // Sabit sıra: işlenme tarihine göre (tarihsizler eklenme sırasıyla sonda). İşaretlemek sırayı değiştirmez.
     const ts = state.topics.map((t,i)=>[t,i]).filter(([t])=>t.courseId===c.id)
       .sort((a,b)=> (a[0].date||"9999").localeCompare(b[0].date||"9999") || a[1]-b[1]).map(([t])=>t);
@@ -2732,7 +2784,7 @@ function renderTopics(){
     const nt = ts.filter(t=>t.done<100 && notTaught(t)).length;
     const lecInfo = lastD ? ` · son ders: ${fmtShort(lastD)}${nt?` · <span style="color:var(--warn)">${nt} konu işlenmedi</span>`:""}` : "";
     const rows = ts.length ? `<table class="tt"><thead><tr><th>Konu</th><th>Ne kadar bitti?</th><th>Öncelik</th><th class="hide-sm">Kalan</th><th></th></tr></thead><tbody>${
-      ts.map(t=>{ const [cls,lab]=prioLabel(t);
+      ts.filter(t=>!L3 || t.done<100).map(t=>{ const [cls,lab]=prioLabel(t);
         const info = `<span class="tog" data-cdiff="${t.id}" title="Değiştirmek için tıkla">${DIFF[t.diff]}</span> · <span class="tog" data-cw="${t.id}" title="Değiştirmek için tıkla">önem: ${WEIGHT[t.weight]}</span> · işlenme: <input type="date" class="tdate" data-tdate="${t.id}" value="${esc(t.date||"")}" title="Bu konu derste ne zaman işleniyor?"> · süre: <input type="number" min="0.25" step="0.5" class="tdate th ${t.hours>0?"own":""}" data-thours="${t.id}" value="${Math.round(topicHours(t)*2)/2}" title="Bu konuyu sıfırdan bitirmek toplam kaç saat sürer? (elle yazarsan bu kullanılır)"> sa`;
         return `<tr>
           <td><div class="topic-name">${esc(t.name)}${(()=>{ const h=teachersOf(t,TM); return h.length?`<span class="hoca-tag">👤 ${esc(h.join(", "))}</span>`:""; })()}${notTaught(t)?`<span class="tag-late">📅 ${t.date?"":"~"}${fmtShort(effDate(t))}'de işlenecek${t.date?"":" (tahmini)"}</span>`:""}</div><div class="topic-ders">${info}</div></td>
@@ -3205,7 +3257,7 @@ $("resetBtn").onclick = ()=>{ Object.assign(state,{startDate:"",examDate:"",dail
 $("folders").addEventListener("click", e=>{
   const b=e.target.closest("button"); if(!b) return; const d=b.dataset;
   if(d.folder) switchTo(d.folder);
-  else if(d.fback) showView("track");
+  else if(d.fback) showView(state.archived?"arch":"track");
   else if(d.fnew){ folderForm="new"; confirmDel=false; renderFolders(); }
   else if(d.fshare) openShare();
   else if(d.fpub) openPublish();
@@ -3819,6 +3871,46 @@ async function importFolderObj(f, libId){
 }
 // İlk kurul rehberi (yeni kayıt / misafir, bir kez): Hazır kurullar → bulamazsan PDF ya da boş kurul
 function hasKurul(){ return (root.folders||[]).some(f=>!f.archived && !f.isDefault && ((f.courses||[]).length || (f.topics||[]).length)); }
+// ---- Akşam hatırlatması (sunucusuz: site/uygulama açıkken çalışır) ----
+async function askRemindPerm(){
+  if(!("Notification" in window)){ toast("Bu tarayıcı bildirimleri desteklemiyor"); root.settings.remind=false; save(); renderSettings(); return; }
+  let p=Notification.permission; if(p==="default"){ try{ p=await Notification.requestPermission(); }catch(e){} }
+  if(p!=="granted"){ toast("Bildirim izni verilmedi"); root.settings.remind=false; save(); renderSettings(); return; }
+  checkRemind();
+}
+async function checkRemind(){
+  try{
+    if(!root || !settings().remind || !("Notification" in window) || Notification.permission!=="granted") return;
+    if(new Date().getHours()<19) return;
+    const iso=toISO(todayStart()); if(localStorage.getItem("sa-remind")===iso) return;
+    const P=todayPlan(); if(!P || !P.items.length) return;
+    localStorage.setItem("sa-remind", iso);
+    const title="Sınav Haftası Asistanı", body=T(`Bugün ${P.items.length} konu kaldı (${fmtH(P.h)}). Hadi bitirelim!`);
+    const reg = navigator.serviceWorker && await navigator.serviceWorker.getRegistration();
+    if(reg) reg.showNotification(title,{body,icon:"icon-192.png",tag:"sa-remind"}); else new Notification(title,{body,icon:"icon-192.png"});
+  }catch(e){}
+}
+setInterval(checkRemind, 10*60*1000); setTimeout(checkRemind, 5000);
+// ---- İlk tur: 3 adım, bir kez ----
+function maybeTour(){
+  if(!root || !root.settings || root.settings.tour || view!=="home" || document.querySelector(".modal-bg") || $("tourBox")) return;
+  const desk=matchMedia("(min-width:768px)").matches;
+  const steps=[
+    {el: desk?$("drawer"):$("menuBtn"), t:"Menü", d: desk?"Soldaki menüden sayfalar arasında geçersin: ana sayfa, kurul ekle, sınav takibi…":"Sol üstteki ☰ menüden sayfalar arasında geçersin: ana sayfa, kurul ekle, sınav takibi…"},
+    {el:$("homeGo"), t:"Bugünün planı", d:"Bugün kaç konu ve kaç saat çalışacağın burada. “Başla”ya basınca kurulunun Bugün sekmesi açılır."},
+    {el:$("homeGo"), t:"Çalıştım say", d:"Bugün sekmesinde bir konuyu bitirince ✓'ye bas. İlerlemen, istatistiğin ve rozetlerin buna göre işlenir."}];
+  let i=0; const box=document.createElement("div"); box.id="tourBox"; box.className="tour-box"; document.body.append(box);
+  const clear=()=>document.querySelectorAll(".tour-hl").forEach(x=>x.classList.remove("tour-hl"));
+  const end=()=>{ clear(); box.remove(); root.settings.tour="done"; save(); };
+  const show=()=>{ clear(); const S=steps[i]; if(S.el && S.el.getClientRects().length){ S.el.classList.add("tour-hl"); S.el.scrollIntoView({block:"center",behavior:"smooth"}); }
+    box.innerHTML=`<div class="tn">${i+1} / ${steps.length}</div><h3 style="margin:4px 0 6px">${S.t}</h3><p class="muted" style="margin:0 0 14px">${S.d}</p>
+      <div class="row" style="justify-content:space-between;gap:8px"><button class="ghost" data-tour="skip">Geç</button><button data-tour="next">${i<steps.length-1?"İleri →":"Anladım"}</button></div>`; };
+  box.onclick=e=>{ const b=e.target.closest("[data-tour]"); if(!b) return; if(b.dataset.tour==="skip" || i>=steps.length-1) end(); else { i++; show(); } };
+  show();
+}
+// ---- Son 3 gün modu (Konular: sadece bitmemişler) ----
+let show3all=false;
+document.addEventListener("click", e=>{ if(e.target.closest("[data-show3]")){ show3all=!show3all; renderTopics(); } });
 function maybeKurulGuide(){
   if(!SA || !root || !root.settings || root.settings.kurulGuide!=="due") return;
   if(hasKurul() || $("kGuide") || $("welcome") || $("whatsNew") || $("a2hs") || $("forceName") || $("spForce")) { if(hasKurul()){ root.settings.kurulGuide="done"; save(); } return; }
