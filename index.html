@@ -754,7 +754,7 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
 .enter-btn::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--accent);animation:ptGlow 2s infinite;pointer-events:none}
 .enter-btn kbd{font:inherit;letter-spacing:0;padding:2px 8px;border-radius:6px;background:rgba(255,255,255,.22)}
 .enter-btn:hover{transform:translateY(-2px)}
-#portal{position:fixed;inset:0;z-index:66;background:#07080d;--px:50%;--py:50%;clip-path:circle(0px at var(--px) var(--py));transition:clip-path .55s cubic-bezier(.7,0,.2,1);will-change:clip-path;contain:strict}
+#portal{position:fixed;inset:0;z-index:66;background:#07080d;--px:50%;--py:50%;clip-path:circle(0px at var(--px) var(--py));transition:clip-path .75s cubic-bezier(.7,0,.2,1);will-change:clip-path;contain:strict}
 #portal[hidden]{display:none}
 #portal.open{clip-path:circle(150% at var(--px) var(--py))}
 #portal::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 55% at 50% 50%,color-mix(in srgb,var(--accent) 50%,transparent),transparent 70%),linear-gradient(135deg,#1b1240,#07080d 60%)}
@@ -2133,7 +2133,7 @@ let portalOpen=false;
 function openPortal(btn){ const n=notesOf(state); if(!n || portalOpen) return; const P=$("portal"), fr=P.querySelector(".pt-frame");
   const r=btn && btn.getBoundingClientRect(); P.style.setProperty("--px", r ? (r.left+r.width/2)+"px" : "50%"); P.style.setProperty("--py", r ? (r.top+r.height/2)+"px" : "50%");
   P.querySelector(".pt-t").textContent=n.t; P.classList.remove("open","ready"); P.hidden=false; portalOpen=true; document.body.style.overflow="hidden";
-  const t0=Date.now(), ready=()=>setTimeout(()=>{ if(portalOpen) P.classList.add("ready"); }, Math.max(0,750-(Date.now()-t0)));
+  const t0=Date.now(), ready=()=>setTimeout(()=>{ if(portalOpen) P.classList.add("ready"); }, Math.max(0,1400-(Date.now()-t0)));
   // yeni iframe'i src'si hazır ekle: geçmişe fazladan kayıt düşmesin
   if(fr.getAttribute("src")===n.u && fr.dataset.ok) ready(); else { const nf=preloadNote(n); nf.addEventListener("load", ready, {once:true}); }
   requestAnimationFrame(()=>requestAnimationFrame(()=>P.classList.add("open")));
@@ -2144,7 +2144,7 @@ function preloadNote(n){ const P=$("portal"), fr=P.querySelector(".pt-frame"); i
   const nf=document.createElement("iframe"); nf.className="pt-frame"; nf.title=n.t; nf.onload=()=>{ nf.dataset.ok="1"; }; nf.src=n.u; fr.replaceWith(nf); return nf; }
 function closePortal(fromPop){ if(!portalOpen) return; portalOpen=false; const P=$("portal"), x=P.querySelector(".pt-x").getBoundingClientRect();
   P.style.setProperty("--px",(x.left+x.width/2)+"px"); P.style.setProperty("--py",(x.top+x.height/2)+"px"); P.classList.remove("ready","open"); document.body.style.overflow="";
-  setTimeout(()=>{ if(!portalOpen) P.hidden=true; }, 580);
+  setTimeout(()=>{ if(!portalOpen) P.hidden=true; }, 780);
   if(!fromPop && history.state && history.state.v==="note"){ PORTAL_BACK=true; history.go(-(1+Math.max(0,history.length-PORTAL_LEN))); } }
 let PORTAL_BACK=false;
 window.addEventListener("popstate", e=>{ if(PORTAL_BACK){ PORTAL_BACK=false; e.stopImmediatePropagation(); return; } if(portalOpen){ closePortal(true); e.stopImmediatePropagation(); } });
