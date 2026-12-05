@@ -15,8 +15,9 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - **"yayınla"** deyince: `git push origin main` (Netlify, 15 kredi).
 
 ## Son durum
-- v1.2.8–v1.2.9 onizleme dalında, **henüz yayınlanmadı** (Yasin "yayınla" deyince `git push origin main`).
-- Sıradaki iş yok; Yasin önizlemeye bakıp geri bildirim verecek.
+- v1.2.8–v1.3.0 onizleme dalında, **henüz yayınlanmadı** (Yasin "yayınla" deyince `git push origin main`).
+- Yasin kurul sayfasının yeni hâline önizlemede bakacak. "Yetişmez" uyarısı hâlâ otomatik plana göre hesaplanıyor; elle plana göre hesaplanması istenirse yapılacak.
+- Bugün kartındaki "derse katıldın mı" sorusu (.att-ask) okul sütunuyla birlikte gizlendi; istenirse geri eklenecek.
 
 ## Parçalar
 | Parça | Nerede | Not |
@@ -70,6 +71,11 @@ claude.ai artifact'lerini sadece Yasin'in kendi Claude hesabındaki bir oturum g
 - Bölüme göre renk: `body[data-view]` (showView/switchTo yazar) → `--k`/`--kl` → `--accent`. Ayarlar → Renk teması `root.settings.color` (auto/mor/mavi/yesil/turuncu/pembe → `html[data-color]`).
 - "Kurullarım" (view `track`) ve "Arşiv" (view `arch`) aynı `#trackView` sayfası; kartlar `kurulCard()`; sıralama çipleri + "Elle" sürükle listesi (`navEdit`). Menüden açınca son açık kurula döner (localStorage `sa-track`/`sa-arch`, `openTrack()`); kurul sayfasında `← Kurullar/← Arşiv` (`data-fback`). Geri tuşu: `pushNav()` + popstate.
 - Ana sayfa: üstte `#homeGo` (bugünün planı, `todayPlan()`); `body.no-kurul/no-study/simple` kutuları gizler (Ayarlar → Sade görünüm `simple`). İlk tur `maybeTour()` (`root.settings.tour`). Akşam hatırlatması `remind` + `checkRemind()` (19:00 sonrası, sadece site açıkken). Son 3 gün modu: Konular'da bitmemişler (`show3all`).
+
+## Kurul sayfası (v1.3.0)
+- Sekmeler: **Program** (`data-tab="today"`, varsayılan; eski "program" → today'e yönlenir) · **Çalışma planı** (`plan`) · Konular.
+- Program: üstte `.k-top` 4 kutu (geri sayım `#cdCard` sade, ilerleme, kalan iş, `#absMini` devamsızlık → basınca `#absCard` açılır, `absOpen`) → haftalık tablo (bugün sütunu `td.tdy`) → Bugün kartı (sadece "Okul sonrası çalış"; okul sütunu CSS ile gizli).
+- Çalışma planı: `#verdict` (başlık + "Ne yapmalıyım?" `verdictOpen`) + plan. `state.planMode` "manual"(varsayılan)|"auto". Elle: `state.mplan={"YYYY-MM-DD":[{t:konuId,h}]}`, `renderManualPlan`, seçici `PICK` (ders → çoklu konu), `applyManual()` sim.days items'ını elle planla değiştirir (Bugün kartı ✓/⇄ buradan çalışır). Konu sıra no `slideNo(t)` (dersteki sırası).
 
 ## Dil (TR / EN)
 - Sağ üstte ⚙️ yanında TR|EN butonu + Ayarlar → Dil. `root.settings.lang` (+ localStorage `sa-lang`).
