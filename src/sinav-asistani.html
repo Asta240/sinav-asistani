@@ -255,6 +255,12 @@
   .kurul-card{text-align:left;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
   .kurul-card:hover{border-color:var(--accent)}
   .kurul-card small{display:block;color:var(--muted);font-weight:500;margin-top:2px}
+  .track-tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+  #trackList .kurul-cards{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+  #trackList .kurul-card{padding:16px 18px;font-size:16px;border-left:4px solid var(--accent)}
+  #trackList .kurul-card.on{background:var(--accent-soft)}
+  #trackList .tl-edit{max-width:520px}
+  .back-btn{padding:6px 12px;font-size:14px;margin-right:4px}
   .kurul-title{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
   .kurul-title h2{margin:0;font-size:22px;letter-spacing:-.02em}
   .tabs3{display:inline-flex;gap:4px;padding:4px;margin:0 0 16px;background:var(--card);border:1px solid var(--line);border-radius:99px;max-width:100%}
@@ -641,25 +647,32 @@
 #kurulView .stats .stat .d{font-size:12px}
 @media(max-width:600px){#kurulView .stats .stat{padding:10px}#kurulView .stats .stat .v{font-size:18px}#kurulView .stats .stat .d{display:none}#kurulView .stats .stat .bar{margin-top:6px}}
 /* ===== Renkli görünüm (spor defteri tarzı) ===== */
-:root[data-theme=dark]{--bg:#111116;--card:#1a1a22;--line:#2a2a36;--accent:#a78bfa;--accent-soft:#2a2340}
-:root[data-theme=light]{--accent:#7c3aed;--accent-soft:#f1eaff}
-:root[data-theme=dark] body{background:radial-gradient(900px 500px at 85% -10%,rgba(168,85,247,.13),transparent 60%),radial-gradient(700px 500px at 10% 110%,rgba(59,130,246,.10),transparent 60%),var(--bg);background-attachment:fixed}
-.card{background-image:linear-gradient(160deg,rgba(167,139,250,.05),transparent 45%)}
+:root[data-theme=dark]{--bg:#111116;--card:#1a1a22;--line:#2a2a36}
+/* Renk teması: bölüme göre ya da sabit */
+body{--k:#a78bfa;--kl:#7c3aed;--accent:var(--kl);--accent-soft:color-mix(in srgb,var(--accent) 12%,var(--card))}
+:root[data-theme=dark] body{--accent:var(--k);--accent-soft:color-mix(in srgb,var(--accent) 18%,var(--card))}
+@media (prefers-color-scheme:dark){:root:not([data-theme]) body{--accent:var(--k);--accent-soft:color-mix(in srgb,var(--accent) 18%,var(--card))}}
+body[data-view=home]{--k:#a78bfa;--kl:#7c3aed}body[data-view=add]{--k:#34d399;--kl:#059669}body[data-view=track],body[data-view=kurul]{--k:#60a5fa;--kl:#2563eb}body[data-view=notes]{--k:#fb923c;--kl:#ea580c}body[data-view=faq]{--k:#f472b6;--kl:#db2777}body[data-view=updates]{--k:#fbbf24;--kl:#d97706}body[data-view=settings]{--k:#22d3ee;--kl:#0891b2}body[data-view=admin]{--k:#f87171;--kl:#dc2626}
+html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--k:#60a5fa;--kl:#2563eb}html[data-color=yesil] body{--k:#34d399;--kl:#059669}html[data-color=turuncu] body{--k:#fb923c;--kl:#ea580c}html[data-color=pembe] body{--k:#f472b6;--kl:#db2777}
+:root[data-theme=dark] body{background:radial-gradient(900px 500px at 85% -10%,color-mix(in srgb,var(--accent) 14%,transparent),transparent 60%),radial-gradient(700px 500px at 10% 110%,rgba(59,130,246,.08),transparent 60%),var(--bg);background-attachment:fixed}
+.card{background-image:linear-gradient(160deg,color-mix(in srgb,var(--accent) 6%,transparent),transparent 45%)}
+.colsel{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.colsel button{width:30px;height:30px;padding:0;border-radius:50%;border:2px solid transparent;background:var(--sw);box-shadow:0 0 0 2px var(--card) inset}.colsel button.on{border-color:var(--ink)}
+.colsel button.auto{background:conic-gradient(#a78bfa,#34d399,#60a5fa,#fb923c,#f472b6,#fbbf24,#a78bfa)}
 .hero-quote{background:radial-gradient(120% 140% at 0% 0%,#7c5cff 0%,#6d28d9 40%,#a21caf 78%,#db2777 100%)}
 .drawer-title{background:linear-gradient(90deg,#a78bfa,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent}
 .nav-group{padding:16px 12px 4px}
 .nav-group.g1{color:#a78bfa} .nav-group.g2{color:#f472b6} #navArchLbl{color:#22d3ee}
 .nav-item.on{background:linear-gradient(90deg,var(--accent-soft),transparent);color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
-.nav-item[data-nav]::before,#navTrack>span:first-child::before,#navArch>span:first-child::before{content:"";display:inline-block;width:18px;height:18px;margin-right:12px;vertical-align:-3px;background:var(--ic,currentColor);-webkit-mask:var(--im) center/contain no-repeat;mask:var(--im) center/contain no-repeat;flex:none}
+.nav-item[data-nav]::before,#navArch>span:first-child::before{content:"";display:inline-block;width:18px;height:18px;margin-right:12px;vertical-align:-3px;background:var(--ic,currentColor);-webkit-mask:var(--im) center/contain no-repeat;mask:var(--im) center/contain no-repeat;flex:none}
 .nav-item[data-nav]{justify-content:flex-start}
-.nav-item[data-nav=settings]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%223%22/%3E%3Cpath%20d%3D%22M12%202v3M12%2019v3M4.9%204.9l2.1%202.1M17%2017l2.1%202.1M2%2012h3M19%2012h3M4.9%2019.1L7%2017M17%207l2.1-2.1%22/%3E%3C/svg%3E");--ic:#a78bfa}
+.nav-item[data-nav=settings]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%223%22/%3E%3Cpath%20d%3D%22M12%202v3M12%2019v3M4.9%204.9l2.1%202.1M17%2017l2.1%202.1M2%2012h3M19%2012h3M4.9%2019.1L7%2017M17%207l2.1-2.1%22/%3E%3C/svg%3E");--ic:#22d3ee}
 .nav-item[data-nav=home]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2010.5L12%203l9%207.5%22/%3E%3Cpath%20d%3D%22M5%209.5V21h14V9.5%22/%3E%3Cpath%20d%3D%22M10%2021v-6h4v6%22/%3E%3C/svg%3E");--ic:#a78bfa}
-.nav-item[data-nav=add]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%229%22/%3E%3Cpath%20d%3D%22M12%208v8M8%2012h8%22/%3E%3C/svg%3E");--ic:#a78bfa}
-#navTrack>span:first-child::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%229%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%225%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%221%22/%3E%3C/svg%3E");--ic:#a78bfa}
-.nav-item[data-nav=notes]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%204h6a2%202%200%200%201%202%202v14a2%202%200%200%200-2-2H4z%22/%3E%3Cpath%20d%3D%22M20%204h-6a2%202%200%200%200-2%202v14a2%202%200%200%201%202-2h6z%22/%3E%3C/svg%3E");--ic:#a78bfa}
+.nav-item[data-nav=add]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%229%22/%3E%3Cpath%20d%3D%22M12%208v8M8%2012h8%22/%3E%3C/svg%3E");--ic:#34d399}
+.nav-item[data-nav=track]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%229%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%225%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%221%22/%3E%3C/svg%3E");--ic:#60a5fa}
+.nav-item[data-nav=notes]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%204h6a2%202%200%200%201%202%202v14a2%202%200%200%200-2-2H4z%22/%3E%3Cpath%20d%3D%22M20%204h-6a2%202%200%200%200-2%202v14a2%202%200%200%201%202-2h6z%22/%3E%3C/svg%3E");--ic:#fb923c}
 .nav-item[data-nav=faq]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21%2012a8%208%200%200%201-11.6%207.1L4%2020l1-4.6A8%208%200%201%201%2021%2012z%22/%3E%3C/svg%3E");--ic:#f472b6}
-.nav-item[data-nav=updates]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%203l2.2%205.8L20%2011l-5.8%202.2L12%2019l-2.2-5.8L4%2011l5.8-2.2z%22/%3E%3C/svg%3E");--ic:#f472b6}
-.nav-item[data-nav=admin]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%203l8%203v6c0%205-3.5%208-8%209-4.5-1-8-4-8-9V6z%22/%3E%3C/svg%3E");--ic:#f472b6}
+.nav-item[data-nav=updates]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%203l2.2%205.8L20%2011l-5.8%202.2L12%2019l-2.2-5.8L4%2011l5.8-2.2z%22/%3E%3C/svg%3E");--ic:#fbbf24}
+.nav-item[data-nav=admin]::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%203l8%203v6c0%205-3.5%208-8%209-4.5-1-8-4-8-9V6z%22/%3E%3C/svg%3E");--ic:#f87171}
 #navArch>span:first-child::before{--im:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%224%22%20width%3D%2218%22%20height%3D%225%22%20rx%3D%221%22/%3E%3Cpath%20d%3D%22M5%209v11h14V9M10%2013h4%22/%3E%3C/svg%3E");--ic:#22d3ee}
 .menu-btn i{background:linear-gradient(90deg,#a78bfa,#f472b6)}
 /* PC ve tablette menü hep açık */
@@ -687,7 +700,7 @@
 .att-ask b{display:block}.att-ask span{color:var(--muted);font-size:13px}
 </style>
 </head>
-<body>
+<body data-view="home">
 <div class="wrap">
   <header>
     <div>
@@ -772,6 +785,11 @@
   </section>
   </div>
 
+  <!-- ===== SINAV TAKİBİ (kurul listesi) ===== -->
+  <div id="trackView" style="display:none">
+    <div class="page-h"><h2>Sınav takibi</h2><p class="muted">Takip ettiğin kurullar. Birine bas, kurul sayfası açılsın.</p></div>
+    <div id="trackList"></div>
+  </div>
   <!-- ===== KURUL SAYFASI ===== -->
   <div id="kurulView" style="display:none">
   <nav class="folders" id="folders"></nav>
@@ -875,8 +893,7 @@
   <div class="nav-group g1">Çalışma</div>
   <button class="nav-item" data-nav="home">Ana sayfa</button>
   <button class="nav-item" data-nav="add">Kurul ekle</button>
-  <div class="nav-row"><button class="nav-item" id="navTrack" data-navtoggle="1"><span>Sınav takibi</span><span class="chev">▸</span></button><button class="nav-edit" id="navEdit" data-navedit="track" title="Sırala / düzenle"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button></div>
-  <div id="navKurullar" class="nav-sub" style="display:none"></div>
+  <button class="nav-item" id="navTrack" data-nav="track">Sınav takibi</button>
   <button class="nav-item" id="navNotes" data-nav="notes" style="display:none">Notlar & slaytlar</button>
   <div class="nav-group g2">Bilgi</div>
   <button class="nav-item nav-faq" data-nav="faq">Sık sorulan sorular</button>
@@ -898,6 +915,8 @@ const $ = id => document.getElementById(id);
 // {#} = sayı, {*} = herhangi bir metin. Yeni Türkçe metin eklersen buraya İngilizcesini de ekle.
 const EN = {
   "Sabit yan menü ve yeni renkler":"Pinned side menu and new colours","Bilgisayar ve tablette yan menü sürekli açık durur; arayüz daha canlı renklerle yenilendi.":"On computers and tablets the side menu stays open; the interface has been refreshed with livelier colours.",
+  "Sınav takibi sayfası":"Exam tracker page","Sınav takibi artık kurulların listelendiği ayrı bir sayfada açılır; kurul sayfasından bu listeye geri dönülebilir.":"The exam tracker now opens as a separate page listing your blocks; you can return to it from a block page.",
+  "Renk teması":"Colour theme","Takip ettiğin kurullar. Birine bas, kurul sayfası açılsın.":"The blocks you follow. Tap one to open its page.","↕ Sırala":"↕ Sort","← Kurullar":"← Blocks","Kurul listesine dön":"Back to the block list","Henüz kurul yok.":"No blocks yet.","Her bölüm kendi rengiyle gösterilir; Ayarlar bölümünden tek bir renk de seçilebilir.":"Each section is shown in its own colour; a single colour can also be chosen in Settings.","Her bölüm kendi rengiyle ya da tek renk":"Each section in its own colour, or one colour","Bölüme göre":"By section","Mor":"Purple","Mavi":"Blue","Yeşil":"Green","Turuncu":"Orange","Pembe":"Pink",
   "Konularda hoca bilgisi":"Lecturer shown on topics","Konular listesinde her konunun yanında, ders programından alınan anlatan öğretim üyesinin adı gösterilir.":"In the topic list, the lecturer for each topic (taken from the timetable) is shown next to it.",
   "Kurulunu ekle, sınava kadar":"Add your block and we'll tell you","her gün ne çalışacağını":"what to study every day","söyleyelim.":"until the exam.",
   "🎬 Örnek kurulla dene":"🎬 Try with a sample block","Örnek kurul":"Sample block",
@@ -1426,7 +1445,9 @@ document.addEventListener("click", e=>{ const u=e.target.closest("#verFoot"); if
 // Kullanıcı görmediği sürümü açılışta bir kez görür; "Anladım" deyince root.settings.seenVer kaydedilir (cihazlar arası).
 const UPDATE_LOG = [
   { ver:"v1.2.8", date:"2026-12-05", items:[
-    ["DEĞİŞİKLİK","Sabit yan menü ve yeni renkler","Bilgisayar ve tablette yan menü sürekli açık durur; arayüz daha canlı renklerle yenilendi."]]},
+    ["DEĞİŞİKLİK","Sabit yan menü ve yeni renkler","Bilgisayar ve tablette yan menü sürekli açık durur; arayüz daha canlı renklerle yenilendi."],
+    ["YENİ","Renk teması","Her bölüm kendi rengiyle gösterilir; Ayarlar bölümünden tek bir renk de seçilebilir."],
+    ["DEĞİŞİKLİK","Sınav takibi sayfası","Sınav takibi artık kurulların listelendiği ayrı bir sayfada açılır; kurul sayfasından bu listeye geri dönülebilir."]]},
   { ver:"v1.2.7", date:"2026-12-01", items:[
     ["YENİ","Konularda hoca bilgisi","Konular listesinde her konunun yanında, ders programından alınan anlatan öğretim üyesinin adı gösterilir."]]},
   { ver:"v1.2.6", date:"2026-12-01", items:[
@@ -1514,7 +1535,7 @@ const UPDATE_LOG = [
 ];
 const LATEST = UPDATE_LOG[0].ver;
 // "YENİ" şeridi: özelliğin eklendiği sürüm çıktıktan sonraki 7 gün boyunca gösterilir
-const NEW_IN = { updlog:"v1.0.0", lang:"v1.0.1", stats:"v1.0.1", ics:"v1.0.1", pwa:"v1.0.2", today:"v1.0.2", badges:"v1.0.2", name:"v1.0.3", notes:"v1.0.3", board:"v1.0.4", countdown:"v1.1.0", focus:"v1.1.0", analysis:"v1.1.0", dayhours:"v1.2.0", auth:"v1.2.0" };
+const NEW_IN = { updlog:"v1.0.0", lang:"v1.0.1", stats:"v1.0.1", ics:"v1.0.1", pwa:"v1.0.2", today:"v1.0.2", badges:"v1.0.2", name:"v1.0.3", notes:"v1.0.3", board:"v1.0.4", countdown:"v1.1.0", focus:"v1.1.0", analysis:"v1.1.0", dayhours:"v1.2.0", auth:"v1.2.0", color:"v1.2.8" };
 // Şerit: sürüm çıktıktan sonra 7 gün görünür; kullanıcı o yeni şeye bir kez basınca kaybolur (root.settings.seenNew)
 const newRib = k => { const v=UPDATE_LOG.find(x=>x.ver===NEW_IN[k]); const seen=root && root.settings && root.settings.seenNew && root.settings.seenNew[k];
   return v && !seen && (Date.now()-new Date(v.date+"T00:00").getTime()) < 7*864e5 ? `<span class="new-rib" data-rib="${k}">YENİ</span>` : ""; };
@@ -1868,23 +1889,28 @@ async function startSync(){
     }, ()=>{ syncOff=true; setSync(""); resolveSync(false); });
   }catch(e){ resolveSync(false); }
 }
-function switchTo(id){ setTimeout(()=>checkPublished(root.folders.find(f=>f.id===id)),0); view="kurul"; $("sharePanel").style.display="none"; $("homeView").style.display="none"; $("addView").style.display="none"; $("settingsView").style.display="none"; $("faqView").style.display="none"; $("updView").style.display="none"; $("notesView").style.display="none"; $("adminView").style.display="none"; $("kurulView").style.display=""; window.scrollTo({top:0}); state = root.folders.find(f=>f.id===id); root.activeId=id; weekOff=null; openForm=null; folderForm=null; confirmDel=false; $("aiOut").textContent=""; save(); render(); saveLast(); }
+function switchTo(id){ setTimeout(()=>checkPublished(root.folders.find(f=>f.id===id)),0); view="kurul"; $("sharePanel").style.display="none"; $("homeView").style.display="none"; $("addView").style.display="none"; $("settingsView").style.display="none"; $("faqView").style.display="none"; $("updView").style.display="none"; $("notesView").style.display="none"; $("adminView").style.display="none"; $("trackView").style.display="none"; document.body.dataset.view="kurul"; $("kurulView").style.display=""; window.scrollTo({top:0}); state = root.folders.find(f=>f.id===id); root.activeId=id; weekOff=null; openForm=null; folderForm=null; confirmDel=false; $("aiOut").textContent=""; save(); render(); pushNav({v:"kurul",id}); saveLast(); }
 
 // ---- Görünüm: ana sayfa / kurul sayfası + yan menü ----
 let view = "home", navOpen = false, archOpen = false, tab = "today";
 function showTab(t){ tab=t; document.querySelectorAll("#kTabs [data-tab]").forEach(b=>b.classList.toggle("on", b.dataset.tab===t));
   document.querySelectorAll(".tabpane").forEach(p=>p.style.display = p.dataset.pane===t ? "" : "none"); saveLast(); }
 // Siteyi kapatıp açınca en son açık sayfaya dön (localStorage sa-last)
-const LAST_VIEWS=["home","add","settings","faq","updates","notes","kurul"];
+const LAST_VIEWS=["home","add","settings","faq","updates","notes","kurul","track"];
+// Geri tuşu: sayfa geçişleri tarayıcı geçmişine yazılır
+let NAV_POP=false;
+function pushNav(st){ if(NAV_POP||RESTORING) return; try{ const c=history.state; if(c && c.v===st.v && c.id===st.id) return; history.pushState(st,""); }catch(e){} }
+window.addEventListener("popstate", e=>{ const st=e.state; if(!st||!root) return; NAV_POP=true;
+  try{ if(st.v==="kurul" && root.folders.some(f=>f.id===st.id)) switchTo(st.id); else showView(st.v==="kurul"?"track":st.v); } finally{ NAV_POP=false; } });
 function saveLast(){ if(RESTORING) return; try{ localStorage.setItem("sa-last", JSON.stringify({v:view, id:root&&root.activeId, t:tab})); }catch(e){} }
 let RESTORING=false;
 function restoreLast(){
   let L=null; try{ L=JSON.parse(localStorage.getItem("sa-last")||"null"); }catch(e){}
-  if(!L || !LAST_VIEWS.includes(L.v) || L.v==="home") return;
+  if(!L || !LAST_VIEWS.includes(L.v) || L.v==="home"){ try{ history.replaceState({v:"home"},""); }catch(e){} return; }
   RESTORING=true;
   try{ if(L.v==="kurul"){ const f=(root.folders||[]).find(x=>x.id===L.id); if(f){ switchTo(f.id); if(["today","topics","program"].includes(L.t)) showTab(L.t); } }
     else showView(L.v); }
-  finally{ RESTORING=false; saveLast(); }
+  finally{ RESTORING=false; saveLast(); try{ history.replaceState(view==="kurul"?{v:"kurul",id:root.activeId}:{v:view},""); }catch(e){} }
 }
 document.getElementById("kTabs").addEventListener("click", e=>{ const b=e.target.closest("[data-tab]"); if(b) showTab(b.dataset.tab); });
 const createdOf = f => f.createdAt || +String(f.id).slice(0,13) || 0;
@@ -1898,7 +1924,7 @@ function sortedFolders(){
   return arr;
 }
 function setManualOrder(ids){ const rest=sortedFolders().map(f=>f.id).filter(id=>!ids.includes(id)); root.kurulOrder=[...ids, ...rest]; root.kurulSort="manual"; save(); renderDrawer(); }
-function showView(v){ view=v; $("sharePanel").style.display="none"; $("homeView").style.display = v==="home"?"":"none"; $("addView").style.display = v==="add"?"":"none"; if(v==="add") loadAddPreview(); $("settingsView").style.display = v==="settings"?"":"none"; if(v==="settings") renderSettings(); $("faqView").style.display = v==="faq"?"":"none"; if(v==="faq") renderFaq(); $("updView").style.display = v==="updates"?"":"none"; if(v==="updates"){ markNewSeen("updlog"); renderUpdates(); } $("adminView").style.display = v==="admin"?"":"none"; if(v==="admin") renderAdmin(); $("notesView").style.display = v==="notes"?"":"none"; if(v==="notes"){ markNewSeen("notes"); renderNotes(); } $("kurulView").style.display = v==="kurul"?"":"none"; renderDrawer(); if(v==="home") renderQuote(); window.scrollTo({top:0}); saveLast(); }
+function showView(v){ view=v; document.body.dataset.view=v; $("sharePanel").style.display="none"; $("homeView").style.display = v==="home"?"":"none"; $("addView").style.display = v==="add"?"":"none"; if(v==="add") loadAddPreview(); $("settingsView").style.display = v==="settings"?"":"none"; if(v==="settings") renderSettings(); $("faqView").style.display = v==="faq"?"":"none"; if(v==="faq") renderFaq(); $("updView").style.display = v==="updates"?"":"none"; if(v==="updates"){ markNewSeen("updlog"); renderUpdates(); } $("adminView").style.display = v==="admin"?"":"none"; if(v==="admin") renderAdmin(); $("notesView").style.display = v==="notes"?"":"none"; if(v==="notes"){ markNewSeen("notes"); renderNotes(); } $("kurulView").style.display = v==="kurul"?"":"none"; $("trackView").style.display = v==="track"?"":"none"; if(v!=="track" && navEdit==="track") navEdit=null; pushNav({v}); renderDrawer(); if(v==="home") renderQuote(); window.scrollTo({top:0}); saveLast(); }
 // Menü açıkken arkadaki sayfa kaymasın (mobilde parmak menüyü kaydırsın)
 let drawerScrollY=0;
 function lockScroll(on){
@@ -1913,8 +1939,7 @@ function renderDrawer(){
   if($("navUpd")) $("navUpd").innerHTML = `Sürüm notları${newRib("updlog")}`;
   if($("verSig")) $("verSig").textContent = LATEST; if($("verFoot")) $("verFoot").textContent = LATEST;
   document.querySelectorAll("[data-nav]").forEach(b=>b.classList.toggle("on", view===b.dataset.nav));
-  $("navTrack").classList.toggle("open", navOpen); $("navTrack").classList.toggle("on", view==="kurul");
-  $("navKurullar").style.display = navOpen ? "" : "none";
+  $("navTrack").classList.toggle("on", view==="track" || (view==="kurul" && !(state&&state.archived)));
   const item = f=>{
     let d = f.examDate ? `Sınav: ${new Date(f.examDate+"T00:00:00").toLocaleDateString(LOC(),{day:"numeric",month:"short"})}` : (f.courses.length?`${f.courses.length} ders`:"boş");
     if(f.grade!=null) d = `Notum: ${String(f.grade).replace(".",",")}`; else if(examPassed(f)) d += " · not girilmedi";
@@ -1929,8 +1954,10 @@ function renderDrawer(){
           <span class="arrows"><button data-mv="-1" data-mvid="${f.id}" data-sec="${sec}" ${i===0?"disabled":""}>↑</button><button data-mv="1" data-mvid="${f.id}" data-sec="${sec}" ${i===list.length-1?"disabled":""}>↓</button></span></div>`).join("")
       + `<button class="new" data-navedit="${sec}" style="margin-top:6px">✓ Bitti</button>`;
   };
-  $("navEdit").classList.toggle("on", navEdit==="track");
-  $("navKurullar").innerHTML = navEdit==="track" ? editList(act,"track") : `<button class="new" data-navnew="1">+ Yeni kurul</button>` + act.map(item).join("");
+  if($("trackList")) $("trackList").innerHTML = navEdit==="track"
+    ? `<div class="card tl-edit">${editList(act,"track")}</div>`
+    : `<div class="track-tools"><button data-navnew="1">+ Yeni kurul</button>${act.length>1?`<button class="ghost" data-navedit="track">↕ Sırala</button>`:""}</div>`
+      + (act.length ? `<div class="kurul-cards">${act.map(f=>{ const b=item(f); return b.replace('<button class="', '<button class="kurul-card '); }).join("")}</div>` : `<p class="muted">Henüz kurul yok.</p>`);
   $("navArchRow").style.display = arch.length ? "" : "none"; $("archCount").textContent = arch.length ? `(${arch.length})` : "";
   $("navArch").classList.toggle("open", archOpen); $("navArchEdit").classList.toggle("on", navEdit==="arch");
   $("navArchList").style.display = arch.length && archOpen ? "" : "none";
@@ -2222,6 +2249,7 @@ function applySettings(){
   const st=settings(), B=document.body.classList;
   B.toggle("hide-verdict", !st.verdict); B.toggle("hide-count", !st.count); B.toggle("no-prio", !st.prio); B.toggle("hide-quote", !st.quote); B.toggle("no-attend", !st.attend);
   if(st.theme==="auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", st.theme);
+  document.documentElement.setAttribute("data-color", st.color||"auto");
 }
 // ---- S.S.S. ----
 // 3. eleman true → ⭐ sık sorulan (en üstte gösterilir)
@@ -2269,6 +2297,7 @@ function renderSettings(){
     </section>
     <section class="card set-card"><h3>Görünüm</h3>
       <div class="set-row"><div><b>Tema</b><small>Açık, koyu ya da cihazına göre</small></div><div class="seg3">${[["auto","Otomatik"],["light","Açık"],["dark","Koyu"]].map(([v,l])=>`<button class="${st.theme===v?"on":""}" data-theme-set="${v}">${l}</button>`).join("")}</div></div>
+      <div class="set-row"><div><b>Renk teması${newRib("color")}</b><small>Her bölüm kendi rengiyle ya da tek renk</small></div><div class="colsel">${[["auto","Bölüme göre",""],["mor","Mor","#a78bfa"],["mavi","Mavi","#60a5fa"],["yesil","Yeşil","#34d399"],["turuncu","Turuncu","#fb923c"],["pembe","Pembe","#f472b6"]].map(([v,l,c])=>`<button class="${v==="auto"?"auto ":""}${(st.color||"auto")===v?"on":""}" style="--sw:${c}" data-color-set="${v}" title="${l}" aria-label="${l}"></button>`).join("")}</div></div>
       ${row("quote","Motivasyon sözü","Ana sayfadaki saatlik söz")}
     </section>
     <section class="card set-card"><h3>Takip</h3>
@@ -2286,9 +2315,10 @@ document.getElementById("settingsBody").addEventListener("click", e=>{
   const lg=e.target.closest("[data-lang-set]"); if(lg){ setLang(lg.dataset.langSet); return; }
   if(e.target.closest("#installBtn")){ installApp(); return; }
   if(e.target.closest("#delAccBtn")){ deleteMyAccount(); return; }
-  const sw=e.target.closest("[data-sw]"), th=e.target.closest("[data-theme-set]");
+  const sw=e.target.closest("[data-sw]"), th=e.target.closest("[data-theme-set]"), cs=e.target.closest("[data-color-set]");
   if(sw){ const st=settings(); st[sw.dataset.sw]=!st[sw.dataset.sw]; root.settings=st; }
   else if(th){ const st=settings(); st.theme=th.dataset.themeSet; root.settings=st; }
+  else if(cs){ const st=settings(); st.color=cs.dataset.colorSet; root.settings=st; markNewSeen("color"); }
   else return;
   applySettings(); save(); renderSettings();
 });
@@ -2296,28 +2326,29 @@ $("gearBtn").onclick = openSettings;
 $("langBtn").onclick = ()=>{ markNewSeen("lang"); setLang(LANG==="tr" ? "en" : "tr"); };
 // sürükle-bırak (fare); telefonda ↑↓ butonları
 let dragId=null;
-$("drawer").addEventListener("dragstart", e=>{ const it=e.target.closest("[data-dragid]"); if(!it) return; dragId=it.dataset.dragid; it.classList.add("dragging"); e.dataTransfer.effectAllowed="move"; try{ e.dataTransfer.setData("text/plain", dragId); }catch(_){} });
-$("drawer").addEventListener("dragend", e=>{ e.target.closest?.("[data-dragid]")?.classList.remove("dragging"); document.querySelectorAll(".dragi.over").forEach(x=>x.classList.remove("over")); });
-$("drawer").addEventListener("dragover", e=>{ const it=e.target.closest("[data-dragid]"); if(!it||!dragId) return; e.preventDefault(); document.querySelectorAll(".dragi.over").forEach(x=>x.classList.remove("over")); it.classList.add("over"); });
-$("drawer").addEventListener("drop", e=>{ const it=e.target.closest("[data-dragid]"); if(!it||!dragId) return; e.preventDefault();
+["drawer","trackView"].forEach(x=>$(x).addEventListener("dragstart", e=>{ const it=e.target.closest("[data-dragid]"); if(!it) return; dragId=it.dataset.dragid; it.classList.add("dragging"); e.dataTransfer.effectAllowed="move"; try{ e.dataTransfer.setData("text/plain", dragId); }catch(_){} }));
+["drawer","trackView"].forEach(x=>$(x).addEventListener("dragend", e=>{ e.target.closest?.("[data-dragid]")?.classList.remove("dragging"); document.querySelectorAll(".dragi.over").forEach(x=>x.classList.remove("over")); }));
+["drawer","trackView"].forEach(x=>$(x).addEventListener("dragover", e=>{ const it=e.target.closest("[data-dragid]"); if(!it||!dragId) return; e.preventDefault(); document.querySelectorAll(".dragi.over").forEach(x=>x.classList.remove("over")); it.classList.add("over"); }));
+["drawer","trackView"].forEach(x=>$(x).addEventListener("drop", e=>{ const it=e.target.closest("[data-dragid]"); if(!it||!dragId) return; e.preventDefault();
   const arc=it.dataset.sec==="arch"; const ids=sortedFolders().filter(f=>!!f.archived===arc).map(f=>f.id).filter(id=>id!==dragId); const at=ids.indexOf(it.dataset.dragid); if(at<0){ dragId=null; return; }
-  const r=it.getBoundingClientRect(); ids.splice(e.clientY>r.top+r.height/2 ? at+1 : at, 0, dragId); dragId=null; setManualOrder(ids); });
+  const r=it.getBoundingClientRect(); ids.splice(e.clientY>r.top+r.height/2 ? at+1 : at, 0, dragId); dragId=null; setManualOrder(ids); }));
 $("menuBtn").onclick = ()=>openDrawer(true);
 $("drawerClose").onclick = ()=>openDrawer(false);
 $("drawerBg").onclick = ()=>openDrawer(false);
 document.addEventListener("keydown", e=>{ if(e.key==="Escape") openDrawer(false); });
-$("drawer").addEventListener("click", e=>{
+function navClick(e){
   const b=e.target.closest("button"); if(!b) return; const d=b.dataset;
   if(d.nav){ openDrawer(false); showView(d.nav); }
   else if(d.navset){ openDrawer(false); showView("settings"); }
   else if(d.navtoggle){ navOpen=!navOpen; if(!navOpen && navEdit==="track") navEdit=null; renderDrawer(); }
   else if(d.navarch){ archOpen=!archOpen; if(!archOpen && navEdit==="arch") navEdit=null; renderDrawer(); }
-  else if(d.navedit){ const sec=d.navedit; navEdit = navEdit===sec ? null : sec; if(navEdit==="track") navOpen=true; if(navEdit==="arch") archOpen=true; renderDrawer(); }
+  else if(d.navedit){ const sec=d.navedit; navEdit = navEdit===sec ? null : sec; if(navEdit==="arch") archOpen=true; renderDrawer(); }
   else if(d.sort){ root.kurulSort=d.sort; if(d.sort==="manual" && !root.kurulOrder) root.kurulOrder=sortedFolders().map(f=>f.id); save(); renderDrawer(); }
   else if(d.mv){ const arc=d.sec==="arch"; const ids=sortedFolders().filter(f=>!!f.archived===arc).map(f=>f.id); const i=ids.indexOf(d.mvid), j=i+(+d.mv); if(j<0||j>=ids.length) return; [ids[i],ids[j]]=[ids[j],ids[i]]; setManualOrder(ids); }
   else if(d.navnew){ openDrawer(false); newKurulDialog(); }
   else if(d.navk){ openDrawer(false); switchTo(d.navk); }
-});
+}
+$("drawer").addEventListener("click", navClick); $("trackView").addEventListener("click", navClick);
 
 // ---- Sınav notu (geçen kurullar) ----
 const examPassed = f => !!f.examDate && dayDiffOf(f.examDate) < 0;
@@ -2434,7 +2465,7 @@ function renderFolders(){
   $("demoBtn").style.display = (state.isDefault || (state.name==="1. Kurul" && !state.courses.length)) ? "" : "none";
   const d = state.examDate ? new Date(state.examDate+"T00:00:00").toLocaleDateString(LOC(),{day:"numeric",month:"long"}) : "";
   const title = folderForm ? `<form class="folder-form" id="folderForm"><input id="fName" placeholder="${folderForm==="new"?"Yeni kurul adı, ör. Dönem 2 – 3. Kurul":""}" value="${folderForm==="rename"?esc(state.name):""}" required><button type="submit">${folderForm==="rename"?"Kaydet":"Kurulu oluştur"}</button><button type="button" class="ghost" data-fcancel="1">Vazgeç</button></form>`
-    : `<h2>${esc(state.name)}</h2>${d?`<span class="muted">Sınav: ${d}</span>`:""}${gradeChip(state)}${analysisChip(state)}`;
+    : `<button class="ghost back-btn" data-fback="1" title="Kurul listesine dön">← Kurullar</button><h2>${esc(state.name)}</h2>${d?`<span class="muted">Sınav: ${d}</span>`:""}${gradeChip(state)}${analysisChip(state)}`;
   const tools = folderForm ? "" : `<div class="folder-tools"><button class="ghost more-btn" data-fmore="1" title="Kurul işlemleri" aria-label="Kurul işlemleri" aria-expanded="${fMenu?"true":"false"}">⋯</button>${fMenu?`<div class="fmenu">${SA && state.courses.length && !state.fromLib ? (state.publishedId ? `<button data-funpub="1">🌍 Kütüphaneden kaldır</button>` : `<button data-fpub="1">🌍 Kütüphaneye paylaş</button>`) : ""}<button data-fshare="1">🔗 Paylaş</button><button data-fcode="1">📥 Kod ile güncelle</button><button data-frename="1">✏️ Adını değiştir</button><button data-farch="1">${state.archived?"📤 Arşivden çıkar":"🗄️ Arşivle"}</button><button class="danger" data-fdel="1">🗑️ Kurulu sil</button></div>`:""}</div>`;
   const banner = state.archived && !folderForm ? `<div class="arch-banner">Bu kurul arşivde — menüde "Sınav takibi" yerine "Arşiv" altında duruyor. <button class="ghost" data-farch="1">Arşivden çıkar</button></div>` : "";
   const setup = setupMissing(state) && !folderForm ? `<div class="setup-banner"><div><b>Kurulunu hazırla</b> <span class="muted">· planın çıkması için:</span>
@@ -3170,6 +3201,7 @@ $("resetBtn").onclick = ()=>{ Object.assign(state,{startDate:"",examDate:"",dail
 $("folders").addEventListener("click", e=>{
   const b=e.target.closest("button"); if(!b) return; const d=b.dataset;
   if(d.folder) switchTo(d.folder);
+  else if(d.fback) showView("track");
   else if(d.fnew){ folderForm="new"; confirmDel=false; renderFolders(); }
   else if(d.fshare) openShare();
   else if(d.fpub) openPublish();
