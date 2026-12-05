@@ -1900,7 +1900,11 @@ function showTab(t){ tab=t; document.querySelectorAll("#kTabs [data-tab]").forEa
 const LAST_VIEWS=["home","add","settings","faq","updates","notes","kurul","track"];
 // Geri tuşu: sayfa geçişleri tarayıcı geçmişine yazılır
 let NAV_POP=false;
-function pushNav(st){ if(NAV_POP||RESTORING) return; try{ const c=history.state; if(c && c.v===st.v && c.id===st.id) return; history.pushState(st,""); }catch(e){} }
+// Sınav takibi: en son açık kurula döner; listeye "← Kurullar" ile dönüldüyse listeyi açar
+function openTrack(){ let at="list"; try{ at=localStorage.getItem("sa-track")||"list"; }catch(e){}
+  const f=at==="kurul" && (root.folders||[]).find(x=>x.id===root.activeId && !x.archived);
+  if(f) switchTo(f.id); else showView("track"); }
+function pushNav(st){ try{ if(st.v==="track") localStorage.setItem("sa-track","list"); else if(st.v==="kurul") localStorage.setItem("sa-track","kurul"); }catch(e){} if(NAV_POP||RESTORING) return; try{ const c=history.state; if(c && c.v===st.v && c.id===st.id) return; history.pushState(st,""); }catch(e){} }
 window.addEventListener("popstate", e=>{ const st=e.state; if(!st||!root) return; NAV_POP=true;
   try{ if(st.v==="kurul" && root.folders.some(f=>f.id===st.id)) switchTo(st.id); else showView(st.v==="kurul"?"track":st.v); } finally{ NAV_POP=false; } });
 function saveLast(){ if(RESTORING) return; try{ localStorage.setItem("sa-last", JSON.stringify({v:view, id:root&&root.activeId, t:tab})); }catch(e){} }
@@ -2339,7 +2343,7 @@ $("drawerBg").onclick = ()=>openDrawer(false);
 document.addEventListener("keydown", e=>{ if(e.key==="Escape") openDrawer(false); });
 function navClick(e){
   const b=e.target.closest("button"); if(!b) return; const d=b.dataset;
-  if(d.nav){ openDrawer(false); showView(d.nav); }
+  if(d.nav){ openDrawer(false); if(d.nav==="track") openTrack(); else showView(d.nav); }
   else if(d.navset){ openDrawer(false); showView("settings"); }
   else if(d.navtoggle){ navOpen=!navOpen; if(!navOpen && navEdit==="track") navEdit=null; renderDrawer(); }
   else if(d.navarch){ archOpen=!archOpen; if(!archOpen && navEdit==="arch") navEdit=null; renderDrawer(); }
