@@ -750,10 +750,11 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
 .portal-card h2{margin:0;font-size:clamp(22px,4vw,32px);color:#fff}
 .portal-card p{margin:0;opacity:.75}
 .portal-card small{opacity:.5;margin-top:2px}
-.enter-btn{margin-top:14px;display:inline-flex;align-items:center;gap:12px;padding:15px 34px;border-radius:14px;border:0;font-weight:800;letter-spacing:.2em;font-size:16px;color:#fff;background:linear-gradient(135deg,var(--accent),#a855f7);animation:ptGlow 2s infinite;cursor:pointer}
+.enter-btn{position:relative;margin-top:14px;display:inline-flex;align-items:center;gap:12px;padding:15px 34px;border-radius:14px;border:0;font-weight:800;letter-spacing:.2em;font-size:16px;color:#fff;background:linear-gradient(135deg,var(--accent),#a855f7);cursor:pointer}
+.enter-btn::after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid var(--accent);animation:ptGlow 2s infinite;pointer-events:none}
 .enter-btn kbd{font:inherit;letter-spacing:0;padding:2px 8px;border-radius:6px;background:rgba(255,255,255,.22)}
 .enter-btn:hover{transform:translateY(-2px)}
-#portal{position:fixed;inset:0;z-index:66;background:#07080d;--px:50%;--py:50%;clip-path:circle(0px at var(--px) var(--py));transition:clip-path .75s cubic-bezier(.7,0,.2,1)}
+#portal{position:fixed;inset:0;z-index:66;background:#07080d;--px:50%;--py:50%;clip-path:circle(0px at var(--px) var(--py));transition:clip-path .55s cubic-bezier(.7,0,.2,1);will-change:clip-path;contain:strict}
 #portal[hidden]{display:none}
 #portal.open{clip-path:circle(150% at var(--px) var(--py))}
 #portal::before{content:"";position:absolute;inset:0;background:radial-gradient(55% 55% at 50% 50%,color-mix(in srgb,var(--accent) 50%,transparent),transparent 70%),linear-gradient(135deg,#1b1240,#07080d 60%)}
@@ -763,18 +764,19 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
 .pt-s{opacity:.7;position:relative;animation:ptUp .6s .55s both}
 .pt-rings{position:absolute;left:50%;top:50%;width:0;height:0}
 .pt-rings i{position:absolute;left:-70px;top:-70px;width:140px;height:140px;border-radius:50%;border:2px solid color-mix(in srgb,var(--accent) 80%,#fff);opacity:0;animation:ptRing 1.5s .2s infinite}
-.pt-rings i:nth-child(2){animation-delay:.7s}.pt-rings i:nth-child(3){animation-delay:1.1s}
+.pt-rings i:nth-child(2){animation-delay:.6s}.pt-rings i{will-change:transform,opacity}
+#portal.ready .pt-splash{visibility:hidden;transition:opacity .45s,transform .55s,visibility 0s .55s}#portal.ready .pt-rings{display:none}
 .pt-frame{position:absolute;inset:0;width:100%;height:100%;border:0;background:#0b0c12;opacity:0;transform:scale(.96);transition:opacity .45s,transform .45s}
 #portal.ready .pt-frame{opacity:1;transform:none}
 #portal.ready .pt-splash{opacity:0;transform:scale(1.15);pointer-events:none}
-.pt-x{position:absolute;top:12px;right:12px;z-index:2;width:44px;height:44px;border-radius:50%;background:rgba(15,16,24,.8);color:#fff;border:1px solid rgba(255,255,255,.25);font-size:18px;backdrop-filter:blur(8px);display:grid;place-items:center;padding:0;opacity:0;transition:opacity .3s .35s,transform .2s;cursor:pointer}
+.pt-x{position:absolute;top:12px;right:12px;z-index:2;width:44px;height:44px;border-radius:50%;background:rgba(15,16,24,.8);color:#fff;border:1px solid rgba(255,255,255,.25);font-size:18px;display:grid;place-items:center;padding:0;opacity:0;transition:opacity .3s .35s,transform .2s;cursor:pointer}
 #portal.open .pt-x{opacity:1}
 .pt-x:hover{transform:rotate(90deg)}
 @keyframes ptRing{0%{transform:scale(.4);opacity:.9}100%{transform:scale(4.5);opacity:0}}
 @keyframes ptPop{0%{transform:scale(0) rotate(-20deg)}100%{transform:none}}
 @keyframes ptUp{0%{opacity:0;transform:translateY(16px)}100%{opacity:1;transform:none}}
 @keyframes ptFloat{50%{transform:translateY(-8px)}}
-@keyframes ptGlow{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 55%,transparent)}100%{box-shadow:0 0 0 18px transparent}}
+@keyframes ptGlow{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.25,1.6);opacity:0}}
 @media(prefers-reduced-motion:reduce){#portal{transition:none}.pt-rings,.pt-splash>*{animation:none!important}}
 .tabs3{overflow-x:auto;scrollbar-width:none}.tabs3::-webkit-scrollbar{display:none}.tabs3 button{flex:0 0 auto}
 /* ===== v1.3.1 Anlaşılırlık ===== */
@@ -985,7 +987,7 @@ table.wk td.tdy .cell{box-shadow:0 0 0 2px var(--accent)}
     <div class="page-h"><h2 id="trackTitle">Kurullarım</h2><p class="muted" id="trackSub">Takip ettiğin kurullar. Birine bas, kurul sayfası açılsın.</p></div>
     <div id="trackList"></div>
   </div>
-  <div id="portal" hidden><div class="pt-splash"><div class="pt-rings"><i></i><i></i><i></i></div><div class="pt-ic">📘</div><b class="pt-t"></b><span class="pt-s">Notlara giriliyor…</span></div>
+  <div id="portal" hidden><div class="pt-splash"><div class="pt-rings"><i></i><i></i></div><div class="pt-ic">📘</div><b class="pt-t"></b><span class="pt-s">Notlara giriliyor…</span></div>
     <iframe class="pt-frame" title="Slayt notları"></iframe><button class="pt-x" data-pexit="1" aria-label="Notlardan çık" title="Çık (Esc)">✕</button></div>
   <!-- ===== KURUL SAYFASI ===== -->
   <div id="kurulView" style="display:none">
@@ -2130,15 +2132,18 @@ let portalOpen=false;
 function openPortal(btn){ const n=notesOf(state); if(!n || portalOpen) return; const P=$("portal"), fr=P.querySelector(".pt-frame");
   const r=btn && btn.getBoundingClientRect(); P.style.setProperty("--px", r ? (r.left+r.width/2)+"px" : "50%"); P.style.setProperty("--py", r ? (r.top+r.height/2)+"px" : "50%");
   P.querySelector(".pt-t").textContent=n.t; P.classList.remove("open","ready"); P.hidden=false; portalOpen=true; document.body.style.overflow="hidden";
-  const t0=Date.now(), ready=()=>setTimeout(()=>{ if(portalOpen) P.classList.add("ready"); }, Math.max(0,1400-(Date.now()-t0)));
+  const t0=Date.now(), ready=()=>setTimeout(()=>{ if(portalOpen) P.classList.add("ready"); }, Math.max(0,750-(Date.now()-t0)));
   // yeni iframe'i src'si hazır ekle: geçmişe fazladan kayıt düşmesin
-  if(fr.getAttribute("src")===n.u && fr.dataset.ok) ready(); else { const nf=document.createElement("iframe"); nf.className="pt-frame"; nf.title=n.t; nf.onload=()=>{ nf.dataset.ok="1"; ready(); }; nf.src=n.u; fr.replaceWith(nf); }
+  if(fr.getAttribute("src")===n.u && fr.dataset.ok) ready(); else { const nf=preloadNote(n); nf.addEventListener("load", ready, {once:true}); }
   requestAnimationFrame(()=>requestAnimationFrame(()=>P.classList.add("open")));
   try{ history.pushState({v:"note", id:state.id}, ""); PORTAL_LEN=history.length; }catch(e){} }
 let PORTAL_LEN=0;
+// notu ENTER'dan önce arka planda yükle (animasyon sırasında 2 MB'lık sayfa işlenmesin)
+function preloadNote(n){ const P=$("portal"), fr=P.querySelector(".pt-frame"); if(fr.getAttribute("src")===n.u) return fr;
+  const nf=document.createElement("iframe"); nf.className="pt-frame"; nf.title=n.t; nf.onload=()=>{ nf.dataset.ok="1"; }; nf.src=n.u; fr.replaceWith(nf); return nf; }
 function closePortal(fromPop){ if(!portalOpen) return; portalOpen=false; const P=$("portal"), x=P.querySelector(".pt-x").getBoundingClientRect();
   P.style.setProperty("--px",(x.left+x.width/2)+"px"); P.style.setProperty("--py",(x.top+x.height/2)+"px"); P.classList.remove("ready","open"); document.body.style.overflow="";
-  setTimeout(()=>{ if(!portalOpen) P.hidden=true; }, 780);
+  setTimeout(()=>{ if(!portalOpen) P.hidden=true; }, 580);
   if(!fromPop && history.state && history.state.v==="note"){ PORTAL_BACK=true; history.go(-(1+Math.max(0,history.length-PORTAL_LEN))); } }
 let PORTAL_BACK=false;
 window.addEventListener("popstate", e=>{ if(PORTAL_BACK){ PORTAL_BACK=false; e.stopImmediatePropagation(); return; } if(portalOpen){ closePortal(true); e.stopImmediatePropagation(); } });
@@ -2147,7 +2152,8 @@ document.addEventListener("keydown", e=>{ if(e.key==="Escape" && portalOpen){ cl
   if(e.key==="Enter" && !portalOpen && view==="kurul" && tab==="notes" && !e.target.closest("input,textarea,select,button,[contenteditable]")){ e.preventDefault(); openPortal(document.querySelector("[data-penter]")); } });
 function showTab(t){ if(t==="program") t="today"; if(t==="notes" && !notesOf(state)) t="today"; tab=t;
   if(t==="notes"){ const n=notesOf(state); $("notesWrap").innerHTML=`<div class="portal-card"><div class="pc-ic">📘</div><h2>${esc(n.t)}</h2><p>Konu anlatımları, testler ve yanlış defteri</p>
-      <button class="enter-btn" data-penter="1">ENTER <kbd>⏎</kbd></button><small>ya da klavyeden Enter'a bas</small></div>`; } document.querySelectorAll("#kTabs [data-tab]").forEach(b=>b.classList.toggle("on", b.dataset.tab===t));
+      <button class="enter-btn" data-penter="1">ENTER <kbd>⏎</kbd></button><small>ya da klavyeden Enter'a bas</small></div>`;
+    setTimeout(()=>{ if(tab==="notes" && notesOf(state)===n) preloadNote(n); }, 400); } document.querySelectorAll("#kTabs [data-tab]").forEach(b=>b.classList.toggle("on", b.dataset.tab===t));
   document.querySelectorAll(".tabpane").forEach(p=>p.style.display = p.dataset.pane===t ? "" : "none"); saveLast(); }
 // Siteyi kapatıp açınca en son açık sayfaya dön (localStorage sa-last)
 const LAST_VIEWS=["home","add","settings","faq","updates","notes","kurul","track","arch"];
