@@ -763,6 +763,11 @@ header h1{font-size:20px} header{margin-bottom:14px}
 .pl-it .pl-ed{display:none}.pl-it.edit .pl-ed{display:flex}
 .pl-it[data-pled] .pl-main,.pl-it[data-pled] .pl-h{cursor:pointer}
 .pl-it[data-pled] .pl-h::after{content:" ✎";opacity:.6;font-size:12px}
+.pl-week.wk-empty{opacity:.5}
+.home-more{margin:0 0 18px}
+.home-more>summary{cursor:pointer;list-style:none;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);font-weight:700;margin-bottom:14px}
+.home-more>summary::-webkit-details-marker{display:none}
+.home-more>summary::after{content:" ▾";color:var(--accent)}.home-more[open]>summary::after{content:" ▴"}
 /* ===== v1.3.2 Kurul notları ===== */
 .note-chip{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:var(--accent-soft);border:1px solid var(--accent);color:var(--ink);font-size:13.5px;font-weight:700;text-decoration:none}
 .note-chip:hover{background:var(--accent);color:#fff}
@@ -941,8 +946,11 @@ table.wk td.tdy .cell{box-shadow:0 0 0 2px var(--accent)}
   <section class="card today-sum" id="homeToday" style="display:none"></section>
   <section class="card hw-card" id="homeWeek" style="display:none"></section>
 
+  <details class="home-more" id="homeMore"><summary>Daha fazla <span class="muted">· istatistik, rozetler, SSS</span></summary>
   <section class="card stats-card" id="homeStats" style="display:none"></section>
   <section class="card badges-card" id="homeBadges" style="display:none"></section>
+  <button class="faq-link" data-gofaq="1"><span><b>Nasıl kullanılır?</b><small>Sık sorulan sorular</small></span><span>→</span></button>
+  </details>
   <section class="acct" id="accountCard">
     <div id="accountBody"></div>
     <div class="row" id="accountBtns">
@@ -950,7 +958,6 @@ table.wk td.tdy .cell{box-shadow:0 0 0 2px var(--accent)}
       <button class="ghost" id="deviceBtn">Kodum <b id="codeLabel"></b><span id="dirtyDot" class="dirty" style="display:none" title="Son koddan beri değişiklik var"></span></button>
     </div>
   </section>
-  <button class="faq-link" data-gofaq="1"><span><b>Nasıl kullanılır?</b><small>Sık sorulan sorular</small></span><span>→</span></button>
   </div>
 
   <!-- ===== AYARLAR SAYFASI ===== -->
@@ -965,7 +972,7 @@ table.wk td.tdy .cell{box-shadow:0 0 0 2px var(--accent)}
     <div id="adminBody"></div>
   </div>
   <div id="notesView" style="display:none">
-    <div class="page-h"><h2>Notlar & slaytlar</h2><p class="muted">Sınıf arkadaşlarının paylaştığı slayt, not ve soru linkleri. Sen de paylaş — adın görünür.</p></div>
+    <div class="page-h"><h2>Paylaşılan linkler</h2><p class="muted">Sınıf arkadaşlarının paylaştığı slayt, not ve soru linkleri. Sen de paylaş — adın görünür.</p></div>
     <div id="notesBody"></div>
   </div>
   <div id="updView" style="display:none">
@@ -1122,7 +1129,7 @@ table.wk td.tdy .cell{box-shadow:0 0 0 2px var(--accent)}
   <button class="nav-item" data-nav="home">Ana sayfa</button>
   <button class="nav-item" data-nav="add">Kurul ekle</button>
   <button class="nav-item" id="navTrack" data-nav="track">Kurullarım</button>
-  <button class="nav-item" id="navNotes" data-nav="notes" style="display:none">Notlar & slaytlar</button>
+  <button class="nav-item" id="navNotes" data-nav="notes" style="display:none">Paylaşılan linkler</button>
   <div class="nav-group g2">Bilgi</div>
   <button class="nav-item nav-faq" data-nav="faq">Sık sorulan sorular</button>
   
@@ -1141,6 +1148,13 @@ const $ = id => document.getElementById(id);
 // ===== İngilizce sözlük (TR → EN). Anahtar: ekranda görünen metin (boşluklar sadeleştirilmiş).
 // {#} = sayı, {*} = herhangi bir metin. Yeni Türkçe metin eklersen buraya İngilizcesini de ekle.
 const EN = {
+"Elle plana göre değerlendirme":"Assessment by manual plan","Elle plan kullanıldığında “Yetişir mi?” değerlendirmesi, günlere eklenmemiş konulara ve fazla dolu günlere göre yapılır.":"With a manual plan, the “Will I make it?” assessment is based on topics not yet placed on days and overloaded days.",
+"Daha sade ana sayfa":"Simpler home page","İstatistik, rozetler ve sık sorulan sorular “Daha fazla” altında toplandı; “Notlar & slaytlar” bölümünün adı “Paylaşılan linkler” oldu.":"Stats, badges and FAQ are grouped under “More”; the “Notes & slides” section is now called “Shared links”.",
+"Slayt notları":"Slide notes","Notlar sitenin temasıyla açılır; testler tek tek sıfırlanır.":"Notes open in the site's theme; tests are reset one by one.",
+"Paylaşılan linkler":"Shared links","Daha fazla":"More","· istatistik, rozetler, SSS":"· stats, badges, FAQ",
+"⛔ Planında eksik var — {*} iş henüz hiçbir güne eklenmedi.":"⛔ Your plan is missing something — {*} of work isn't on any day yet.","Çalışma planında şu konuları günlere ekle:":"Add these topics to days in the study plan:",
+"⚠️ Plan tamam ama bazı günler fazla dolu.":"⚠️ The plan is complete but some days are overloaded.","{#} günde o günkü çalışma saatinden fazla konu var. Fazlasını boş günlere kaydır.":"On {#} days there are more topics than that day's study hours. Move the extra to free days.",
+"✅ Planın tamam, yetişir.":"✅ Your plan is complete, you'll make it.","Bitmemiş bütün konular sınavdan önceki günlere yerleşti.":"All unfinished topics are placed on days before the exam.",
 "Haftalık çalışma planı":"Weekly study plan","Çalışma planı haftalara bölünür; her haftanın konu ve saat toplamı gösterilir, haftalar açılıp kapanabilir.":"The study plan is split into weeks; each week shows its topic and hour totals and can be expanded or collapsed.",
 "Sadeleştirme":"Simplification","Ana sayfa ve kurul sayfasında tekrar eden kutular ve ipuçları birleştirildi; söz kartı sadeleştirildi.":"Repeated boxes and tips on the home and block pages were merged; the quote card was simplified.",
 "Plan düzenleme":"Plan editing","Konuların zorluk, önem ve süre ayarları konuya basınca açılır.":"A topic's difficulty, importance and time settings open when you tap the topic.",
@@ -1508,7 +1522,7 @@ const EN = {
 "Siteyi telefona uygulama gibi nasıl eklerim?":"How do I add the site to my phone like an app?",
 "iPhone: Safari'de alttaki Paylaş (□↑) → “Ana Ekrana Ekle” → Ekle. Android: Chrome'da sağ üstteki ⋮ → “Ana ekrana ekle” ya da “Uygulamayı yükle”. Ana ekrandaki kalp ikonuyla uygulama gibi açılır, internet yokken de çalışır. Ayarlar → Uygulama bölümünde de anlatılıyor.":"iPhone: in Safari tap Share (□↑) at the bottom → “Add to Home Screen” → Add. Android: in Chrome tap ⋮ at the top right → “Add to home screen” or “Install app”. It opens like an app from the heart icon on your home screen and works offline too. It's also explained in Settings → App.",
 "Notları ve slaytları nasıl paylaşırım?":"How do I share notes and slides?",
-"Menüde “Notlar & slaytlar” → “+ Paylaş”. Dosyayı kendi Google Drive'ına (ya da OneDrive, Dropbox) yükle, paylaşımı “Bağlantıya sahip olan herkes” yap, linki yapıştır. Paylaşımın yanında takma adın görünür; istediğin zaman kaldırabilirsin.":"In the menu open “Notes & slides” → “+ Share”. Upload the file to your own Google Drive (or OneDrive, Dropbox), set sharing to “Anyone with the link”, and paste the link. Your nickname appears next to the share; you can remove it any time.",
+"Menüde “Paylaşılan linkler” → “+ Paylaş”. Dosyayı kendi Google Drive'ına (ya da OneDrive, Dropbox) yükle, paylaşımı “Bağlantıya sahip olan herkes” yap, linki yapıştır. Paylaşımın yanında takma adın görünür; istediğin zaman kaldırabilirsin.":"In the menu open “Shared links” → “+ Share”. Upload the file to your own Google Drive (or OneDrive, Dropbox), set sharing to “Anyone with the link”, and paste the link. Your nickname appears next to the share; you can remove it any time.",
 "Rozetleri nasıl kazanırım, tabloda ne görünür?":"How do I earn badges, and what does the leaderboard show?",
 "Çalıştıkça, üst üste günler çalıştıkça ve ders ya da kurul bitirdikçe rozet kazanırsın. Rozet tablosunda herkesin sadece takma adı ve rozet sayısı görünür; kodun ve verilerin görünmez.":"You earn badges by studying, studying several days in a row, and finishing courses or blocks. The leaderboard only shows everyone's nickname and badge count; your code and data are never shown.",
 "Haftalık istatistik neye göre hesaplanıyor?":"How are the weekly statistics calculated?",
@@ -1533,16 +1547,16 @@ const EN = {
 "Takma ad zorunluluğu":"Nickname required","Takma adı bulunmayan hesaplardan girişte bir takma ad seçmeleri istenir.":"Accounts without a nickname are asked to choose one when signing in.",
 "Mobil görünüm":"Mobile layout","Telefon ve tablette sayfanın sağa taşması giderildi; menü açıkken yalnızca menü kaydırılır.":"The page no longer overflows to the right on phones and tablets; while the menu is open, only the menu scrolls.",
 "👋 Takma adını seç":"👋 Choose your nickname","Devam etmek için bir takma ad seçmen gerekiyor. Sitede bu isimle görünürsün; sonra değiştirebilirsin.":"You need to choose a nickname to continue. This is the name others see on the site; you can change it later.",
-"Notlar & slaytlar":"Notes & slides","Sınıf arkadaşlarının paylaştığı slayt, not ve soru linkleri. Sen de paylaş — adın görünür.":"Slide, note and question links shared by your classmates. Share yours too — your name is shown.",
+"Paylaşılan linkler":"Shared links","Sınıf arkadaşlarının paylaştığı slayt, not ve soru linkleri. Sen de paylaş — adın görünür.":"Slide, note and question links shared by your classmates. Share yours too — your name is shown.",
 "📤 Link paylaş":"📤 Share a link","+ Paylaş":"+ Share","Başlık":"Title","Link":"Link","Ders":"Course","Tür":"Type","ör. Kalp fizyolojisi slaytları":"e.g. Cardiac physiology slides","ör. Dönem 2 – 3. Kurul":"e.g. Year 2 – Block 3",
 "💡 Dosyayı kendi Google Drive'ına (ya da OneDrive, Dropbox, iCloud) yükle →":"💡 Upload the file to your own Google Drive (or OneDrive, Dropbox, iCloud) →","→ linki kopyala → buraya yapıştır. Yeni bir Drive açmana gerek yok.":"→ copy the link → paste it here. You don't need to create a new Drive.",
 "“Bağlantıya sahip olan herkes”":"“Anyone with the link”","Paylaşan:":"Shared by:","Ara: başlık, ders, kurul, kişi…":"Search: title, course, block, person…","Slayt":"Slides","Not":"Notes","Soru":"Questions","Diğer":"Other",
 "📊 Slayt":"📊 Slides","📝 Not":"📝 Notes","❓ Soru":"❓ Questions","📎 Diğer":"📎 Other","Aç ↗":"Open ↗","Paylaşımlara ulaşılamadı.":"Could not load the shares.","Aramaya uyan paylaşım yok.":"No share matches your search.",
 "Henüz paylaşım yok. İlk paylaşan sen ol: yukarıdan “+ Paylaş”.":"Nothing shared yet. Be the first: “+ Share” above.","Başlık yaz.":"Enter a title.","Geçerli bir link yapıştır (https://…).":"Paste a valid link (https://…).","Önce takma ad seç.":"Choose a nickname first.",
-"✓ Paylaşıldı":"✓ Shared","Herkes “Notlar & slaytlar”da görebilir":"Everyone can see it in “Notes & slides”","Paylaşım kaldırılsın mı?":"Remove this share?","Link listeden kalkar; dosyanın kendisi Drive'ında kalır.":"The link is removed from the list; the file itself stays in your Drive.",
+"✓ Paylaşıldı":"✓ Shared","Herkes “Paylaşılan linkler”da görebilir":"Everyone can see it in “Shared links”","Paylaşım kaldırılsın mı?":"Remove this share?","Link listeden kalkar; dosyanın kendisi Drive'ında kalır.":"The link is removed from the list; the file itself stays in your Drive.",
 "✓ Paylaşım kaldırıldı":"✓ Share removed","Paylaşım geri geldi":"The share is back","🚫 Yasakla":"🚫 Ban","Bu paylaşım silinir ve o kişi bir daha paylaşım yapamaz (kütüphane dahil).":"This share is deleted and that person can no longer share (including the library).",
 "Yönetici modu — her paylaşımı kaldırabilir, kötü paylaşanı yasaklayabilirsin.":"Admin mode — you can remove any share and ban abusive sharers.","Paylaşım yapman yönetici tarafından engellendi.":"An admin has blocked you from sharing.",
-"Notlar ve slaytlar":"Notes and slides","Menüye “Notlar & slaytlar” bölümü eklendi. Slayt, not ve soru dosyalarının linkleri paylaşanın takma adıyla birlikte herkesle paylaşılabilir; ders, kurul ve türe göre aranabilir.":"A “Notes & slides” section was added to the menu. Links to slides, notes and question files can be shared with everyone along with the sharer's nickname, and searched by course, block and type.",
+"Notlar ve slaytlar":"Notes and slides","Menüye “Paylaşılan linkler” bölümü eklendi. Slayt, not ve soru dosyalarının linkleri paylaşanın takma adıyla birlikte herkesle paylaşılabilir; ders, kurul ve türe göre aranabilir.":"A “Shared links” section was added to the menu. Links to slides, notes and question files can be shared with everyone along with the sharer's nickname, and searched by course, block and type.",
 "Hesap oluştururken takma ad ve dil seçilir; takma ad ana sayfada selamlamada ve hesap kartında görünür. Ana sayfadaki ✏️ düğmesiyle değiştirilebilir.":"A nickname and language are chosen when creating an account; the nickname appears in the greeting and on the account card on the home page. It can be changed with the ✏️ button on the home page.",
 "· 👤":"· 👤",
 "Takma adın":"Your nickname","Sitede bu isimle görünürsün (ör. paylaştıklarında). Sonra değiştirebilirsin.":"This is the name others see on the site (e.g. when you share). You can change it later.",
@@ -1690,6 +1704,10 @@ document.addEventListener("click", e=>{ const u=e.target.closest("#verFoot"); if
 // KURALLAR: yeni sürüm EN ÜSTE eklenir · bir sürümde en fazla 3 madde (4. madde yeni yama sürümü açar: v1.0.1, v1.0.2…)
 // Kullanıcı görmediği sürümü açılışta bir kez görür; "Anladım" deyince root.settings.seenVer kaydedilir (cihazlar arası).
 const UPDATE_LOG = [
+  { ver:"v1.3.4", date:"2026-12-06", items:[
+    ["DEĞİŞİKLİK","Elle plana göre değerlendirme","Elle plan kullanıldığında “Yetişir mi?” değerlendirmesi, günlere eklenmemiş konulara ve fazla dolu günlere göre yapılır."],
+    ["DEĞİŞİKLİK","Daha sade ana sayfa","İstatistik, rozetler ve sık sorulan sorular “Daha fazla” altında toplandı; “Notlar & slaytlar” bölümünün adı “Paylaşılan linkler” oldu."],
+    ["DEĞİŞİKLİK","Slayt notları","Notlar sitenin temasıyla açılır; testler tek tek sıfırlanır."]]},
   { ver:"v1.3.3", date:"2026-12-06", items:[
     ["DEĞİŞİKLİK","Haftalık çalışma planı","Çalışma planı haftalara bölünür; her haftanın konu ve saat toplamı gösterilir, haftalar açılıp kapanabilir."],
     ["DEĞİŞİKLİK","Sadeleştirme","Ana sayfa ve kurul sayfasında tekrar eden kutular ve ipuçları birleştirildi; söz kartı sadeleştirildi."],
@@ -1779,7 +1797,7 @@ const UPDATE_LOG = [
   ]},
   { ver:"v1.0.3", date:"2026-11-20", items:[
     ["YENİ","Takma ad","Hesap oluştururken takma ad ve dil seçilir; takma ad ana sayfada selamlamada ve hesap kartında görünür. Ana sayfadaki ✏️ düğmesiyle değiştirilebilir."],
-    ["YENİ","Notlar ve slaytlar","Menüye “Notlar & slaytlar” bölümü eklendi. Slayt, not ve soru dosyalarının linkleri paylaşanın takma adıyla birlikte herkesle paylaşılabilir; ders, kurul ve türe göre aranabilir."],
+    ["YENİ","Notlar ve slaytlar","Menüye “Paylaşılan linkler” bölümü eklendi. Slayt, not ve soru dosyalarının linkleri paylaşanın takma adıyla birlikte herkesle paylaşılabilir; ders, kurul ve türe göre aranabilir."],
   ]},
   { ver:"v1.0.2", date:"2026-11-20", items:[
     ["YENİ","Uygulama olarak kullanım","Site telefona ve bilgisayara uygulama olarak eklenebilir; ana ekrandan açılır ve internet bağlantısı olmadan da çalışır. Ayarlar → Uygulama bölümünden yüklenebilir."],
@@ -1855,7 +1873,7 @@ document.addEventListener("click", e=>{
   if(a){ updMajor=+a.dataset.umaj; updMinor=null; renderUpdates(); }
   else if(b){ updMinor = b.dataset.umin==="all" ? null : +b.dataset.umin; renderUpdates(); }
 });
-// ===== 📎 Notlar & slaytlar (sadece link; dosya sitede tutulmaz) =====
+// ===== 📎 Paylaşılan linkler (sadece link; dosya sitede tutulmaz) =====
 const NOTE_KINDS = [["slayt","📊","Slayt"],["not","📝","Not"],["soru","❓","Soru"],["diger","📎","Diğer"]];
 let notesItems=[], notesAdmin=false, notesKind="all", notesQ="", notesForm=false, notesLoaded=false;
 async function loadNotes(){
@@ -1919,7 +1937,7 @@ document.addEventListener("click", async e=>{
     $("ntSend").disabled=true; $("ntSt").textContent="Paylaşılıyor…";
     try{ const r=await fetch("/api/notes",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({code:CUR,title,url,course:$("ntCourse").value,kurul:$("ntKurul").value,kind:$("ntKind").value,name:myName()})});
       const j=await r.json().catch(()=>({})); if(!r.ok) throw j.error||"Olmadı";
-      notesForm=false; toast("✓ Paylaşıldı", "Herkes “Notlar & slaytlar”da görebilir"); renderNotes(); loadNotes();
+      notesForm=false; toast("✓ Paylaşıldı", "Herkes “Paylaşılan linkler”da görebilir"); renderNotes(); loadNotes();
     }catch(err){ $("ntSt").textContent=String(err); $("ntSend").disabled=false; }
     return;
   }
@@ -2164,13 +2182,14 @@ function openPortal(btn){ const n=notesOf(state); if(!n || portalOpen) return; c
   P.querySelector(".pt-t").textContent=n.t; P.classList.remove("open","ready"); P.hidden=false; portalOpen=true; document.body.style.overflow="hidden";
   const t0=Date.now(), ready=()=>setTimeout(()=>{ if(portalOpen) P.classList.add("ready"); }, Math.max(0,1400-(Date.now()-t0)));
   // yeni iframe'i src'si hazır ekle: geçmişe fazladan kayıt düşmesin
-  if(fr.getAttribute("src")===n.u && fr.dataset.ok) ready(); else { const nf=preloadNote(n); nf.addEventListener("load", ready, {once:true}); }
+  if(fr.getAttribute("src")===n.u && fr.dataset.ok){ noteTheme(fr); ready(); } else { const nf=preloadNote(n); nf.addEventListener("load", ready, {once:true}); }
   requestAnimationFrame(()=>requestAnimationFrame(()=>P.classList.add("open")));
   try{ history.pushState({v:"note", id:state.id}, ""); PORTAL_LEN=history.length; }catch(e){} }
 let PORTAL_LEN=0;
 // notu ENTER'dan önce arka planda yükle (animasyon sırasında 2 MB'lık sayfa işlenmesin)
+function noteTheme(fr){ try{ fr.contentDocument.documentElement.dataset.theme=document.documentElement.dataset.theme||"dark"; }catch(e){} }
 function preloadNote(n){ const P=$("portal"), fr=P.querySelector(".pt-frame"); if(fr.getAttribute("src")===n.u) return fr;
-  const nf=document.createElement("iframe"); nf.className="pt-frame"; nf.title=n.t; nf.onload=()=>{ nf.dataset.ok="1"; }; nf.src=n.u; fr.replaceWith(nf); return nf; }
+  const nf=document.createElement("iframe"); nf.className="pt-frame"; nf.title=n.t; nf.onload=()=>{ nf.dataset.ok="1"; noteTheme(nf); }; nf.src=n.u; fr.replaceWith(nf); return nf; }
 function closePortal(fromPop){ if(!portalOpen) return; portalOpen=false; const P=$("portal"), x=P.querySelector(".pt-x").getBoundingClientRect();
   P.style.setProperty("--px",(x.left+x.width/2)+"px"); P.style.setProperty("--py",(x.top+x.height/2)+"px"); P.classList.remove("ready","open"); document.body.style.overflow="";
   setTimeout(()=>{ if(!portalOpen) P.hidden=true; }, 780);
@@ -2247,7 +2266,7 @@ function lockScroll(on){
 function openDrawer(o){ if(!o) navEdit=null; document.body.classList.toggle("drawer-open", o); $("drawer").setAttribute("aria-hidden", o?"false":"true"); lockScroll(!!o); if(o) renderDrawer(); }
 function renderDrawer(){
   setTimeout(()=>{ if($("navArchLbl")) $("navArchLbl").style.display=$("navArch").style.display; },0);
-  if($("navNotes")){ $("navNotes").style.display = SA ? "" : "none"; $("navNotes").innerHTML = `Notlar & slaytlar${newRib("notes")}`; }
+  if($("navNotes")){ $("navNotes").style.display = SA ? "" : "none"; $("navNotes").innerHTML = `Paylaşılan linkler${newRib("notes")}`; }
   if($("navUpd")) $("navUpd").innerHTML = `Sürüm notları${newRib("updlog")}`;
   if($("verSig")) $("verSig").textContent = LATEST; if($("verFoot")) $("verFoot").textContent = LATEST;
   document.querySelectorAll("[data-nav]").forEach(b=>b.classList.toggle("on", view===b.dataset.nav));
@@ -2562,8 +2581,6 @@ function renderHome(){
       <div class="cont-stats">
         ${days!=null && days>=0?`<div class="count"><b>${days}</b><span>gün kaldı</span></div>`:""}
         <div><b>%${pct}</b><span>ilerleme</span></div>
-        ${tot?`<div><b>${dn}/${tot}</b><span>konu bitti</span></div>`:""}
-        ${left?`<div><b>${fmtH(left)}</b><span>kalan iş</span></div>`:""}
       </div>
       <div class="cont-bar"><i style="width:${pct}%"></i></div>
       <button class="cont-go" data-continue="${last.id}">Devam et →</button>`;
@@ -2589,7 +2606,7 @@ const FAQ = [
   ["Şifremi unuttum, ne yapmalıyım?", "Giriş ekranında “Giriş yap” → “Şifremi unuttum”a bas; yöneticinin iletişim bilgisi çıkar. Yöneticiye takma adını söyle, şifreni sıfırlayıp yeni şifreni iletir. Girdikten sonra ana sayfadan şifreni değiştirebilirsin.", true],
   ["Eskiden kodla giriyordum, şimdi ne olacak?", "Kodla giriş kaldırıldı. Bu cihazda hesabın hâlâ açıksa açılışta senden e-posta ve şifre belirlemen istenir; sonra takma adın + şifrenle girersin, verilerin aynen kalır. Çıkış yaptıysan “Şifremi unuttum”a bas ve yöneticiye takma adını söyle; sana geçici bir şifre verir."],
   ["Siteyi telefona uygulama gibi nasıl eklerim?", "iPhone: Safari'de alttaki Paylaş (□↑) → “Ana Ekrana Ekle” → Ekle. Android: Chrome'da sağ üstteki ⋮ → “Ana ekrana ekle” ya da “Uygulamayı yükle”. Ana ekrandaki kalp ikonuyla uygulama gibi açılır, internet yokken de çalışır. Ayarlar → Uygulama bölümünde de anlatılıyor.", true],
-  ["Notları ve slaytları nasıl paylaşırım?", "Menüde “Notlar & slaytlar” → “+ Paylaş”. Dosyayı kendi Google Drive'ına (ya da OneDrive, Dropbox) yükle, paylaşımı “Bağlantıya sahip olan herkes” yap, linki yapıştır. Paylaşımın yanında takma adın görünür; istediğin zaman kaldırabilirsin.", true],
+  ["Notları ve slaytları nasıl paylaşırım?", "Menüde “Paylaşılan linkler” → “+ Paylaş”. Dosyayı kendi Google Drive'ına (ya da OneDrive, Dropbox) yükle, paylaşımı “Bağlantıya sahip olan herkes” yap, linki yapıştır. Paylaşımın yanında takma adın görünür; istediğin zaman kaldırabilirsin.", true],
   ["Rozetleri nasıl kazanırım, tabloda ne görünür?", "Çalıştıkça, üst üste günler çalıştıkça ve ders ya da kurul bitirdikçe rozet kazanırsın. Rozet tablosunda herkesin sadece takma adı ve rozet sayısı görünür; kodun ve verilerin görünmez."],
   ["Haftalık istatistik neye göre hesaplanıyor?", "Bugün kartında ✓ dediğin ya da Konular sekmesinde ilerleme işaretlediğin kadar süre o günün saatine eklenir. Geri alırsan düşer."],
   ["Ders programını telefonumun takvimine ekleyebilir miyim?", "Evet: kurul sayfası → Program → “📅 Takvime ekle”. İnen dosyayı açınca dersler ve sınav günü (1 gün önceden hatırlatmayla) takvimine eklenir."],
@@ -2799,7 +2816,7 @@ function renderFolders(){
   $("demoBtn").style.display = (state.isDefault || (state.name==="1. Kurul" && !state.courses.length)) ? "" : "none";
   const d = state.examDate ? new Date(state.examDate+"T00:00:00").toLocaleDateString(LOC(),{day:"numeric",month:"long"}) : "";
   const title = folderForm ? `<form class="folder-form" id="folderForm"><input id="fName" placeholder="${folderForm==="new"?"Yeni kurul adı, ör. Dönem 2 – 3. Kurul":""}" value="${folderForm==="rename"?esc(state.name):""}" required><button type="submit">${folderForm==="rename"?"Kaydet":"Kurulu oluştur"}</button><button type="button" class="ghost" data-fcancel="1">Vazgeç</button></form>`
-    : `<button class="ghost back-btn" data-fback="1" title="Kurul listesine dön">${state.archived?"← Arşiv":"← Kurullar"}</button><h2>${esc(state.name)}</h2>${d?`<span class="muted">Sınav: ${d}</span>`:""}${gradeChip(state)}${analysisChip(state)}`;
+    : `<button class="ghost back-btn" data-fback="1" title="Kurul listesine dön">${state.archived?"← Arşiv":"← Kurullar"}</button><h2>${esc(state.name)}</h2>${gradeChip(state)}${analysisChip(state)}`;
   const tools = folderForm ? "" : `<div class="folder-tools"><button class="ghost more-btn" data-fmore="1" title="Kurul işlemleri" aria-label="Kurul işlemleri" aria-expanded="${fMenu?"true":"false"}">⋯</button>${fMenu?`<div class="fmenu">${SA && state.courses.length && !state.fromLib ? (state.publishedId ? `<button data-funpub="1">🌍 Kütüphaneden kaldır</button>` : `<button data-fpub="1">🌍 Kütüphaneye paylaş</button>`) : ""}<button data-fshare="1">🔗 Paylaş</button><button data-fcode="1">📥 Kod ile güncelle</button><button data-frename="1">✏️ Adını değiştir</button><button data-farch="1">${state.archived?"📤 Arşivden çıkar":"🗄️ Arşivle"}</button><button class="danger" data-fdel="1">🗑️ Kurulu sil</button></div>`:""}</div>`;
   const banner = state.archived && !folderForm ? `<div class="arch-banner">Bu kurul arşivde — menüde "Kurullarım" yerine "Arşiv" altında duruyor. <button class="ghost" data-farch="1">Arşivden çıkar</button></div>` : "";
   const setup = setupMissing(state) && !folderForm ? `<div class="setup-banner"><div><b>Kurulunu hazırla</b> <span class="muted">· planın çıkması için:</span>
@@ -3008,6 +3025,14 @@ function render(){
   const v = $("verdict");
   if(c.days==null || !state.topics.length || c.days<0){ v.innerHTML=""; }
   else if(c.need===0){ v.innerHTML = `<div class="verdict ok">🎉 Her şey bitmiş!<small>Kalan günlerde soru çöz ve tekrar yap.</small></div>`; }
+  else if(isManual()){
+    const MP=state.mplan||{}, t0=isoIn(0), planned=new Set(Object.entries(MP).filter(([d])=>d>=t0).flatMap(([,L])=>L.map(e=>e.t)));
+    const unpl=state.topics.filter(t=>t.done<100 && !planned.has(t.id)), uh=unpl.reduce((a,t)=>a+topicHours(t)*(100-t.done)/100,0);
+    const over=Object.entries(MP).filter(([d,L])=>d>=t0 && L.reduce((a,e)=>a+(+e.h||0),0) > hoursOn(dayDiff(d))+0.01).length;
+    if(uh>=0.1) v.innerHTML = `<div class="verdict no">⛔ Planında eksik var — ${fmtH(uh)} iş henüz hiçbir güne eklenmedi.<small>Çalışma planında şu konuları günlere ekle: <b>${unpl.slice(0,8).map(t=>esc(t.name)).join(", ")}${unpl.length>8?" …":""}</b></small></div>`;
+    else if(over) v.innerHTML = `<div class="verdict tight">⚠️ Plan tamam ama bazı günler fazla dolu.<small>${over} günde o günkü çalışma saatinden fazla konu var. Fazlasını boş günlere kaydır.</small></div>`;
+    else v.innerHTML = `<div class="verdict ok">✅ Planın tamam, yetişir.<small>Bitmemiş bütün konular sınavdan önceki günlere yerleşti.</small></div>`;
+  }
   else {
     const ratio = c.need / Math.max(c.capacity, 0.01);
     const lateNote = c.untaught.length ? ` ${c.untaught.length} konu henüz derste işlenmedi; plan onları işlendikleri günden sonraya koydu.` : "";
@@ -3528,7 +3553,7 @@ function weekGroups(statsOf){ let cur=null, n=0;
       const end=new Date(mo); end.setDate(end.getDate()+6); const st=statsOf(m);
       const open = PLAN_WK.has(m) ? true : PLAN_WK.has("x"+m) ? false : n===1;
       const rng = mo.getMonth()===end.getMonth() ? `${mo.getDate()}–${end.toLocaleDateString(LOC(),{day:"numeric",month:"short"})}` : `${mo.toLocaleDateString(LOC(),{day:"numeric",month:"short"})} – ${end.toLocaleDateString(LOC(),{day:"numeric",month:"short"})}`;
-      return close+`<details class="pl-week" data-wk="${m}"${open?" open":""}><summary><b>${(w=>w<=0?"Bu hafta":w===1?"Gelecek hafta":(w+1)+". hafta")(Math.round((mo-mondayOf(todayStart()))/(7*864e5)))}</b><span class="muted">${rng}</span><span class="pl-wk-s">${st.k} konu · ${fmtH(st.h)}</span></summary><div class="pl-wk-b">`; },
+      return close+`<details class="pl-week${st.k?"":" wk-empty"}" data-wk="${m}"${open?" open":""}><summary><b>${(w=>w<=0?"Bu hafta":w===1?"Gelecek hafta":(w+1)+". hafta")(Math.round((mo-mondayOf(todayStart()))/(7*864e5)))}</b><span class="muted">${rng}</span><span class="pl-wk-s">${st.k} konu · ${fmtH(st.h)}</span></summary><div class="pl-wk-b">`; },
     end(){ return cur?`</div></details>`:""; } }; }
 const wkStats = (pairs) => { const M={}; pairs.forEach(([dt,k,h])=>{ const m=toISO(mondayOf(dt)); const o=M[m]||(M[m]={k:0,h:0}); o.k+=k; o.h+=h; }); return m=>M[m]||{k:0,h:0}; };
 document.addEventListener("toggle", e=>{ const d=e.target; if(!d.matches || !d.matches(".pl-week")) return; const m=d.dataset.wk;

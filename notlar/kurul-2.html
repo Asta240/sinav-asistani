@@ -2026,7 +2026,7 @@ const testlerHTML=()=>{
  out+=`<a class="cont big" href="#karisik"><span class="cl">Deneme</span><b>Karışık test</b><span>Bütün derslerden rastgele 20 soru</span></a>`;
  out+=`<a class="cont big" href="#tus"><span class="cl">Biyokimya</span><b>TUS</b><span>${TUSN()} soru &middot; 1, 3 ve 5. slaytların hocası TUS'tan soruyor &middot; konu başlıklarına göre</span></a>`;
  out+=`<a class="cont big" href="#yanlis"><span class="cl">Tekrar</span><b>Yanlışlarım</b><span>${w?w+' soru &middot; iki kez doğru yapınca düşer':'Henüz yanlışın yok'}</span></a>`;
- out+=`<p class="tsub" style="margin:14px 0 2px"><button type="button" class="trst" data-reset="all">Bütün testleri sıfırla</button>${w?`<button type="button" class="trst" data-reset="wr">Yanlışlarımı temizle</button>`:''}</p>`;
+ out+=`<p class="tsub" style="margin:14px 0 2px">${w?`<button type="button" class="trst" data-reset="wr">Yanlışlarımı temizle</button>`:''}</p>`;
  out+=`<h2 class="hg">Ders testleri</h2><div class="grid gg">`;
  GRPS().forEach(g=>{const ls=L.filter(l=>grpOf(l)===g&&hasT(l));if(!ls.length)return;
   let tot=0,ans=0;ls.forEach(l=>{const st=tStat(l);tot+=st[0];ans+=st[1]});
