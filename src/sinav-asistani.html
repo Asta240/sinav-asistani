@@ -1151,6 +1151,7 @@ const EN = {
 "Elle plana göre değerlendirme":"Assessment by manual plan","Elle plan kullanıldığında “Yetişir mi?” değerlendirmesi, günlere eklenmemiş konulara ve fazla dolu günlere göre yapılır.":"With a manual plan, the “Will I make it?” assessment is based on topics not yet placed on days and overloaded days.",
 "Daha sade ana sayfa":"Simpler home page","İstatistik, rozetler ve sık sorulan sorular “Daha fazla” altında toplandı; “Notlar & slaytlar” bölümünün adı “Paylaşılan linkler” oldu.":"Stats, badges and FAQ are grouped under “More”; the “Notes & slides” section is now called “Shared links”.",
 "Slayt notları":"Slide notes","Notlar sitenin temasıyla açılır; testler tek tek sıfırlanır.":"Notes open in the site's theme; tests are reset one by one.",
+"Slayt notları hesaba kaydedilir":"Slide notes saved to your account","Notlardaki test cevapları, yanlışlar ve slayt ilerlemesi hesaba kaydedilir; başka cihazda giriş yapınca aynen gelir.":"Test answers, mistakes and slide progress in the notes are saved to your account and appear on any device you sign in to.",
 "Paylaşılan linkler":"Shared links","Daha fazla":"More","· istatistik, rozetler, SSS":"· stats, badges, FAQ",
 "⛔ Planında eksik var — {*} iş henüz hiçbir güne eklenmedi.":"⛔ Your plan is missing something — {*} of work isn't on any day yet.","Çalışma planında şu konuları günlere ekle:":"Add these topics to days in the study plan:",
 "⚠️ Plan tamam ama bazı günler fazla dolu.":"⚠️ The plan is complete but some days are overloaded.","{#} günde o günkü çalışma saatinden fazla konu var. Fazlasını boş günlere kaydır.":"On {#} days there are more topics than that day's study hours. Move the extra to free days.",
@@ -1704,6 +1705,8 @@ document.addEventListener("click", e=>{ const u=e.target.closest("#verFoot"); if
 // KURALLAR: yeni sürüm EN ÜSTE eklenir · bir sürümde en fazla 3 madde (4. madde yeni yama sürümü açar: v1.0.1, v1.0.2…)
 // Kullanıcı görmediği sürümü açılışta bir kez görür; "Anladım" deyince root.settings.seenVer kaydedilir (cihazlar arası).
 const UPDATE_LOG = [
+  { ver:"v1.3.5", date:"2026-12-06", items:[
+    ["YENİ","Slayt notları hesaba kaydedilir","Notlardaki test cevapları, yanlışlar ve slayt ilerlemesi hesaba kaydedilir; başka cihazda giriş yapınca aynen gelir."]]},
   { ver:"v1.3.4", date:"2026-12-06", items:[
     ["DEĞİŞİKLİK","Elle plana göre değerlendirme","Elle plan kullanıldığında “Yetişir mi?” değerlendirmesi, günlere eklenmemiş konulara ve fazla dolu günlere göre yapılır."],
     ["DEĞİŞİKLİK","Daha sade ana sayfa","İstatistik, rozetler ve sık sorulan sorular “Daha fazla” altında toplandı; “Notlar & slaytlar” bölümünün adı “Paylaşılan linkler” oldu."],
@@ -2090,11 +2093,25 @@ function pushRemote(){
       .catch(e=>{ if(e && (e.code==="invalid_argument"||e.code==="revoked"||e.code==="not_granted")){ syncOff=true; setSync(""); } });
   }, 1200);
 }
+// ---- Slayt notlarındaki cevaplar/yanlışlar hesaba kaydedilir (her cihazda aynı) ----
+// Not sayfası verisini localStorage'da "kN:" önekiyle tutar; root.noteData={t,d} sunucuya gider.
+const NOTE_SKIP=/(Route|Pos|Dev|Acc|An)$/;
+const noteTKey=()=>"sa-note-t:"+(CUR||"");
+function collectNotes(){ const d={}; try{ for(let i=0;i<localStorage.length;i++){ const k=localStorage.key(i); if(/^k\d+:/.test(k) && !NOTE_SKIP.test(k)) d[k]=localStorage.getItem(k); } }catch(e){} return d; }
+function pushNotes(){ if(!root || !root.folders) return; const t=Date.now(); try{ localStorage.setItem(noteTKey(), String(t)); }catch(e){}
+  root.noteData={t, d:collectNotes()}; save(); }
+let noteTimer=null;
+window.saNoteSync=()=>{ clearTimeout(noteTimer); noteTimer=setTimeout(pushNotes, 1500); };
+function syncNotesIn(){ if(!root) return; const R=root.noteData, lt=+(lsGet(noteTKey())||0);
+  if(R && R.t>lt){ try{ for(let i=localStorage.length-1;i>=0;i--){ const k=localStorage.key(i); if(/^k\d+:/.test(k) && !NOTE_SKIP.test(k) && !(k in R.d)) localStorage.removeItem(k); }
+      Object.entries(R.d||{}).forEach(([k,v])=>localStorage.setItem(k,v)); localStorage.setItem(noteTKey(), String(R.t)); }catch(e){}
+    if(typeof portalOpen!=="undefined" && !portalOpen){ const fr=document.querySelector("#portal .pt-frame"); if(fr && fr.getAttribute("src")){ fr.removeAttribute("src"); fr.dataset.ok=""; } } }
+  else if(lt > ((R&&R.t)||0)) pushNotes(); }
 function applyRemote(r){
   if(!CUR){ CUR = /^\d{4}$/.test(r.code||"") ? r.code : newPersonalCode(); lsSet(CUR_KEY,CUR); setTimeout(updateCodeBtn,0); }
   root = r; state = root.folders.find(f=>f.id===root.activeId) || root.folders[0]; root.activeId=state.id;
   openForm=null; folderForm=null; confirmDel=false;
-  persist();
+  persist(); syncNotesIn();
   if(wiz && state.courses.length){ wiz=null; $("wizard")?.remove(); }
   if(root.folders.some(f=>f.courses.length)) $("welcome")?.remove();
   render();
@@ -2134,7 +2151,7 @@ async function saPoll(first){
     if(!r.ok) throw 0;
     const j = await r.json(); if(first) resolveSync(true);
     if(!j.json){ root._dirty=true; return saPushSoon(); }                 // sunucu boş → yerel veriyi gönder
-    if(j.updatedAt===(root._ver||0)){ if(root._dirty) saPushSoon(); else setSync("☁️ Kaydedildi"); return; }
+    if(j.updatedAt===(root._ver||0)){ syncNotesIn(); if(root._dirty) saPushSoon(); else setSync("☁️ Kaydedildi"); return; }
     saApply(j, root._dirty ? "🔄 Başka cihazdaki güncel hali yüklendi" : "☁️ Kaydedildi");  // sunucuda daha yeni sürüm
   }catch(e){ setSync("⚠️ Bağlantı yok — bu cihazda saklanıyor"); if(first) resolveSync(true); }
 }

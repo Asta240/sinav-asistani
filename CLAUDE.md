@@ -16,6 +16,7 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 
 ## Son durum
 - v1.3.4 yayında (6 Ara): portal girişli Slayt notları sekmesi, haftalık çalışma planı, sadeleştirmeler (v1.3.3–1.3.4). **Yasin "yayınla" demeden yayınlama.**
+- v1.3.5 (slayt notları hesaba kaydedilir) onizleme'de, **yayınlanmadı**.
 - Sıradaki: Kurul 3-4-5 notları için **varsayılan not şablonu** Yasin'le birlikte hazırlanacak (testler + yanlış defteri dahil).
 - Ayarlar ve giriş ekranı sadeleştirme açısından henüz gözden geçirilmedi.
 
@@ -27,7 +28,7 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 
 ## Kurul notları (v1.3.2)
 - Not sayfaları `notlar/kurul-N.html` (Yasin'in claude.ai not artifact'inin kopyası; testler, yanlışlar, terimler içinde). Kurul sayfasında 4. sekme "📘 Slayt notları" (`data-tab="notes"`, `#notesTab`): sekmede portal kartı + ENTER butonu (klavyede Enter da) → `openPortal()` tam ekran `#portal` (daire açılma animasyonu, iframe), sağ üstte ✕ / Esc / geri tuşu `closePortal()`; iframe geçmişe kayıt eklemesin diye src hazır yeni iframe konur, kapanışta `history.go`. Not sayfasında ☰ menü ≥900px solda hep açık (`/*SA-side*/` stili); eşleşme `kurulNo(ad)` ile `NOTES` (src) üzerinden.
-- Ekleme/güncelleme: Yasin HTML'i yükler → `python3 extras/notlar-ekle.py DOSYA.html N "Kurul N - Slayt Notları"` → `python3 build.py`. Script devir notunu siler, başlığı koyar, localStorage anahtarlarını `kN:` önekiyle ayırır (kurullar karışmasın), `NOTES`'a ekler. Netlify build `notlar/*.html`'i dist'e kopyalar. Bulut senkronu (claude.use) burada çalışmaz; not sayfasındaki Yedek kodu kullanılır.
+- Ekleme/güncelleme: Yasin HTML'i yükler → `python3 extras/notlar-ekle.py DOSYA.html N "Kurul N - Slayt Notları"` → `python3 build.py`. Script devir notunu siler, başlığı koyar, localStorage anahtarlarını `kN:` önekiyle ayırır (kurullar karışmasın), `NOTES`'a ekler. Netlify build `notlar/*.html`'i dist'e kopyalar. Bulut senkronu (claude.use) burada çalışmaz; onun yerine v1.3.5'ten beri not verisi hesaba kaydedilir: shim her değişiklikte `parent.saNoteSync()` çağırır → `pushNotes()` `kN:` anahtarlarını (Route/Pos/Dev/Acc/An hariç, `NOTE_SKIP`) `root.noteData={t,d}`e yazar → sunucu; `syncNotesIn()` (applyRemote + saPoll) daha yeni ise localStorage'a geri yazar (cihaz zamanı `sa-note-t:KOD`).
 
 ## Parçalar
 | Parça | Nerede | Not |

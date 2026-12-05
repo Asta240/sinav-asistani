@@ -12,9 +12,9 @@ h = re.sub(r"<!--\s*DEVİR NOTU.*?-->\s*", "", h, count=1, flags=re.S)
 h = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", h, count=1, flags=re.S)
 h = re.sub(r"(<h1>)\s*Kurul\s*\d+\s*·\s*[^<]*", rf"\g<1>{title} ", h, count=1)
 shim = ('<script>/* Sınav Asistanı: bu not sayfasının kayıtları (testler, yanlışlar…) ayrı tutulur */'
-        '(function(){try{var P="k%d:",S=Storage.prototype,g=S.getItem,s=S.setItem,r=S.removeItem;'
-        'S.getItem=function(k){return g.call(this,P+k)};S.setItem=function(k,v){return s.call(this,P+k,v)};'
-        'S.removeItem=function(k){return r.call(this,P+k)}}catch(e){}})();</script>' % no)
+        '(function(){try{var P="k%d:",S=Storage.prototype,g=S.getItem,s=S.setItem,r=S.removeItem,'
+        'n=function(){try{parent!==window&&parent.saNoteSync&&parent.saNoteSync()}catch(e){}};S.getItem=function(k){return g.call(this,P+k)};S.setItem=function(k,v){var o=g.call(this,P+k);s.call(this,P+k,v);if(o!==String(v))n()};'
+        'S.removeItem=function(k){r.call(this,P+k);n()}}catch(e){}})();</script>' % no)
 h = re.sub(r"(<head[^>]*>)", r"\1\n" + shim.replace("\\", "\\\\"), h, count=1)
 if "/*SA-side*/" not in h:  # ☰ menü geniş ekranda sitedeki gibi solda hep açık
     h = h.replace("</head>", '<style>/*SA-side*/@media(min-width:900px){#side{transform:none!important;box-shadow:none!important}#scrim{display:none!important}#mbtn,#side .closeb{display:none!important}body{padding-left:306px}}</style>' + "\n</head>", 1)

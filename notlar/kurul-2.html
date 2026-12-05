@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-<script>/* Sınav Asistanı: bu not sayfasının kayıtları (testler, yanlışlar…) ayrı tutulur */(function(){try{var P="k2:",S=Storage.prototype,g=S.getItem,s=S.setItem,r=S.removeItem;S.getItem=function(k){return g.call(this,P+k)};S.setItem=function(k,v){return s.call(this,P+k,v)};S.removeItem=function(k){return r.call(this,P+k)}}catch(e){}})();</script>
+<script>/* Sınav Asistanı: bu not sayfasının kayıtları (testler, yanlışlar…) ayrı tutulur */(function(){try{var P="k2:",S=Storage.prototype,g=S.getItem,s=S.setItem,r=S.removeItem,n=function(){try{parent!==window&&parent.saNoteSync&&parent.saNoteSync()}catch(e){}};S.getItem=function(k){return g.call(this,P+k)};S.setItem=function(k,v){var o=g.call(this,P+k);s.call(this,P+k,v);if(o!==String(v))n()};S.removeItem=function(k){r.call(this,P+k);n()}}catch(e){}})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kurul 2 - Slayt Notları</title>
