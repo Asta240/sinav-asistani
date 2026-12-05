@@ -1962,7 +1962,7 @@ const homeHTML=()=>{
  const don=L.filter(isDone).length, pct=Math.round(don/L.length*100);
  let na=0;for(const l in (TS||{}))na+=Object.keys(TS[l]||{}).length;
  let out=`<div class="home"><div class="hhead"><h2>Ana sayfa</h2><p>${GRPS().length} ders &middot; ${L.length} slayt &middot; ${TM.length} terim</p></div>`;
- out+=`<div class="key" style="border-color:${syncOn?'var(--ok,#15803d)':'var(--M)'};margin:0 0 12px"><b>Senkron: ${syncOn?'AÇIK':'KAPALI'}</b> &middot; ${na} cevap, ${Object.keys(WR||{}).length} yanlış kayıtlı${syncOn?'':'<br><span style="font-size:12.5px">Bu sürümde bulut yok — senkron için kendi linkini kullan.</span>'}</div>`;
+ out+=`<div class="key" style="border-color:${syncOn?'var(--ok,#15803d)':'var(--M)'};margin:0 0 12px">${na} cevap, ${Object.keys(WR||{}).length} yanlış kayıtlı</div>`;
  if(last){const pp=pgOf(last),tt=totOf(last);
   out+=`<a class="cont big" href="#${last.id}"><span class="cl">Kaldığın yerden devam et</span><b>${last.tab}</b><span>${grpOf(last)} &middot; ${pp}/${tt} bölüm</span><i class="gpb"><i style="width:${tt?Math.round(pp/tt*100):0}%"></i></i></a>`}
  out+=`<div class="grid gg2">`+

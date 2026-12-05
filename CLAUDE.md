@@ -16,8 +16,9 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 
 ## Son durum
 - v1.3.2 yayında; sonrasında notlar sekmeye taşındı (onizleme'de, yayınlanmadı). **Yasin "yayınla" demeden yayınlama.** (v1.3.1 anlaşılırlık: Başlarken adımları, sekme/kutu açıklamaları, boş plan butonları, sade "devam et" kartı).
+- Onizleme'de (yayınlanmadı): portal girişli Slayt notları sekmesi, haftalık çalışma planı (`weekGroups`, `PLAN_WK`), v1.3.3 sadeleştirme (`#homeGo` gizli, söz kartı sade, başlık küçük/masaüstünde gizli, tek "Başlarken" kutusu, Bugün kartında saat sayacı yok, plan etiketleri konuya basınca `PLED`, notlarda "Senkron" yazısı yok).
 - Sıradaki: Kurul 3-4-5 notları için **varsayılan not şablonu** Yasin'le birlikte hazırlanacak (testler + yanlış defteri dahil).
-- "Yetişmez" uyarısı hâlâ otomatik plana göre; mor-pembe söz kartı sadeleştirilsin mi diye soruldu, cevap yok.
+- "Yetişmez" uyarısı hâlâ otomatik plana göre.
 
 ## Kurul notları (v1.3.2)
 - Not sayfaları `notlar/kurul-N.html` (Yasin'in claude.ai not artifact'inin kopyası; testler, yanlışlar, terimler içinde). Kurul sayfasında 4. sekme "📘 Slayt notları" (`data-tab="notes"`, `#notesTab`): sekmede portal kartı + ENTER butonu (klavyede Enter da) → `openPortal()` tam ekran `#portal` (daire açılma animasyonu, iframe), sağ üstte ✕ / Esc / geri tuşu `closePortal()`; iframe geçmişe kayıt eklemesin diye src hazır yeni iframe konur, kapanışta `history.go`. Not sayfasında ☰ menü ≥900px solda hep açık (`/*SA-side*/` stili); eşleşme `kurulNo(ad)` ile `NOTES` (src) üzerinden.

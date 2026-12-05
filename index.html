@@ -749,6 +749,20 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
 .pl-wk-s{margin-left:auto;font-size:13px;font-weight:700;color:var(--accent)}
 .pl-wk-b{padding:0 10px 6px}
 @media(max-width:600px){.pl-wk-b{padding:0 6px 4px}.pl-week>summary{padding:12px}}
+/* ===== v1.3.3 Sadeleştirme ===== */
+#heroQuote.hero-quote{background:var(--card);color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:16px;padding:16px 20px}
+#heroQuote.hero-quote::after{display:none}
+#heroQuote blockquote{font-size:clamp(16px,2vw,20px);margin:6px 0 8px;padding-right:90px}
+#heroQuote .hi,#heroQuote .by{color:var(--muted);opacity:1}
+#heroQuote .tick{background:var(--bg)}
+#heroQuote .hero-art{stroke:var(--accent);width:70px;right:18px;opacity:.55}
+@media(max-width:760px){ #heroQuote blockquote{padding-right:0} #heroQuote .hero-art{display:none} }
+header h1{font-size:20px} header{margin-bottom:14px}
+@media(min-width:768px){ header h1{display:none} }
+.k-steps .k-tabs-i{width:100%;font-size:12.5px;color:var(--muted);margin-top:2px}
+.pl-it .pl-ed{display:none}.pl-it.edit .pl-ed{display:flex}
+.pl-it[data-pled] .pl-main,.pl-it[data-pled] .pl-h{cursor:pointer}
+.pl-it[data-pled] .pl-h::after{content:" ✎";opacity:.6;font-size:12px}
 /* ===== v1.3.2 Kurul notları ===== */
 .note-chip{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:var(--accent-soft);border:1px solid var(--accent);color:var(--ink);font-size:13.5px;font-weight:700;text-decoration:none}
 .note-chip:hover{background:var(--accent);color:#fff}
@@ -1128,6 +1142,9 @@ const $ = id => document.getElementById(id);
 // ===== İngilizce sözlük (TR → EN). Anahtar: ekranda görünen metin (boşluklar sadeleştirilmiş).
 // {#} = sayı, {*} = herhangi bir metin. Yeni Türkçe metin eklersen buraya İngilizcesini de ekle.
 const EN = {
+"Haftalık çalışma planı":"Weekly study plan","Çalışma planı haftalara bölünür; her haftanın konu ve saat toplamı gösterilir, haftalar açılıp kapanabilir.":"The study plan is split into weeks; each week shows its topic and hour totals and can be expanded or collapsed.",
+"Sadeleştirme":"Simplification","Ana sayfa ve kurul sayfasında tekrar eden kutular ve ipuçları birleştirildi; söz kartı sadeleştirildi.":"Repeated boxes and tips on the home and block pages were merged; the quote card was simplified.",
+"Plan düzenleme":"Plan editing","Konuların zorluk, önem ve süre ayarları konuya basınca açılır.":"A topic's difficulty, importance and time settings open when you tap the topic.",
 "Kurul 2 - Slayt Notları":"Block 2 - Slide Notes","Slayt notları":"Slide notes","konu anlatımı, testler, yanlışlar":"summaries, tests, mistakes","Konu anlatımları, testler ve yanlış defteri":"Topic summaries, tests and mistakes notebook","ya da klavyeden Enter'a bas":"or press Enter on your keyboard","Notlara giriliyor…":"Entering notes…","Kurul slayt notları":"Block slide notes","Notu hazır olan kurulların sayfasında Konular’ın yanında “Slayt notları” sekmesi gösterilir. Notlarda konu anlatımları, testler ve yanlış defteri bulunur. İlk olarak Kurul 2 notları eklendi.":"Blocks with ready notes show a “Slide notes” tab next to Topics. The notes include topic summaries, tests and a mistakes notebook. Block 2 notes were added first.",
 "Konuları işaretledikçe artar":"Grows as you mark topics","Bitirmen gereken toplam çalışma":"Total study you need to finish",
 "Çalışma planın henüz boş. Konuları günlere otomatik dağıtabilir ya da kendin seçebilirsin.":"Your study plan is empty. You can spread topics over the days automatically or pick them yourself.",
@@ -1674,6 +1691,10 @@ document.addEventListener("click", e=>{ const u=e.target.closest("#verFoot"); if
 // KURALLAR: yeni sürüm EN ÜSTE eklenir · bir sürümde en fazla 3 madde (4. madde yeni yama sürümü açar: v1.0.1, v1.0.2…)
 // Kullanıcı görmediği sürümü açılışta bir kez görür; "Anladım" deyince root.settings.seenVer kaydedilir (cihazlar arası).
 const UPDATE_LOG = [
+  { ver:"v1.3.3", date:"2026-12-06", items:[
+    ["DEĞİŞİKLİK","Haftalık çalışma planı","Çalışma planı haftalara bölünür; her haftanın konu ve saat toplamı gösterilir, haftalar açılıp kapanabilir."],
+    ["DEĞİŞİKLİK","Sadeleştirme","Ana sayfa ve kurul sayfasında tekrar eden kutular ve ipuçları birleştirildi; söz kartı sadeleştirildi."],
+    ["DEĞİŞİKLİK","Plan düzenleme","Konuların zorluk, önem ve süre ayarları konuya basınca açılır."]]},
   { ver:"v1.3.2", date:"2026-12-06", items:[
     ["YENİ","Kurul slayt notları","Notu hazır olan kurulların sayfasında Konular’ın yanında “Slayt notları” sekmesi gösterilir. Notlarda konu anlatımları, testler ve yanlış defteri bulunur. İlk olarak Kurul 2 notları eklendi."]]},
   { ver:"v1.3.1", date:"2026-12-06", items:[
@@ -2371,7 +2392,7 @@ function todayPlan(){
 }
 function renderHomeGo(){
   const el=$("homeGo"); if(!el) return; const P=todayPlan();
-  if(!P){ el.style.display="none"; return; }
+  if(true || !P){ /* v1.3.3: Bugünün özeti kartıyla aynı bilgiydi, gizlendi */ el.style.display="none"; return; }
   el.style.display="";
   el.innerHTML = P.items.length
     ? `<div><div class="hg-l">📌 Bugün · ${esc(P.f.name)}</div><b>${P.items.length} konu · ${fmtH(P.h)}</b></div><button data-goto-today="${P.f.id}">Başla →</button>`
@@ -3144,12 +3165,10 @@ function renderSteps(c){
   const el=$("kSteps"), tt=$("tabTip");
   const st=[["topics","Konuları ekle",state.topics.length>0],["plan","Planı oluştur",!!state.topics.length && (!isManual()||mplanHas())],["today","Çalıştığını işaretle",c.progress>0]];
   const cur=st.findIndex(x=>!x[2]);
+  tt.style.display="none";
   if(cur<0 || state.archived){ el.style.display="none"; }
   else { el.style.display="";
-    el.innerHTML=`<b>Başlarken</b>`+st.map((x,i)=>`${i?'<span class="ar">→</span>':""}<button class="st ${x[2]?"done":i===cur?"cur":""}" data-kstep="${x[0]}"><i>${x[2]?"✓":i+1}</i><span>${x[1]}</span></button>`).join(""); }
-  if(root.settings && root.settings.tipTabs){ tt.style.display="none"; return; }
-  tt.style.display="";
-  tt.innerHTML=`<div><b>💡 Sekmeler ne gösterir?</b><span>🗓️ Program: okul dersleri ve bugün · 📋 Çalışma planı: gün gün ne çalışacağın · 📚 Konular: dersler ve ilerlemen</span></div><button class="ghost" data-tabtipok="1">Anladım</button>`;
+    el.innerHTML=`<b>Başlarken</b>`+st.map((x,i)=>`${i?'<span class="ar">→</span>':""}<button class="st ${x[2]?"done":i===cur?"cur":""}" data-kstep="${x[0]}"><i>${x[2]?"✓":i+1}</i><span>${x[1]}</span></button>`).join("")+`<span class="k-tabs-i">🗓️ Program: okul dersleri ve bugün · 📋 Çalışma planı: gün gün ne çalışacağın · 📚 Konular: dersler ve ilerlemen</span>`; }
 }
 document.addEventListener("click", e=>{ const b=e.target.closest("[data-kstep],[data-tabtipok]"); if(!b) return;
   if(b.dataset.tabtipok){ (root.settings=root.settings||{}).tipTabs=1; save(); $("tabTip").style.display="none"; return; }
@@ -3207,8 +3226,8 @@ function renderToday(c){
       ${d.items.length?`<span><i class="tb">✓</i> çalıştım (bitti) · <i class="tb">▶</i> 25 dk odak sayacı · <i class="tb">⇄</i> başka konu ver</span>`:""}
       ${ses.length?`<span><i class="tb">✓</i> / <i class="tb">✗</i> okulda: derse katıldım / gelmedim</span>`:""}</div><button class="ghost" data-tipok="1">Anladım</button></div>`;
   el.innerHTML = `<div class="hero-h"><h2>Bugün · ${todayStart().toLocaleDateString(LOC(),{day:"numeric",month:"long",weekday:"long"})}</h2>
-      <span class="muted"><span class="count">Sınava <b>${c.days} gün</b> · </span>${esc(state.name)}</span></div>${tip}
-    <div class="hero-b"><div class="hero-col"><h3>🏫 ${esc(dayLabel)}</h3>${preNote}${dayAtt}${classes}</div><div class="hero-col"><h3>📚 Okul sonrası çalış</h3>${hoursCtl(0)}${study}</div></div>`;
+      <span class="muted"><span class="count">Sınava <b>${c.days} gün</b> · </span>${esc(state.name)}</span></div>
+    <div class="hero-b"><div class="hero-col"><h3>🏫 ${esc(dayLabel)}</h3>${preNote}${dayAtt}${classes}</div><div class="hero-col"><h3>📚 Okul sonrası çalış</h3>${study}</div></div>`;
 }
 
 // ---- ⏱ Odak sayacı: 25 dk odak / 5 dk mola. Odak bitince süre konunun ilerlemesine ve bugünkü çalışmaya eklenir.
@@ -3502,7 +3521,9 @@ document.addEventListener("click", e=>{ const b=e.target.closest("[data-mpopen],
     const n=PICK.sel.size; PICK.day=null; PICK.sel=new Set(); save(); render(); toast("✓ "+n+" konu eklendi",""); return; }
   if(lastC) renderPlan(lastC); });
 // Çalışma planı haftalara bölünür (Pazartesi–Pazar); açık/kapalı durumu hatırlanır
-const PLAN_WK=new Set();
+const PLAN_WK=new Set(), PLED=new Set();
+document.addEventListener("click", e=>{ const h=e.target.closest(".pl-it[data-pled] .pl-main, .pl-it[data-pled] .pl-h"); if(!h) return;
+  const li=h.closest(".pl-it"), id=li.dataset.pled; if(PLED.has(id)) PLED.delete(id); else PLED.add(id); li.classList.toggle("edit", PLED.has(id)); });
 function weekGroups(statsOf){ let cur=null, n=0; 
   return { at(dt){ const mo=mondayOf(dt), m=toISO(mo); if(m===cur) return ""; const close=cur?`</div></details>`:""; cur=m; n++;
       const end=new Date(mo); end.setDate(end.getDate()+6); const st=statsOf(m);
@@ -3522,7 +3543,7 @@ function renderManualPlan(c, el){
     const ses=(state.sessions||[]).filter(r=>r.date===iso);
     const school=ses.length?`<details class="classes"><summary>🏫 Okulda ${ses.length} saat ders: ${[...new Set(ses.map(r=>r.course))].map(esc).join(", ")}</summary><ul>${ses.sort((a,b)=>(a.time||"").localeCompare(b.time||"")).map(r=>`<li><span class="t">${esc((r.time||"").split("-")[0])}</span> <b>${esc(r.course)}</b>${r.topic?` — ${esc(r.topic)}`:""}</li>`).join("")}</ul></details>`:"";
     const list=L.map((e,k)=>{ const t=state.topics.find(x=>x.id===e.t); if(!t) return ""; const co=courseOf(t);
-      return `<li class="pl-it" style="--h:${hueOf(t.courseId)}"><div class="pl-main"><b><span class="snum">${slideNo(t)}.</span>${esc(t.name)}</b><span>${esc(co?co.name:"")} · ${slideNo(t)}. slayt · %${t.done} bitti</span></div>
+      return `<li class="pl-it${PLED.has(t.id)?" edit":""}" data-pled="${t.id}" style="--h:${hueOf(t.courseId)}"><div class="pl-main"><b><span class="snum">${slideNo(t)}.</span>${esc(t.name)}</b><span>${esc(co?co.name:"")} · ${slideNo(t)}. slayt · %${t.done} bitti</span></div>
         <div class="pl-ed"><button class="pl-tag" data-pdiff="${t.id}" title="Zorluk — değiştirmek için bas">${DIFF[t.diff]||"Orta"}</button><button class="pl-tag" data-pw="${t.id}" title="Önem — değiştirmek için bas">önem: ${WEIGHT[t.weight]||"Orta"}</button><label class="pl-hrs" title="Bu gün bu konuya kaç saat?">bu gün <input type="number" min="0.25" step="0.5" data-mph="${iso}|${k}" value="${e.h}"> sa</label><button class="pl-tag pl-del" data-mpdel="${iso}|${k}" title="Bu günden çıkar">✕ Çıkar</button></div>
         <b class="pl-h">${fmtH(+e.h||0)}</b></li>`; }).join("");
     html+=`<div class="day pl-day${i===0?" today":""}"><div class="pl-date"><b>${dt.getDate()}</b><small>${dt.toLocaleDateString(LOC(),{month:"short"})}</small><span>${dt.toLocaleDateString(LOC(),{weekday:"short"})}</span></div>
@@ -3569,7 +3590,7 @@ function renderPlan(c){
       : d.newly.length ? `<div class="muted" style="margin-bottom:4px">📖 Bugün derste: ${d.newly.map(esc).join(", ")}</div>` : "";
     const tot=d.items.reduce((a,it)=>a+it.h,0), dt=todayStart(); dt.setDate(dt.getDate()+i);
     const list = d.items.length ? d.items.map(it=>{ const t=it.topic||{}, c=courseOf(t);
-        return `<li class="pl-it" style="--h:${hueOf(it.cid)}"><div class="pl-main"><b>${t.id?`<span class="snum">${slideNo(t)}.</span>`:""}${esc(it.name)}</b><span>${esc(c?c.name:"")}${t.id?` · ${slideNo(t)}. slayt`:""}${it.last?` · <em class="pl-end">✓ bu gün biter</em>`:""}</span></div>
+        return `<li class="pl-it${t.id&&PLED.has(t.id)?" edit":""}"${t.id?` data-pled="${t.id}"`:""} style="--h:${hueOf(it.cid)}"><div class="pl-main"><b>${t.id?`<span class="snum">${slideNo(t)}.</span>`:""}${esc(it.name)}</b><span>${esc(c?c.name:"")}${t.id?` · ${slideNo(t)}. slayt`:""}${it.last?` · <em class="pl-end">✓ bu gün biter</em>`:""}</span></div>
           <div class="pl-ed"><button class="pl-tag" data-pdiff="${t.id}" title="Zorluk — değiştirmek için bas">${DIFF[t.diff]||"Orta"}</button><button class="pl-tag" data-pw="${t.id}" title="Önem — değiştirmek için bas">önem: ${WEIGHT[t.weight]||"Orta"}</button><label class="pl-hrs" title="Bu konunun toplam süresi (saat)">toplam <input type="number" min="0.25" step="0.5" data-phours="${t.id}" value="${Math.round(topicHours(t)*2)/2}"> sa</label></div>
           <b class="pl-h">${fmtH(it.h)}</b></li>`; }).join("")
       : `<li class="pl-empty">${pendingLater(i) ? "İşlenmiş konuların hepsi planlandı — tekrar yap / soru çöz, yeni konular derste işlenince plana girecek" : "Boş — soru çöz / zayıf konuları tekrar et"}</li>`;
@@ -4286,8 +4307,8 @@ function maybeTour(){
   const desk=matchMedia("(min-width:768px)").matches;
   const steps=[
     {el: desk?$("drawer"):$("menuBtn"), t:"Menü", d: desk?"Soldaki menüden sayfalar arasında geçersin: ana sayfa, kurul ekle, kurullarım…":"Sol üstteki ☰ menüden sayfalar arasında geçersin: ana sayfa, kurul ekle, kurullarım…"},
-    {el:$("homeGo"), t:"Bugünün planı", d:"Bugün kaç konu ve kaç saat çalışacağın burada. “Başla”ya basınca kurulunun Program sekmesi açılır."},
-    {el:$("homeGo"), t:"Çalıştım say", d:"Program sekmesinde bir konuyu bitirince ✓'ye bas. İlerlemen, istatistiğin ve rozetlerin buna göre işlenir."}];
+    {el:$("homeToday"), t:"Bugünün planı", d:"Bugün kaç konu ve kaç saat çalışacağın burada. “Başla”ya basınca kurulunun Program sekmesi açılır."},
+    {el:$("homeToday"), t:"Çalıştım say", d:"Program sekmesinde bir konuyu bitirince ✓'ye bas. İlerlemen, istatistiğin ve rozetlerin buna göre işlenir."}];
   let i=0; const box=document.createElement("div"); box.id="tourBox"; box.className="tour-box"; document.body.append(box);
   const clear=()=>document.querySelectorAll(".tour-hl").forEach(x=>x.classList.remove("tour-hl"));
   const end=()=>{ clear(); box.remove(); root.settings.tour="done"; save(); };
