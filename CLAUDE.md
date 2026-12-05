@@ -15,7 +15,8 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - **"yayınla"** deyince: `git push origin main` (Netlify, 15 kredi).
 
 ## Son durum
-- Yarım kalan iş yok.
+- v1.2.8–v1.2.9 onizleme dalında, **henüz yayınlanmadı** (Yasin "yayınla" deyince `git push origin main`).
+- Sıradaki iş yok; Yasin önizlemeye bakıp geri bildirim verecek.
 
 ## Parçalar
 | Parça | Nerede | Not |
@@ -63,6 +64,12 @@ claude.ai artifact'lerini sadece Yasin'in kendi Claude hesabındaki bir oturum g
 - Haftalık istatistik: `root.studyLog = {"YYYY-MM-DD": saat}`; `logStudy(t, Δ%)` ilerleme değişince yazar (✓ çalıştım, geri al, Hiç/Az/…). Ana sayfa `renderStats()`.
 - Takvime ekle: `downloadIcs(state)` (Program sekmesi → 📅 Takvime ekle) → .ics (dersler + sınav günü, 1 gün önce hatırlatma).
 - PWA: `manifest.webmanifest`, `sw.js` (önce internet, yoksa önbellek; /api hariç), `icon-*.png`. Netlify build bunları `dist/`e kopyalar (netlify.toml). Ayarlar → Uygulama.
+
+## Görünüm ve gezinme (v1.2.8–1.2.9)
+- ≥768px'de yan menü (`#drawer`) hep açık (`body{padding-left:270px}`), telefonda ☰ ile açılır. Menü ikonları CSS mask SVG (`.nav-item[data-nav=X]::before`).
+- Bölüme göre renk: `body[data-view]` (showView/switchTo yazar) → `--k`/`--kl` → `--accent`. Ayarlar → Renk teması `root.settings.color` (auto/mor/mavi/yesil/turuncu/pembe → `html[data-color]`).
+- "Kurullarım" (view `track`) ve "Arşiv" (view `arch`) aynı `#trackView` sayfası; kartlar `kurulCard()`; sıralama çipleri + "Elle" sürükle listesi (`navEdit`). Menüden açınca son açık kurula döner (localStorage `sa-track`/`sa-arch`, `openTrack()`); kurul sayfasında `← Kurullar/← Arşiv` (`data-fback`). Geri tuşu: `pushNav()` + popstate.
+- Ana sayfa: üstte `#homeGo` (bugünün planı, `todayPlan()`); `body.no-kurul/no-study/simple` kutuları gizler (Ayarlar → Sade görünüm `simple`). İlk tur `maybeTour()` (`root.settings.tour`). Akşam hatırlatması `remind` + `checkRemind()` (19:00 sonrası, sadece site açıkken). Son 3 gün modu: Konular'da bitmemişler (`show3all`).
 
 ## Dil (TR / EN)
 - Sağ üstte ⚙️ yanında TR|EN butonu + Ayarlar → Dil. `root.settings.lang` (+ localStorage `sa-lang`).
