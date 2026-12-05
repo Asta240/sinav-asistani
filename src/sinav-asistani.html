@@ -261,6 +261,21 @@
   #trackList .kurul-card.on{background:var(--accent-soft)}
   #trackList .tl-edit{max-width:520px}
   .back-btn{padding:6px 12px;font-size:14px;margin-right:4px}
+  .kc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+  .kc{position:relative;display:flex;flex-direction:column;align-items:stretch;text-align:left;gap:8px;padding:16px 18px 14px;border-radius:18px;border:1px solid var(--line);color:var(--ink);font-weight:500;overflow:hidden;
+      background:radial-gradient(130% 90% at 100% 0%,color-mix(in srgb,var(--cc) 22%,transparent),transparent 60%),var(--card);transition:transform .15s,border-color .15s,box-shadow .15s}
+  .kc:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--cc) 60%,var(--line));box-shadow:0 10px 30px color-mix(in srgb,var(--cc) 18%,transparent)}
+  .kc.on{border-color:var(--cc)}
+  .kc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+  .kc-num{display:inline-flex;align-items:baseline;gap:6px;font-size:30px;font-weight:800;line-height:1;color:var(--cc)}
+  .kc-num small{font-size:11px;letter-spacing:.12em;color:var(--muted);font-weight:800}
+  .kc-pill{font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--cc) 16%,transparent);color:var(--cc);white-space:nowrap}
+  .kc-pill.hot{background:color-mix(in srgb,#f87171 18%,transparent);color:#f87171}
+  .kc-t{font-size:16.5px;line-height:1.3;min-height:2.6em}
+  .kc-d{font-size:12.5px;color:var(--muted)}
+  .kc-bar{display:block;height:6px;border-radius:99px;background:color-mix(in srgb,var(--cc) 14%,var(--line));overflow:hidden;margin-top:4px}
+  .kc-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--cc),color-mix(in srgb,var(--cc) 60%,#fff))}
+  .kc-p{font-size:12px;color:var(--muted);font-weight:600}
   .track-tools{align-items:center;justify-content:space-between;margin-bottom:14px}
   .ord-sort{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-left:auto;font-size:13px}
   .ord-seg{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:99px;background:var(--card)}
@@ -944,7 +959,8 @@ const $ = id => document.getElementById(id);
 const EN = {
   "Sabit yan menü ve yeni renkler":"Pinned side menu and new colours","Bilgisayar ve tablette yan menü sürekli açık durur; arayüz daha canlı renklerle yenilendi.":"On computers and tablets the side menu stays open; the interface has been refreshed with livelier colours.",
   "Bugünlük bitti 🎉":"All done for today 🎉","📌 Bugün · {*}":"📌 Today · {*}","{#} konu · {*}":"{#} topics · {*}","Başla →":"Start →","Geç":"Skip","Sade görünüm":"Simple view","Ana sayfada söz, hafta, istatistik ve rozet kutularını gizler":"Hides the quote, week, stats and badge boxes on the home page","Akşam hatırlatması":"Evening reminder","Saat 19.00'dan sonra bugün bitmemiş konu varsa bildirim gösterir (site ya da uygulama açıkken / açıldığında)":"After 7 pm, shows a notification if today's topics aren't finished (while the site or app is open / when opened)","Bu tarayıcı bildirimleri desteklemiyor":"This browser doesn't support notifications","Bildirim izni verilmedi":"Notification permission was not granted","Bugün {#} konu kaldı ({*}). Hadi bitirelim!":"{#} topics left today ({*}). Let's finish them!","Bugünün planı":"Today's plan","Çalıştım say":"Mark as studied","Soldaki menüden sayfalar arasında geçersin: ana sayfa, kurul ekle, kurullarım…":"Use the menu on the left to move between pages: home, add block, my blocks…","Sol üstteki ☰ menüden sayfalar arasında geçersin: ana sayfa, kurul ekle, kurullarım…":"Use the ☰ menu at the top left to move between pages: home, add block, my blocks…","Bugün kaç konu ve kaç saat çalışacağın burada. “Başla”ya basınca kurulunun Bugün sekmesi açılır.":"Here you see how many topics and hours you'll study today. Tap “Start” to open your block's Today tab.","Bugün sekmesinde bir konuyu bitirince ✓'ye bas. İlerlemen, istatistiğin ve rozetlerin buna göre işlenir.":"When you finish a topic on the Today tab, tap ✓. Your progress, stats and badges are updated from it.","Son {#} gün modu":"Last {#} days mode","· sadece bitmemiş konular gösteriliyor":"· only unfinished topics are shown","· tüm konular gösteriliyor":"· all topics are shown","Sadece eksikler":"Only unfinished","Sade görünüm, ilk tur ve hatırlatma":"Simple view, first tour and reminder","Ana sayfanın en üstünde bugünün planı gösterilir; Ayarlar'a sade görünüm ve akşam hatırlatması eklendi; ilk girişte kısa bir tanıtım turu yapılır.":"Today's plan is shown at the top of the home page; simple view and an evening reminder were added to Settings; a short tour is shown on first use.","Son 3 gün modu":"Last 3 days mode","Sınava 3 gün veya daha az kaldığında Konular sekmesinde yalnızca bitmemiş konular gösterilir; yeni kullanıcıya ana sayfada yalnızca gerekli kutular görünür.":"When 3 days or fewer remain until the exam, the Topics tab shows only unfinished topics; new users see only the necessary boxes on the home page.",
-  "Arşiv sayfası ve sıralama":"Archive page and sorting","Arşiv de ayrı bir sayfada açılır; kurullar sayfanın üstündeki seçeneklerle ya da sürükleyerek sıralanabilir.":"The archive also opens as a separate page; blocks can be sorted with the options at the top or by dragging.",  "Sırala:":"Sort:","Kendi sıranı yap":"Make your own order","Kartı tutup sürükle ya da oklarla taşı.":"Drag a card or move it with the arrows.","Sınavı geçmiş ya da kaldırdığın kurullar. Birine bas, kurul sayfası açılsın.":"Blocks whose exam has passed or that you archived. Tap one to open its page.","Arşivde kurul yok.":"No archived blocks.","← Arşiv":"← Archive","Yukarı":"Up","Aşağı":"Down",
+  "Arşiv sayfası ve sıralama":"Archive page and sorting","Arşiv de ayrı bir sayfada açılır; kurullar sayfanın üstündeki seçeneklerle ya da sürükleyerek sıralanabilir.":"The archive also opens as a separate page; blocks can be sorted with the options at the top or by dragging.",  "Sınav geçti":"Exam passed","Sınav bugün":"Exam today","{#} gün kaldı":"{#} days left","Sınav tarihi yok":"No exam date","KURUL":"BLOCK","%{#} tamamlandı":"{#}% done","📅 {*}":"📅 {*}",
+  "Sırala:":"Sort:","Kendi sıranı yap":"Make your own order","Kartı tutup sürükle ya da oklarla taşı.":"Drag a card or move it with the arrows.","Sınavı geçmiş ya da kaldırdığın kurullar. Birine bas, kurul sayfası açılsın.":"Blocks whose exam has passed or that you archived. Tap one to open its page.","Arşivde kurul yok.":"No archived blocks.","← Arşiv":"← Archive","Yukarı":"Up","Aşağı":"Down",
   "Sınav takibi sayfası":"Exam tracker page","Sınav takibi artık kurulların listelendiği ayrı bir sayfada açılır; kurul sayfasından bu listeye geri dönülebilir.":"The exam tracker now opens as a separate page listing your blocks; you can return to it from a block page.",
   "Renk teması":"Colour theme","Takip ettiğin kurullar. Birine bas, kurul sayfası açılsın.":"The blocks you follow. Tap one to open its page.","↕ Sırala":"↕ Sort","← Kurullar":"← Blocks","Kurul listesine dön":"Back to the block list","Henüz kurul yok.":"No blocks yet.","Her bölüm kendi rengiyle gösterilir; Ayarlar bölümünden tek bir renk de seçilebilir.":"Each section is shown in its own colour; a single colour can also be chosen in Settings.","Her bölüm kendi rengiyle ya da tek renk":"Each section in its own colour, or one colour","Bölüme göre":"By section","Mor":"Purple","Mavi":"Blue","Yeşil":"Green","Turuncu":"Orange","Pembe":"Pink",
   "Konularda hoca bilgisi":"Lecturer shown on topics","Konular listesinde her konunun yanında, ders programından alınan anlatan öğretim üyesinin adı gösterilir.":"In the topic list, the lecturer for each topic (taken from the timetable) is shown next to it.",
@@ -1937,6 +1953,24 @@ const LAST_VIEWS=["home","add","settings","faq","updates","notes","kurul","track
 // Geri tuşu: sayfa geçişleri tarayıcı geçmişine yazılır
 let NAV_POP=false;
 // Sınav takibi: en son açık kurula döner; listeye "← Kurullar" ile dönüldüyse listeyi açar
+// Kurullarım / Arşiv kartı: numara rozeti, ad, sınav tarihi, kalan gün, ilerleme
+const KC_COLORS=["#a78bfa","#60a5fa","#34d399","#fb923c","#f472b6","#22d3ee","#fbbf24","#f87171"];
+function kurulCard(f,i){
+  const m=String(f.name||"").match(/^\s*(\d+)\.?\s*Kurul\s*[–—:-]?\s*(.*)$/i);
+  const num=m?m[1]:"", title=m&&m[2]?m[2]:f.name, col=KC_COLORS[((parseInt(num)||i+1)-1)%KC_COLORS.length];
+  let prog=0; const keep=state; try{ state=f; const tot=f.topics.reduce((a,t)=>a+topicHours(t),0), rem=f.topics.reduce((a,t)=>a+remHours(t),0); prog=tot?Math.round((1-rem/tot)*100):0; }catch(e){} finally{ state=keep; }
+  const dd=f.examDate?dayDiffOf(f.examDate):null;
+  const pill = f.grade!=null ? `<span class="kc-pill">Notum: ${String(f.grade).replace(".",",")}</span>`
+    : dd==null ? "" : dd<0 ? `<span class="kc-pill">Sınav geçti</span>` : dd===0 ? `<span class="kc-pill hot">Sınav bugün</span>` : `<span class="kc-pill${dd<=7?" hot":""}">${dd} gün kaldı</span>`;
+  const date=f.examDate?new Date(f.examDate+"T00:00:00").toLocaleDateString(LOC(),{day:"numeric",month:"long",year:"numeric"}):"Sınav tarihi yok";
+  const on = view==="kurul" && f.id===state.id;
+  return `<button class="kc${on?" on":""}" style="--cc:${col}" data-navk="${f.id}">
+    <div class="kc-top">${num?`<span class="kc-num">${num}<small>KURUL</small></span>`:`<span class="kc-num"><small>KURUL</small></span>`}${pill}</div>
+    <b class="kc-t">${esc(title)}</b>
+    <span class="kc-d">📅 ${date}${f.courses.length?` · ${f.courses.length} ders`:""}</span>
+    <span class="kc-bar"><i style="width:${prog}%"></i></span><span class="kc-p">%${prog} tamamlandı</span>
+  </button>`;
+}
 function openTrack(sec){ sec=sec||"track"; let at="list"; try{ at=localStorage.getItem("sa-"+sec)||"list"; }catch(e){}
   const f=at==="kurul" && (root.folders||[]).find(x=>x.id===root.activeId && !!x.archived===(sec==="arch"));
   if(f) switchTo(f.id); else showView(sec); }
@@ -2001,7 +2035,7 @@ function renderDrawer(){
   if($("trackList")) $("trackList").innerHTML =
     `<div class="track-tools">${listSec==="track"?`<button data-navnew="1">+ Yeni kurul</button>`:""}${L.length>1?sortChips(listSec):""}</div>`
     + (navEdit===listSec ? editList(L,listSec)
-      : L.length ? `<div class="kurul-cards">${L.map(f=>{ const b=item(f); return b.replace('<button class="', '<button class="kurul-card '); }).join("")}</div>` : `<p class="muted">${listSec==="arch"?"Arşivde kurul yok.":"Henüz kurul yok."}</p>`);
+      : L.length ? `<div class="kc-grid">${L.map((f,i)=>kurulCard(f,i)).join("")}</div>` : `<p class="muted">${listSec==="arch"?"Arşivde kurul yok.":"Henüz kurul yok."}</p>`);
   $("navArch").style.display = arch.length ? "" : "none"; $("archCount").textContent = arch.length ? `(${arch.length})` : "";
   $("navArch").classList.toggle("on", view==="arch" || (view==="kurul" && !!(state&&state.archived)));
 }
