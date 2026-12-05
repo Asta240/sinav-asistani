@@ -15,9 +15,13 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - **"yayınla"** deyince: `git push origin main` (Netlify, 15 kredi).
 
 ## Son durum
-- v1.2.8–v1.3.0 onizleme dalında, **henüz yayınlanmadı** (Yasin "yayınla" deyince `git push origin main`).
-- Yasin kurul sayfasının yeni hâline önizlemede bakacak. "Yetişmez" uyarısı hâlâ otomatik plana göre hesaplanıyor; elle plana göre hesaplanması istenirse yapılacak.
-- Bugün kartındaki "derse katıldın mı" sorusu (.att-ask) okul sütunuyla birlikte gizlendi; istenirse geri eklenecek.
+- v1.3.2 yayında (Kurul 2 slayt notları + v1.3.1 anlaşılırlık: Başlarken adımları, sekme/kutu açıklamaları, boş plan butonları, sade "devam et" kartı).
+- Sıradaki: Kurul 3-4-5 notları için **varsayılan not şablonu** Yasin'le birlikte hazırlanacak (testler + yanlış defteri dahil).
+- "Yetişmez" uyarısı hâlâ otomatik plana göre; mor-pembe söz kartı sadeleştirilsin mi diye soruldu, cevap yok.
+
+## Kurul notları (v1.3.2)
+- Not sayfaları `notlar/kurul-N.html` (Yasin'in claude.ai not artifact'inin kopyası; testler, yanlışlar, terimler içinde). Kurul sayfasında başlığın yanında `.note-chip` linki çıkar (yeni sekme); eşleşme `kurulNo(ad)` ile `NOTES` (src) üzerinden.
+- Ekleme/güncelleme: Yasin HTML'i yükler → `python3 extras/notlar-ekle.py DOSYA.html N "Kurul N - Slayt Notları"` → `python3 build.py`. Script devir notunu siler, başlığı koyar, localStorage anahtarlarını `kN:` önekiyle ayırır (kurullar karışmasın), `NOTES`'a ekler. Netlify build `notlar/*.html`'i dist'e kopyalar. Bulut senkronu (claude.use) burada çalışmaz; not sayfasındaki Yedek kodu kullanılır.
 
 ## Parçalar
 | Parça | Nerede | Not |

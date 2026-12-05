@@ -740,6 +740,9 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
 .tb{font-style:normal;display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:12px;font-weight:800}
 .att-ask{border:1px solid var(--warn,#f59e0b);background:color-mix(in srgb,#f59e0b 12%,transparent);border-radius:12px;padding:12px 14px;margin:0 0 12px;font-size:14px}
 .att-ask b{display:block}.att-ask span{color:var(--muted);font-size:13px}
+/* ===== v1.3.2 Kurul notları ===== */
+.note-chip{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;background:var(--accent-soft);border:1px solid var(--accent);color:var(--ink);font-size:13.5px;font-weight:700;text-decoration:none}
+.note-chip:hover{background:var(--accent);color:#fff}
 /* ===== v1.3.1 Anlaşılırlık ===== */
 .k-steps{display:flex;gap:6px 8px;flex-wrap:wrap;align-items:center;margin:0 0 12px;padding:10px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:13.5px}
 .k-steps>b{width:100%;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
@@ -1075,6 +1078,7 @@ const $ = id => document.getElementById(id);
 // ===== İngilizce sözlük (TR → EN). Anahtar: ekranda görünen metin (boşluklar sadeleştirilmiş).
 // {#} = sayı, {*} = herhangi bir metin. Yeni Türkçe metin eklersen buraya İngilizcesini de ekle.
 const EN = {
+"Kurul 2 - Slayt Notları":"Block 2 - Slide Notes","Kurul slayt notları":"Block slide notes","Notu hazır olan kurulların sayfasında, kurul adının yanında slayt notları bağlantısı gösterilir. Notlarda konu anlatımları, testler ve yanlış defteri bulunur. İlk olarak Kurul 2 notları eklendi.":"Blocks with ready notes show a slide-notes link next to the block name. The notes include topic summaries, tests and a mistakes notebook. Block 2 notes were added first.",
 "Konuları işaretledikçe artar":"Grows as you mark topics","Bitirmen gereken toplam çalışma":"Total study you need to finish",
 "Çalışma planın henüz boş. Konuları günlere otomatik dağıtabilir ya da kendin seçebilirsin.":"Your study plan is empty. You can spread topics over the days automatically or pick them yourself.",
 "⚡ Otomatik plan yap":"⚡ Make plan automatically","✍️ Kendim seçeyim":"✍️ I'll pick myself","Bugüne konu eklemedin. İstersen soru çöz ya da tekrar yap.":"You haven't added a topic for today. You can solve questions or review.","✍️ Plana konu ekle":"✍️ Add topic to plan",
@@ -1620,6 +1624,8 @@ document.addEventListener("click", e=>{ const u=e.target.closest("#verFoot"); if
 // KURALLAR: yeni sürüm EN ÜSTE eklenir · bir sürümde en fazla 3 madde (4. madde yeni yama sürümü açar: v1.0.1, v1.0.2…)
 // Kullanıcı görmediği sürümü açılışta bir kez görür; "Anladım" deyince root.settings.seenVer kaydedilir (cihazlar arası).
 const UPDATE_LOG = [
+  { ver:"v1.3.2", date:"2026-12-06", items:[
+    ["YENİ","Kurul slayt notları","Notu hazır olan kurulların sayfasında, kurul adının yanında slayt notları bağlantısı gösterilir. Notlarda konu anlatımları, testler ve yanlış defteri bulunur. İlk olarak Kurul 2 notları eklendi."]]},
   { ver:"v1.3.1", date:"2026-12-06", items:[
     ["YENİ","Başlarken adımları","Kurul sayfasının üstünde, kurulu kullanmaya başlamak için gereken üç adım ve hangi adımda olunduğu gösterilir."],
     ["DEĞİŞİKLİK","Daha anlaşılır kurul sayfası","Sekmeler ve özet kutuları kısa açıklamalarla gösterilir; ders programı olmayan kurullarda programın nasıl ekleneceği anlatılır."],
@@ -2697,7 +2703,7 @@ function renderFolders(){
   $("demoBtn").style.display = (state.isDefault || (state.name==="1. Kurul" && !state.courses.length)) ? "" : "none";
   const d = state.examDate ? new Date(state.examDate+"T00:00:00").toLocaleDateString(LOC(),{day:"numeric",month:"long"}) : "";
   const title = folderForm ? `<form class="folder-form" id="folderForm"><input id="fName" placeholder="${folderForm==="new"?"Yeni kurul adı, ör. Dönem 2 – 3. Kurul":""}" value="${folderForm==="rename"?esc(state.name):""}" required><button type="submit">${folderForm==="rename"?"Kaydet":"Kurulu oluştur"}</button><button type="button" class="ghost" data-fcancel="1">Vazgeç</button></form>`
-    : `<button class="ghost back-btn" data-fback="1" title="Kurul listesine dön">${state.archived?"← Arşiv":"← Kurullar"}</button><h2>${esc(state.name)}</h2>${d?`<span class="muted">Sınav: ${d}</span>`:""}${gradeChip(state)}${analysisChip(state)}`;
+    : `<button class="ghost back-btn" data-fback="1" title="Kurul listesine dön">${state.archived?"← Arşiv":"← Kurullar"}</button><h2>${esc(state.name)}</h2>${d?`<span class="muted">Sınav: ${d}</span>`:""}${notesOf(state)?`<a class="note-chip" href="${notesOf(state).u}" target="_blank" rel="noopener">📘 ${esc(notesOf(state).t)}</a>`:""}${gradeChip(state)}${analysisChip(state)}`;
   const tools = folderForm ? "" : `<div class="folder-tools"><button class="ghost more-btn" data-fmore="1" title="Kurul işlemleri" aria-label="Kurul işlemleri" aria-expanded="${fMenu?"true":"false"}">⋯</button>${fMenu?`<div class="fmenu">${SA && state.courses.length && !state.fromLib ? (state.publishedId ? `<button data-funpub="1">🌍 Kütüphaneden kaldır</button>` : `<button data-fpub="1">🌍 Kütüphaneye paylaş</button>`) : ""}<button data-fshare="1">🔗 Paylaş</button><button data-fcode="1">📥 Kod ile güncelle</button><button data-frename="1">✏️ Adını değiştir</button><button data-farch="1">${state.archived?"📤 Arşivden çıkar":"🗄️ Arşivle"}</button><button class="danger" data-fdel="1">🗑️ Kurulu sil</button></div>`:""}</div>`;
   const banner = state.archived && !folderForm ? `<div class="arch-banner">Bu kurul arşivde — menüde "Kurullarım" yerine "Arşiv" altında duruyor. <button class="ghost" data-farch="1">Arşivden çıkar</button></div>` : "";
   const setup = setupMissing(state) && !folderForm ? `<div class="setup-banner"><div><b>Kurulunu hazırla</b> <span class="muted">· planın çıkması için:</span>
@@ -4581,6 +4587,9 @@ function renderPreview(){
 
 // Aynı kurul mu? Kurul numarası varsa numara aynı olmalı; yoksa adı birebir aynı olmalı.
 // (Eskiden "Sistemleri" gibi ortak kelimeler farklı kurulları eşleştiriyordu.)
+// Kurul not sayfaları (notlar/kurul-N.html). Eklemek için: python3 extras/notlar-ekle.py
+const NOTES = {"2": {"t": "Kurul 2 - Slayt Notları", "u": "notlar/kurul-2.html"}};
+const notesOf = f => { const n=kurulNo(f && f.name); return n!=null && NOTES[n] ? NOTES[n] : null; };
 const kurulNo = name => { const m = String(name||"").match(/(\d+)\s*\.?\s*(ders\s*)?kurul/i) || String(name||"").match(/\b([IVX]+)\.\s*(ders\s*)?kurul/i);
   if(!m) return null; const r=m[1]; if(/^\d+$/.test(r)) return +r; const R={I:1,V:5,X:10}; let n=0; for(let i=0;i<r.length;i++){ const v=R[r[i]], nx=R[r[i+1]]||0; n += v<nx ? -v : v; } return n; };
 function matchFolder(k){
