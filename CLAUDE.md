@@ -13,6 +13,10 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - Yayınlanmamış işler `onizleme` dalında durur. Klonladıktan sonra `git fetch origin onizleme`; onizleme main'i içeriyorsa oradan devam et (`git checkout -B main origin/onizleme`).
 - Yasin **"bitti"** deyince: "Son durum"u güncelle (kalıcı bilgiyi ilgili bölüme taşı; yarım kalan/sıradaki işler en fazla 5 kısa madde; eskiyen maddeleri sil, notu şişirme), commit et, `git push origin main:onizleme` (0 kredi). Cevap tek satır: "Kaydedildi, yeni sohbete geçebilirsin."
 - **"yayınla"** ya da **"release"** deyince: `git push origin main` (Netlify, 15 kredi). Bunu demediyse sadece onizleme.
+- **Kredi takibi:** her yayında aşağıdaki "Yayın kaydı"na tarihi ekle (aynı commit'e). Ayda 300 kredi = 20 yayın. Yayından sonra tek satır yaz: "Bu ay N yayın yaptın, 20−N hakkın kaldı." Yeni ay başlayınca önceki ayın satırlarını tek özet satıra indir.
+
+## Yayın kaydı
+- 2026-12: (bu aydan önceki yayın sayısı bilinmiyor; Yasin'e sorulacak) 06
 
 ## Son durum
 - v1.3.7 yayında (6 Ara): yeni ana sayfa, alt menü, profil kartı, öneri kutusu, tema renkli arka plan + soluk çizimler. Yasin "yayınla"/"release" demeden yayınlama.

@@ -17,7 +17,7 @@ shim = ('<script>/* Sınav Asistanı: bu not sayfasının kayıtları (testler, 
         'S.removeItem=function(k){r.call(this,P+k);n()}}catch(e){}})();</script>' % no)
 h = re.sub(r"(<head[^>]*>)", r"\1\n" + shim.replace("\\", "\\\\"), h, count=1)
 if "/*SA-side*/" not in h:  # ☰ menü geniş ekranda sitedeki gibi solda hep açık
-    h = h.replace("</head>", '<style>/*SA-side*/@media(min-width:900px){#side{transform:none!important;box-shadow:none!important}#scrim{display:none!important}#mbtn,#side .closeb{display:none!important}body{padding-left:306px}}</style>' + "\n</head>", 1)
+    h = h.replace("</head>", '<style>/*SA-side*/@media(min-width:900px){#side{transform:none!important;box-shadow:none!important}#scrim{display:none!important}#mbtn,#side .closeb{display:none!important}body{padding-left:306px}#pick{left:calc(50% + 153px);width:min(820px,calc(94vw - 306px))}#backq{left:calc(50% + 153px)}}</style>' + "\n</head>", 1)
 # sitede bulut senkronu yok: "Senkron: KAPALI" yazısını kaldır
 for x in ('<button type="button" class="trst" data-reset="all">Bütün testleri sıfırla</button>', "<b>Senkron: ${syncOn?'AÇIK':'KAPALI'}</b> &middot; ", '${syncOn?\'\':\'<br><span style="font-size:12.5px">Bu sürümde bulut yok — senkron için kendi linkini kullan.</span>\'}'):
     h = h.replace(x, "")
