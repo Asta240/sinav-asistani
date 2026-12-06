@@ -15,19 +15,19 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - **"yayınla"** ya da **"release"** deyince: `git push origin main` (Netlify, 15 kredi). Bunu demediyse sadece onizleme.
 
 ## Son durum
-- v1.3.5 yayında. **v1.3.6–1.3.7 onizleme'de, yayınlanmadı** (yeni ana sayfa, alt menü, profil kartı, öneri kutusu, tema renkli arka plan + soluk çizimler). Yasin "yayınla"/"release" demeden yayınlama.
+- v1.3.7 yayında (6 Ara): yeni ana sayfa, alt menü, profil kartı, öneri kutusu, tema renkli arka plan + soluk çizimler. Yasin "yayınla"/"release" demeden yayınlama.
 - Sıradaki: Kurul 3-4-5 notları için **varsayılan not şablonu** Yasin'le birlikte (testler + yanlış defteri dahil).
 - Önerildi, seçilmedi: notlar↔site bağlantısı (slayt bitince konu %, konudan nota 📘, yanlışlar plana, sınav sabahı listesi, seri); kurul sekmeleri kaydırınca sabit.
 - Ayarlar ve giriş ekranı sadeleştirme açısından henüz gözden geçirilmedi.
 
-## Yeni düzen (v1.3.6–1.3.7, onizleme'de)
+## Yeni düzen (v1.3.6–1.3.7)
 - Arka plan: `html{background:var(--bg)}` + `body::after` soluk çizimler (kitap, kalem, stetoskop…, SVG mask, `--k` renginde) + `body::before` bulanık lekeler, renkleri renk temasından (`--k`/`--kl`, otomatikte bölüme göre değişir). Kartlar hafif saydam.
 - Ana sayfa: `#homeHello` selamlama (renderQuote yazar, ad `capName()` ile baş harf büyük), `#homeContinue.v2` ilerleme halkası (`.cont-ring --p`), sıra CSS `order`; ≥1000px iki sütun grid. `#homeSugg` öneri kutusu → `POST /api/library {action:"request",kurul:"💡 Öneri"}` (admin "Kurul istekleri ve öneriler").
 - Menü: profil kartı `.nav-prof` (`renderNavProf`), "Kurul ekle" menüden kalktı (Kurullarım'da `.trk-add`), Arşiv Kurullarım'da sekme (`.trk-seg`), SSS → "Yardım" (sürüm notları butonu içinde). Telefonda alt menü `#tabbar` (`data-tb`, `data-tbplan` → aktif kurulun Çalışma planı), vurgu `body[data-view]` ile.
 
 ## Netlify kredi takibi
 - Her yayın (push to main) 15 kredi, ayda 300 → **ayda en fazla 20 yayın**. Her "release/yayınla"da aşağıya tarih + sürüm ekle, bu ayın sayısını say ve Yasin'e tek satır söyle: "Bu ay N yayın, X kredi kaldı". 16+ olunca uyar (son 4 hak), 20'de yayınlama, sor. Yeni ayda listeyi sıfırla (eski ayı tek satır özetle).
-- Aralık 2026: 6 Ara v1.3.1 · 6 Ara v1.3.2 · 6 Ara v1.3.4 · 6 Ara v1.3.5 (en az 4 yayın = 60 kredi; 6 Ara öncesi kayıt yok, Netlify panelinden kontrol edilebilir).
+- Aralık 2026: 6 Ara v1.3.1 · 6 Ara v1.3.2 · 6 Ara v1.3.4 · 6 Ara v1.3.5 · 6 Ara v1.3.7 (en az 5 yayın = 75 kredi, ≤225 kaldı; 6 Ara öncesi kayıt yok, Netlify panelinden kontrol edilebilir).
 
 ## Sadeleştirmeler (v1.3.1–1.3.4)
 - Kurul sayfası: tek "Başlarken" kutusu `renderSteps()` (`#kSteps`, adımlar + sekme açıklaması, bitince gizli; `#tabTip` artık kullanılmıyor), başlıkta sınav tarihi yok, Bugün kartında saat sayacı ve buton ipucu yok, boş planda "⚡ Otomatik plan yap / ✍️ Kendim seçeyim".
