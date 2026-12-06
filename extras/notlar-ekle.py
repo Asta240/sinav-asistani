@@ -23,6 +23,7 @@ for x in ('<button type="button" class="trst" data-reset="all">Bütün testleri 
     h = h.replace(x, "")
 out = R / "notlar" / f"kurul-{no}.html"
 out.write_text(h, encoding="utf-8")
+import subprocess; subprocess.run([sys.executable, str(R / "extras" / "notlar-duzen.py"), str(out)], check=True)  # site düzeni
 p = R / "src" / "sinav-asistani.html"; s = p.read_text(encoding="utf-8")
 m = re.search(r"const NOTES = (\{.*?\});", s)
 N = json.loads(m.group(1)); N[str(no)] = {"t": title, "u": f"notlar/kurul-{no}.html"}
