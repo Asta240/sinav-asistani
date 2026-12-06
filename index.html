@@ -753,8 +753,8 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
 html{background:var(--bg)}
 body,:root[data-theme=dark] body{background:transparent!important}
 body::before{content:"";position:fixed;inset:-15%;z-index:-1;pointer-events:none;filter:blur(50px);
-  background:radial-gradient(38% 32% at 12% 18%,rgba(74,222,128,.30),transparent 70%),radial-gradient(34% 38% at 88% 12%,rgba(45,212,191,.24),transparent 70%),
-  radial-gradient(42% 36% at 72% 88%,rgba(163,230,53,.20),transparent 70%),radial-gradient(34% 34% at 8% 92%,rgba(16,185,129,.22),transparent 70%)}
+  background:radial-gradient(38% 32% at 12% 18%,color-mix(in srgb,var(--k) 34%,transparent),transparent 70%),radial-gradient(34% 38% at 88% 12%,color-mix(in srgb,var(--kl) 28%,transparent),transparent 70%),
+  radial-gradient(42% 36% at 72% 88%,color-mix(in srgb,color-mix(in srgb,var(--k) 70%,#fff) 24%,transparent),transparent 70%),radial-gradient(34% 34% at 8% 92%,color-mix(in srgb,var(--kl) 26%,transparent),transparent 70%)}
 :root[data-theme=dark] body::before{opacity:.95}
 .card{background-color:color-mix(in srgb,var(--card) 86%,transparent)}
 #homeView{display:flex;flex-direction:column;gap:16px}
@@ -1205,7 +1205,7 @@ const $ = id => document.getElementById(id);
 const EN = {
 "Öneri kutusu":"Suggestion box","Ana sayfadaki “Öneri ve şikayet” kutusundan siteyle ilgili fikirler doğrudan yöneticiye gönderilebilir.":"Ideas about the site can be sent straight to the admin from the “Suggestions & feedback” box on the home page.",
 "💡 Öneri ve şikayet":"💡 Suggestions & feedback","Siteyle ilgili fikrini ya da sorununu yaz, doğrudan yöneticiye gider.":"Write your idea or problem about the site; it goes straight to the admin.","Gönder":"Send","Önce bir şey yaz.":"Write something first.","Gönderiliyor…":"Sending…","Teşekkürler, yöneticiye iletildi ✓":"Thanks, sent to the admin ✓","Gönderilemedi.":"Couldn't send.","Bağlantı yok, sonra tekrar dene.":"No connection, try again later.","📮 Kurul istekleri ve öneriler":"📮 Block requests and suggestions",
-"Yeni ana sayfa":"New home page","Ana sayfa yeniden düzenlendi: selamlama başlığı, ilerleme halkalı “Devam et” kartı ve ferah, yeşil tonlu arka plan.":"The home page was redesigned: a greeting header, a “Continue” card with a progress ring and a fresh, green-toned background.",
+"Yeni ana sayfa":"New home page","Ana sayfa yeniden düzenlendi: selamlama başlığı, ilerleme halkalı “Devam et” kartı ve sayfanın renk temasına uyan ferah, bulanık arka plan.":"The home page was redesigned: a greeting header, a “Continue” card with a progress ring and a fresh, green-toned background.",
 "Telefonda alt menü":"Bottom menu on phones","Telefonda alttaki menüden Ana sayfa, Kurullar, Plan ve Profil'e tek dokunuşla geçilir.":"On phones, the bottom menu takes you to Home, Blocks, Plan and Profile in one tap.",
 "Daha sade menü":"Simpler menu","Ayarlar profil kartı oldu; “Kurul ekle” ve Arşiv Kurullarım sayfasına, sürüm notları Yardım sayfasına taşındı.":"Settings became a profile card; “Add block” and Archive moved to My blocks, release notes moved to Help.",
 "Yardım":"Help","📰 Sürüm notları":"📰 Release notes","Aktif":"Active","+ Kurul ekle":"+ Add block","Ana sayfa":"Home","Kurullar":"Blocks","Plan":"Plan","⏳ {#} gün kaldı":"⏳ {#} days left",
@@ -1770,7 +1770,7 @@ const UPDATE_LOG = [
   { ver:"v1.3.7", date:"2026-12-06", items:[
     ["YENİ","Öneri kutusu","Ana sayfadaki “Öneri ve şikayet” kutusundan siteyle ilgili fikirler doğrudan yöneticiye gönderilebilir."]]},
   { ver:"v1.3.6", date:"2026-12-06", items:[
-    ["YENİ","Yeni ana sayfa","Ana sayfa yeniden düzenlendi: selamlama başlığı, ilerleme halkalı “Devam et” kartı ve ferah, yeşil tonlu arka plan."],
+    ["YENİ","Yeni ana sayfa","Ana sayfa yeniden düzenlendi: selamlama başlığı, ilerleme halkalı “Devam et” kartı ve sayfanın renk temasına uyan ferah, bulanık arka plan."],
     ["YENİ","Telefonda alt menü","Telefonda alttaki menüden Ana sayfa, Kurullar, Plan ve Profil'e tek dokunuşla geçilir."],
     ["DEĞİŞİKLİK","Daha sade menü","Ayarlar profil kartı oldu; “Kurul ekle” ve Arşiv Kurullarım sayfasına, sürüm notları Yardım sayfasına taşındı."]]},
   { ver:"v1.3.5", date:"2026-12-06", items:[

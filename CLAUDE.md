@@ -21,7 +21,7 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - Ayarlar ve giriş ekranı sadeleştirme açısından henüz gözden geçirilmedi.
 
 ## Yeni düzen (v1.3.6–1.3.7, onizleme'de)
-- Arka plan: `html{background:var(--bg)}` + `body::before` çimen/yeşil bulanık lekeler (sabit, blur). Kartlar hafif saydam.
+- Arka plan: `html{background:var(--bg)}` + `body::before` bulanık lekeler, renkleri renk temasından (`--k`/`--kl`, otomatikte bölüme göre değişir). Kartlar hafif saydam.
 - Ana sayfa: `#homeHello` selamlama (renderQuote yazar, ad `capName()` ile baş harf büyük), `#homeContinue.v2` ilerleme halkası (`.cont-ring --p`), sıra CSS `order`; ≥1000px iki sütun grid. `#homeSugg` öneri kutusu → `POST /api/library {action:"request",kurul:"💡 Öneri"}` (admin "Kurul istekleri ve öneriler").
 - Menü: profil kartı `.nav-prof` (`renderNavProf`), "Kurul ekle" menüden kalktı (Kurullarım'da `.trk-add`), Arşiv Kurullarım'da sekme (`.trk-seg`), SSS → "Yardım" (sürüm notları butonu içinde). Telefonda alt menü `#tabbar` (`data-tb`, `data-tbplan` → aktif kurulun Çalışma planı), vurgu `body[data-view]` ile.
 
