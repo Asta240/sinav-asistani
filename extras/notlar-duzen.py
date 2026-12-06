@@ -94,7 +94,7 @@ rep("if(!openPick())openSide();return}", "if(!openPick())openSide();return}", "m
 # 5) Slayt üst başlığı (‹ Ders · Bölüm x / y + çubuk) tek kart, ve slayt sonunda Testine geç / Sonraki slayt
 rep("""return `<div class="pgtop"><button class="bkb" type="button" data-grp="${g}">‹ ${g}</button><div class="pgi">${n?n+' / '+tot:'Kapak'}</div></div>`
   +`<div class="pgbar"><i style="width:${pct}%"></i></div>`+body""",
- """return `<div class="pghd"><div class="pgtop"><button class="bkb" type="button" data-grp="${g}">‹ ${g}</button><div class="pgi">${n===0?'Kapak':(ht&&n===tot)?'Test':'Bölüm '+n+' / '+(ht?tot-1:tot)}</div></div>`
+ """return `<div class="pghd"><div class="pgtop"><button class="bkb" type="button" data-grp="${g}">‹ ${g} slaytları</button><div class="pgi">${n===0?'Kapak':(ht&&n===tot)?'Test':'Bölüm '+n+' / '+(ht?tot-1:tot)}</div></div>`
   +`<div class="pgbar"><i style="width:${pct}%"></i></div></div>`+body""", "slayt başlığı")
 rep("""${n<tot?`<button class="pb nx" type="button" data-p="${n+1}">İleri ›</button>`:""",
  """${(ht&&n>0&&n===tot-1)?SAend(les,g,tot):n<tot?`<button class="pb nx" type="button" data-p="${n+1}">İleri ›</button>`:""", "slayt sonu")
@@ -133,13 +133,13 @@ CSS = """<style>/*SA-duzen*/
 .hc b{font:800 21px Lexend;margin-top:14px}
 .hc span{font-size:13px;opacity:.9}
 .hc i{font-style:normal;font:700 11.5px Lexend;align-self:flex-start;background:rgba(255,255,255,.2);border-radius:99px;padding:3px 9px;margin-top:6px}
-.pghd{display:none}  /* Yasin: işe yaramıyor, kaldırıldı */
-.pghd .pgtop{background:none;margin:0;padding:6px 8px}
-.pghd .pgbar{margin:0 8px;height:4px;border-radius:99px}
+.pghd{margin:10px 0 16px}
+.pghd .pgtop{background:none;margin:0;padding:0;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pghd .bkb{width:auto;max-width:65%;flex:0 1 auto;background:none;border:0;padding:4px 0;font:600 13px 'Source Sans 3',sans-serif;color:var(--mute)}
+.pghd .bkb:hover{color:var(--agar);text-decoration:none}
+.pghd .pgi{flex:none;font:700 11.5px Lexend;color:var(--agar);background:color-mix(in srgb,var(--agar) 14%,transparent);border-radius:99px;padding:3px 10px}
+.pghd .pgbar{height:2px;margin:8px 0 0;border-radius:99px;background:var(--line)}
 .pghd .pgbar i{border-radius:99px}
-.pghd .bkb{background:var(--tint);border-radius:99px;padding:6px 12px;font-size:12px}
-.pghd .bkb:hover{text-decoration:none}
-.pghd .pgi{font-size:12.5px;color:var(--agar)}
 .pgnav .pend{display:flex;gap:8px;flex:none}
 .pgnav .pend .pb{flex:none;white-space:nowrap;padding-left:16px;padding-right:16px}
 .pghd .bkb{width:auto;flex:0 0 auto}
