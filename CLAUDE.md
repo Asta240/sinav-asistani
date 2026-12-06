@@ -20,6 +20,10 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - Kurul 2: bu hesaptaki sayfayı doğrudan çekip siteye koyma + Kurul 2 sohbetinin "bitti"de önizlemeyi kendisi güncellemesi başka sohbette konuşuluyor (kaynak: bu hesaptaki Kurul 2).
 - Ayarlar ve giriş ekranı sadeleştirme açısından henüz gözden geçirilmedi.
 
+## Netlify kredi takibi
+- Her yayın (push to main) 15 kredi, ayda 300 → **ayda en fazla 20 yayın**. Her "release/yayınla"da aşağıya tarih + sürüm ekle, bu ayın sayısını say ve Yasin'e tek satır söyle: "Bu ay N yayın, X kredi kaldı". 16+ olunca uyar (son 4 hak), 20'de yayınlama, sor. Yeni ayda listeyi sıfırla (eski ayı tek satır özetle).
+- Aralık 2026: 6 Ara v1.3.1 · 6 Ara v1.3.2 · 6 Ara v1.3.4 · 6 Ara v1.3.5 (en az 4 yayın = 60 kredi; 6 Ara öncesi kayıt yok, Netlify panelinden kontrol edilebilir).
+
 ## Sadeleştirmeler (v1.3.1–1.3.4)
 - Kurul sayfası: tek "Başlarken" kutusu `renderSteps()` (`#kSteps`, adımlar + sekme açıklaması, bitince gizli; `#tabTip` artık kullanılmıyor), başlıkta sınav tarihi yok, Bugün kartında saat sayacı ve buton ipucu yok, boş planda "⚡ Otomatik plan yap / ✍️ Kendim seçeyim".
 - Çalışma planı haftalara bölünür `weekGroups()` (Bu hafta / Gelecek hafta / N. hafta, `PLAN_WK` aç-kapa, boş hafta `.wk-empty` soluk); konu etiketleri basınca açılır (`PLED`). Elle planda verdict elle plana göre (eklenmemiş konu saati / fazla dolu gün).
