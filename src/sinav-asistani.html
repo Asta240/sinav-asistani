@@ -749,6 +749,14 @@ html[data-color=mor] body{--k:#a78bfa;--kl:#7c3aed}html[data-color=mavi] body{--
 .pl-wk-s{margin-left:auto;font-size:13px;font-weight:700;color:var(--accent)}
 .pl-wk-b{padding:0 10px 6px}
 @media(max-width:600px){.pl-wk-b{padding:0 6px 4px}.pl-week>summary{padding:12px}}
+/* ===== Profil kartı (menüde Ayarlar) ===== */
+.nav-item.nav-prof{justify-content:flex-start;gap:12px;padding:12px 14px;margin:2px 0 10px;border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));border-radius:16px;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 14%,var(--card)),var(--card))}
+.nav-item.nav-prof::before{display:none!important}
+.nav-item.nav-prof:hover,.nav-item.nav-prof.on{border-color:var(--accent)}
+.np-av{flex:0 0 auto;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:20px;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--accent),#ec4899)}
+.np-tx{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.np-tx b{font-size:16px;color:var(--accent);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.np-tx small{font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 /* ===== v1.3.3 Sadeleştirme ===== */
 #heroQuote.hero-quote{background:var(--card);color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:16px;padding:16px 20px}
 #heroQuote.hero-quote::after{display:none}
@@ -1124,7 +1132,7 @@ table.wk td.tdy .cell{box-shadow:0 0 0 2px var(--accent)}
 <div id="drawerBg" class="drawer-bg"></div>
 <aside id="drawer" class="drawer" aria-hidden="true">
   <div class="drawer-h"><span class="drawer-title">Sınav Haftası Asistanı</span><button class="icon" id="drawerClose" title="Kapat">✕</button></div>
-  <button class="nav-item" data-nav="settings">Ayarlar</button>
+  <button class="nav-item nav-prof" data-nav="settings" title="Ayarlar"><span class="np-av" id="npAv">?</span><span class="np-tx"><b id="npName">Profil</b><small id="npSub">Ayarlar</small></span></button>
   <div class="nav-group g1">Çalışma</div>
   <button class="nav-item" data-nav="home">Ana sayfa</button>
   <button class="nav-item" data-nav="add">Kurul ekle</button>
@@ -1148,6 +1156,7 @@ const $ = id => document.getElementById(id);
 // ===== İngilizce sözlük (TR → EN). Anahtar: ekranda görünen metin (boşluklar sadeleştirilmiş).
 // {#} = sayı, {*} = herhangi bir metin. Yeni Türkçe metin eklersen buraya İngilizcesini de ekle.
 const EN = {
+"Profil":"Profile","{#} kurul · {#} rozet · Ayarlar":"{#} blocks · {#} badges · Settings","{#} kurul · Ayarlar":"{#} blocks · Settings","{#} rozet · Ayarlar":"{#} badges · Settings",
 "Elle plana göre değerlendirme":"Assessment by manual plan","Elle plan kullanıldığında “Yetişir mi?” değerlendirmesi, günlere eklenmemiş konulara ve fazla dolu günlere göre yapılır.":"With a manual plan, the “Will I make it?” assessment is based on topics not yet placed on days and overloaded days.",
 "Daha sade ana sayfa":"Simpler home page","İstatistik, rozetler ve sık sorulan sorular “Daha fazla” altında toplandı; “Notlar & slaytlar” bölümünün adı “Paylaşılan linkler” oldu.":"Stats, badges and FAQ are grouped under “More”; the “Notes & slides” section is now called “Shared links”.",
 "Slayt notları":"Slide notes","Notlar sitenin temasıyla açılır; testler tek tek sıfırlanır.":"Notes open in the site's theme; tests are reset one by one.",
@@ -2567,7 +2576,7 @@ function renderStats(){
     <div class="st-bars">${days.map((d,i)=>`<div class="st-col ${toISO(d)===tIso?"today":""}" title="${fmtH(vals[i])}"><div class="st-v">${vals[i]?(Math.round(vals[i]*10)/10).toString().replace(".",","):""}</div><div class="st-bar"><i style="height:${Math.round(vals[i]/max*100)}%"></i></div><div class="st-d">${d.toLocaleDateString(LOC(),{weekday:"short"})}</div></div>`).join("")}</div>
     <p class="muted st-note">Bugün kartında ✓ ya da Konular'da ilerleme işaretledikçe saatler buraya eklenir.</p>`;
 }
-function renderHome(){
+function renderHome(){ try{ renderNavProf(); }catch(e){}
   renderQuote();
   let body="", btns="";
   if(SA){
@@ -3013,7 +3022,11 @@ function tickCountdown(){
   n.innerHTML=`<div><b>${p.d}</b><small>gün</small></div><div><b>${pad(p.h)}</b><small>saat</small></div><div><b>${pad(p.m)}</b><small>dakika</small></div><div><b>${pad(p.s)}</b><small>saniye</small></div>`;
 }
 setInterval(()=>{ if(view==="kurul" && tab==="today") tickCountdown(); }, 1000);
-function render(){
+function renderNavProf(){ const nm=myName() || (isGuest&&isGuest() ? "Misafir" : "Profil"), a=$("npAv"); if(!a) return;
+  a.textContent=(nm.trim()[0]||"?").toLocaleUpperCase("tr"); $("npName").textContent=nm;
+  const k=(root.folders||[]).filter(f=>!f.archived && !f.isDefault).length, b=Object.keys(root.badges||{}).length;
+  $("npSub").textContent=[k?k+" kurul":"", b?b+" rozet":"", "Ayarlar"].filter(Boolean).join(" · "); }
+function render(){ try{ renderNavProf(); }catch(e){}
   if(!state) return;
   setTimeout(checkBadges, 0);
   applySettings(); renderFolders(); renderHome(); renderDrawer();
