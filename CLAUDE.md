@@ -12,11 +12,10 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - Yasin her işe **yeni sohbet** açar; başlangıç metni "Sohbet Başlatıcı" sayfasından gelir (https://claude.ai/artifact/496TrRXXLFD4CyT7qdwRwh, kenar çubuğunda sabitli). Bu notu + aşağıdaki "Son durum"u okuyup başla. Büyük dosyaların tamamını okuma, `grep -n` ile gereken yeri bul.
 - Yayınlanmamış işler `onizleme` dalında durur. Klonladıktan sonra `git fetch origin onizleme`; onizleme main'i içeriyorsa oradan devam et (`git checkout -B main origin/onizleme`).
 - Yasin **"bitti"** deyince: "Son durum"u güncelle (kalıcı bilgiyi ilgili bölüme taşı; yarım kalan/sıradaki işler en fazla 5 kısa madde; eskiyen maddeleri sil, notu şişirme), commit et, `git push origin main:onizleme` (0 kredi). Cevap tek satır: "Kaydedildi, yeni sohbete geçebilirsin."
-- **"yayınla"** deyince: `git push origin main` (Netlify, 15 kredi).
+- **"yayınla"** ya da **"release"** deyince: `git push origin main` (Netlify, 15 kredi). Bunu demediyse sadece onizleme.
 
 ## Son durum
-- v1.3.4 yayında (6 Ara): portal girişli Slayt notları sekmesi, haftalık çalışma planı, sadeleştirmeler (v1.3.3–1.3.4). **Yasin "yayınla" demeden yayınlama.**
-- v1.3.5 (slayt notları hesaba kaydedilir) onizleme'de, **yayınlanmadı**.
+- v1.3.5 yayında (6 Ara): portal girişli Slayt notları sekmesi, haftalık plan, sadeleştirmeler, notlar hesaba kaydedilir. **Yasin "yayınla"/"release" demeden yayınlama.**
 - Sıradaki: Kurul 3-4-5 notları için **varsayılan not şablonu** Yasin'le birlikte hazırlanacak (testler + yanlış defteri dahil).
 - Ayarlar ve giriş ekranı sadeleştirme açısından henüz gözden geçirilmedi.
 
@@ -28,6 +27,7 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 
 ## Kurul notları (v1.3.2)
 - Not sayfaları `notlar/kurul-N.html` (Yasin'in claude.ai not artifact'inin kopyası; testler, yanlışlar, terimler içinde). Kurul sayfasında 4. sekme "📘 Slayt notları" (`data-tab="notes"`, `#notesTab`): sekmede portal kartı + ENTER butonu (klavyede Enter da) → `openPortal()` tam ekran `#portal` (daire açılma animasyonu, iframe), sağ üstte ✕ / Esc / geri tuşu `closePortal()`; iframe geçmişe kayıt eklemesin diye src hazır yeni iframe konur, kapanışta `history.go`. Not sayfasında ☰ menü ≥900px solda hep açık (`/*SA-side*/` stili); eşleşme `kurulNo(ad)` ile `NOTES` (src) üzerinden.
+- **Kurul 2 kaynağı:** claude.ai artifact "Kurul 2 · Yasin" (https://claude.ai/artifact/WLQVvuee9FetniFyCzpCWF, slug `ed8ea268-aa54-40b5-b1fd-035c23255af4`); sitedeki kopya artifact sürümü `1796462926-caa0`. **Kural:** Kurul 2 notu güncellenince sitedeki kopyayı da güncelle ve sadece onizleme'ye at (`git push origin main:onizleme`); "release" denmedikçe yayınlama. Her SA sohbetinin başında `get_artifact` ile sürümü bu numarayla karşılaştır; farklıysa Yasin'e söyle ve HTML'i yüklemesini iste (2 MB, sohbete okutma), sonra script + build + onizleme, buradaki sürüm numarasını güncelle.
 - Ekleme/güncelleme: Yasin HTML'i yükler → `python3 extras/notlar-ekle.py DOSYA.html N "Kurul N - Slayt Notları"` → `python3 build.py`. Script devir notunu siler, başlığı koyar, localStorage anahtarlarını `kN:` önekiyle ayırır (kurullar karışmasın), `NOTES`'a ekler. Netlify build `notlar/*.html`'i dist'e kopyalar. Bulut senkronu (claude.use) burada çalışmaz; onun yerine v1.3.5'ten beri not verisi hesaba kaydedilir: shim her değişiklikte `parent.saNoteSync()` çağırır → `pushNotes()` `kN:` anahtarlarını (Route/Pos/Dev/Acc/An hariç, `NOTE_SKIP`) `root.noteData={t,d}`e yazar → sunucu; `syncNotesIn()` (applyRemote + saPoll) daha yeni ise localStorage'a geri yazar (cihaz zamanı `sa-note-t:KOD`).
 
 ## Parçalar
