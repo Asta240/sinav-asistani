@@ -14,8 +14,8 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - Yasin **"bitti"** deyince: "Son durum"u güncelle (kalıcı bilgiyi ilgili bölüme taşı; yarım kalan/sıradaki işler en fazla 5 kısa madde; eskiyen maddeleri sil, notu şişirme), commit et, `git push origin main:onizleme` (0 kredi). Cevap tek satır: "Kaydedildi, yeni sohbete geçebilirsin."
 - **"yayınla"** ya da **"release"** deyince: `git push origin main` (Netlify, 15 kredi). Bunu demediyse sadece onizleme.
 ## Son durum
-- v1.3.7 yayında (6 Ara): yeni ana sayfa, alt menü, profil kartı, öneri kutusu, tema renkli arka plan + soluk çizimler. Yasin "yayınla"/"release" demeden yayınlama.
-- Kurul not şablonu Yasin'le birlikte yazılıyor (KURUL_PLAN.md). Not sayfası yeni düzeni önizlemede, Yasin'in onayını bekliyor.
+- v1.3.8 yayında (7 Ara): Kurul 2 notlarının yeni düzeni (`extras/notlar-duzen.py`) + güncel Kurul 2 notları (bakteri/immünoloji ağaçları). Yasin "yayınla"/"release" demeden yayınlama.
+- Kurul 3-4-5 not şablonu kuralları hazır: Asta240/sohbet-baslatici → `templates/KURUL_PLAN.md`; yeni kurullar doğrudan bu sitede, bu düzenle.
 - Önerildi, seçilmedi: notlar↔site bağlantısı (slayt bitince konu %, konudan nota 📘, yanlışlar plana, sınav sabahı listesi, seri); kurul sekmeleri kaydırınca sabit.
 - Ayarlar ve giriş ekranı sadeleştirme açısından henüz gözden geçirilmedi.
 
@@ -26,7 +26,7 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 
 ## Netlify kredi takibi
 - Her yayın (push to main) 15 kredi, ayda 300 → **ayda en fazla 20 yayın**. Her "release/yayınla"da aşağıya tarih + sürüm ekle, bu ayın sayısını say ve Yasin'e tek satır söyle: "Bu ay N yayın, X kredi kaldı". 16+ olunca uyar (son 4 hak), 20'de yayınlama, sor. Yeni ayda listeyi sıfırla (eski ayı tek satır özetle).
-- Aralık 2026: 6 Ara v1.3.1 · 6 Ara v1.3.2 · 6 Ara v1.3.4 · 6 Ara v1.3.5 · 6 Ara v1.3.7 (en az 5 yayın = 75 kredi, ≤225 kaldı; 6 Ara öncesi kayıt yok, Netlify panelinden kontrol edilebilir).
+- Aralık 2026: 6 Ara v1.3.1 · 6 Ara v1.3.2 · 6 Ara v1.3.4 · 6 Ara v1.3.5 · 6 Ara v1.3.7 · 7 Ara v1.3.8 (en az 6 yayın = 90 kredi, ≤210 kaldı; 6 Ara öncesi kayıt yok, Netlify panelinden kontrol edilebilir).
 
 ## Sadeleştirmeler (v1.3.1–1.3.4)
 - Kurul sayfası: tek "Başlarken" kutusu `renderSteps()` (`#kSteps`, adımlar + sekme açıklaması, bitince gizli; `#tabTip` artık kullanılmıyor), başlıkta sınav tarihi yok, Bugün kartında saat sayacı ve buton ipucu yok, boş planda "⚡ Otomatik plan yap / ✍️ Kendim seçeyim".
@@ -36,12 +36,12 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 
 ## Kurul notları (v1.3.2)
 - Not sayfaları `notlar/kurul-N.html` (Yasin'in claude.ai not artifact'inin kopyası; testler, yanlışlar, terimler içinde). Kurul sayfasında 4. sekme "📘 Slayt notları" (`data-tab="notes"`, `#notesTab`): sekmede portal kartı + ENTER butonu (klavyede Enter da) → `openPortal()` tam ekran `#portal` (daire açılma animasyonu, iframe), sağ üstte ✕ / Esc / geri tuşu `closePortal()`; iframe geçmişe kayıt eklemesin diye src hazır yeni iframe konur, kapanışta `history.go`. Not sayfasında ☰ menü ≥900px solda hep açık (`/*SA-side*/` stili); eşleşme `kurulNo(ad)` ile `NOTES` (src) üzerinden.
-- **Kurul 2 kaynağı:** Yasin'in bu (SA sohbetlerinin açıldığı) hesabındaki "Kurul 2" (`b5844eaf-9ae9-43b6-98af-d417ef69b9fb`, herkese açık, sürüm `1796484605-0582`) ve "Kurul 2 · Yasin" (`73d0ffcb-d475-4fd2-97fc-1a78a424744e`, sürüm `1796484575-5164`). Diğer hesaptaki Kurul 2 bunların aynısı; buradakiler güncellenince o da güncellenir. Sitedeki kopya diğer hesaptan yüklenen dosya (≈2 MB), bu hesaptakinden (≈1,9 MB) farklı olabilir. Diğer hesaptaki eski "Kurul 2 · Yasin" (WLQVvuee9FetniFyCzpCWF, `ed8ea268…`) **kaynak değil, ondan güncelleme yapma.**
+- **Kurul 2 kaynağı:** Yasin'in bu (SA sohbetlerinin açıldığı) hesabındaki "Kurul 2" (`b5844eaf-9ae9-43b6-98af-d417ef69b9fb`, herkese açık, sürüm `1796484605-0582`) ve "Kurul 2 · Yasin" (`73d0ffcb-d475-4fd2-97fc-1a78a424744e`, sürüm `1796484575-5164`). Diğer hesaptaki Kurul 2 bunların aynısı; buradakiler güncellenince o da güncellenir. Sitedeki kopya diğer hesaptan yüklenen dosya (7 Ara güncellendi, ≈2,3 MB), bu hesaptakinden (≈1,9 MB) farklı olabilir. Diğer hesaptaki eski "Kurul 2 · Yasin" (WLQVvuee9FetniFyCzpCWF, `ed8ea268…`) **kaynak değil, ondan güncelleme yapma.**
 - **Kural + otomatik güncelleme (dosya yükletmeden):** SA sohbeti başında `get_artifact 73d0ffcb-d475-4fd2-97fc-1a78a424744e` → sürüm yukarıdakinden farklıysa Yasin'e söyle ve: `read_file(slug, paths=["index.html"])` (sohbete okumaz, dosyayı diske kaydeder; çıktıdaki yolu kullan) → `python3 extras/notlar-ekle.py YOL 2 "Kurul 2 - Slayt Notları"` → `python3 build.py` → test → commit → `git push origin main:onizleme` → buradaki sürüm numaralarını güncelle. Sayfa açılamıyorsa (yanlış hesap) HTML yüklemesini iste. **"release"/"yayınla" denmedikçe yayınlama.**
 - Ekleme/güncelleme: Yasin HTML'i yükler → `python3 extras/notlar-ekle.py DOSYA.html N "Kurul N - Slayt Notları"` → `python3 build.py`. Script devir notunu siler, başlığı koyar, localStorage anahtarlarını `kN:` önekiyle ayırır (kurullar karışmasın), `NOTES`'a ekler. Netlify build `notlar/*.html`'i dist'e kopyalar. Bulut senkronu (claude.use) burada çalışmaz; onun yerine v1.3.5'ten beri not verisi hesaba kaydedilir: shim her değişiklikte `parent.saNoteSync()` çağırır → `pushNotes()` `kN:` anahtarlarını (Route/Pos/Dev/Acc/An hariç, `NOTE_SKIP`) `root.noteData={t,d}`e yazar → sunucu; `syncNotesIn()` (applyRemote + saPoll) daha yeni ise localStorage'a geri yazar (cihaz zamanı `sa-note-t:KOD`).
 
-## Not sayfası düzeni (KURUL_PLAN 5. adım, önizlemede)
-- `extras/notlar-duzen.py notlar/kurul-N.html`: not sayfasına site düzenini uygular (yan menü ikonlu Ana sayfa/Slaytlar/Testler/Terimler + Ayarlar>Yedek, ana sayfada renkli büyük kutucuklar → kaldığın yerden → ilerleme, üst çubukta sadece küçük ‹ geri (sayfa geçmişi), sade slayt menüsü (bölüm numaraları + slayt kartları), tek kart slayt başlığı, son bölümde "Testine geç / Sonraki slayt"). `notlar-ekle.py` her güncellemede bunu kendisi çağırır; kaynak değişip bir parça bulunamazsa "UYARI" yazar.
+## Not sayfası düzeni (KURUL_PLAN 5. adım)
+- `extras/notlar-duzen.py notlar/kurul-N.html` (v1.3.8'de yayında): not sayfasına site düzenini uygular (yan menü ikonlu Ana sayfa/Slaytlar/Testler/Terimler + Ayarlar>Yedek, ana sayfada renkli büyük kutucuklar → kaldığın yerden → ilerleme, üst çubukta sadece küçük ‹ geri (sayfa geçmişi), sade slayt menüsü (bölüm numaraları + slayt kartları), tek kart slayt başlığı, son bölümde "Testine geç / Sonraki slayt"). `notlar-ekle.py` her güncellemede bunu kendisi çağırır; kaynak değişip bir parça bulunamazsa "UYARI" yazar.
 - Plan dosyası: Asta240/sohbet-baslatici → `templates/KURUL_PLAN.md` (yeni kurul şablonu kuralları).
 
 ## Parçalar
