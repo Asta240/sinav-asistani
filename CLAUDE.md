@@ -20,6 +20,11 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - Kurul 2: bu hesaptaki sayfayı doğrudan çekip siteye koyma + Kurul 2 sohbetinin "bitti"de önizlemeyi kendisi güncellemesi başka sohbette konuşuluyor (kaynak: bu hesaptaki Kurul 2).
 - Ayarlar ve giriş ekranı sadeleştirme açısından henüz gözden geçirilmedi.
 
+## Yeni düzen (v1.3.6–1.3.7, onizleme'de)
+- Arka plan: `html{background:var(--bg)}` + `body::before` çimen/yeşil bulanık lekeler (sabit, blur). Kartlar hafif saydam.
+- Ana sayfa: `#homeHello` selamlama (renderQuote yazar, ad `capName()` ile baş harf büyük), `#homeContinue.v2` ilerleme halkası (`.cont-ring --p`), sıra CSS `order`; ≥1000px iki sütun grid. `#homeSugg` öneri kutusu → `POST /api/library {action:"request",kurul:"💡 Öneri"}` (admin "Kurul istekleri ve öneriler").
+- Menü: profil kartı `.nav-prof` (`renderNavProf`), "Kurul ekle" menüden kalktı (Kurullarım'da `.trk-add`), Arşiv Kurullarım'da sekme (`.trk-seg`), SSS → "Yardım" (sürüm notları butonu içinde). Telefonda alt menü `#tabbar` (`data-tb`, `data-tbplan` → aktif kurulun Çalışma planı), vurgu `body[data-view]` ile.
+
 ## Netlify kredi takibi
 - Her yayın (push to main) 15 kredi, ayda 300 → **ayda en fazla 20 yayın**. Her "release/yayınla"da aşağıya tarih + sürüm ekle, bu ayın sayısını say ve Yasin'e tek satır söyle: "Bu ay N yayın, X kredi kaldı". 16+ olunca uyar (son 4 hak), 20'de yayınlama, sor. Yeni ayda listeyi sıfırla (eski ayı tek satır özetle).
 - Aralık 2026: 6 Ara v1.3.1 · 6 Ara v1.3.2 · 6 Ara v1.3.4 · 6 Ara v1.3.5 (en az 4 yayın = 60 kredi; 6 Ara öncesi kayıt yok, Netlify panelinden kontrol edilebilir).
