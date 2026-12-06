@@ -15,13 +15,13 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - **"yayınla"** ya da **"release"** deyince: `git push origin main` (Netlify, 15 kredi). Bunu demediyse sadece onizleme.
 
 ## Son durum
-- v1.3.5 yayında (6 Ara): portal girişli Slayt notları sekmesi, haftalık plan, sadeleştirmeler, notlar hesaba kaydedilir. **Yasin "yayınla"/"release" demeden yayınlama.**
-- Sıradaki: Kurul 3-4-5 notları için **varsayılan not şablonu** Yasin'le birlikte hazırlanacak (testler + yanlış defteri dahil).
-- Kurul 2: bu hesaptaki sayfayı doğrudan çekip siteye koyma + Kurul 2 sohbetinin "bitti"de önizlemeyi kendisi güncellemesi başka sohbette konuşuluyor (kaynak: bu hesaptaki Kurul 2).
+- v1.3.5 yayında. **v1.3.6–1.3.7 onizleme'de, yayınlanmadı** (yeni ana sayfa, alt menü, profil kartı, öneri kutusu, tema renkli arka plan + soluk çizimler). Yasin "yayınla"/"release" demeden yayınlama.
+- Sıradaki: Kurul 3-4-5 notları için **varsayılan not şablonu** Yasin'le birlikte (testler + yanlış defteri dahil).
+- Önerildi, seçilmedi: notlar↔site bağlantısı (slayt bitince konu %, konudan nota 📘, yanlışlar plana, sınav sabahı listesi, seri); kurul sekmeleri kaydırınca sabit.
 - Ayarlar ve giriş ekranı sadeleştirme açısından henüz gözden geçirilmedi.
 
 ## Yeni düzen (v1.3.6–1.3.7, onizleme'de)
-- Arka plan: `html{background:var(--bg)}` + `body::before` bulanık lekeler, renkleri renk temasından (`--k`/`--kl`, otomatikte bölüme göre değişir). Kartlar hafif saydam.
+- Arka plan: `html{background:var(--bg)}` + `body::after` soluk çizimler (kitap, kalem, stetoskop…, SVG mask, `--k` renginde) + `body::before` bulanık lekeler, renkleri renk temasından (`--k`/`--kl`, otomatikte bölüme göre değişir). Kartlar hafif saydam.
 - Ana sayfa: `#homeHello` selamlama (renderQuote yazar, ad `capName()` ile baş harf büyük), `#homeContinue.v2` ilerleme halkası (`.cont-ring --p`), sıra CSS `order`; ≥1000px iki sütun grid. `#homeSugg` öneri kutusu → `POST /api/library {action:"request",kurul:"💡 Öneri"}` (admin "Kurul istekleri ve öneriler").
 - Menü: profil kartı `.nav-prof` (`renderNavProf`), "Kurul ekle" menüden kalktı (Kurullarım'da `.trk-add`), Arşiv Kurullarım'da sekme (`.trk-seg`), SSS → "Yardım" (sürüm notları butonu içinde). Telefonda alt menü `#tabbar` (`data-tb`, `data-tbplan` → aktif kurulun Çalışma planı), vurgu `body[data-view]` ile.
 
