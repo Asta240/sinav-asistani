@@ -402,6 +402,11 @@ main.hdiff .star{color:light-dark(#64748b,#9aa7b8);font-weight:700;opacity:.9}
 #list .li.sat[aria-current="true"]::before{content:"";position:absolute;left:-1px;top:8px;bottom:8px;width:3px;border-radius:3px;background:var(--agar)}
 #list .li.sat[aria-current="true"] svg{color:var(--agar)}
 .tb #navback{display:none!important}
+.tb .cur{flex:0 1 auto;max-width:min(480px,70%);height:32px;padding:0 12px 0 6px;gap:8px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:var(--ink);font:600 13.5px 'Source Sans 3',sans-serif;box-shadow:none}
+.tb .cur:hover{border-color:var(--agar)}
+.tb .cur .pn{background:color-mix(in srgb,var(--agar) 18%,transparent);color:var(--agar);border-radius:99px;padding:2px 8px;font-size:11.5px}
+.tb .cur::after{opacity:.5;font-size:10px}
+.tb .sbtn{margin-left:auto;width:32px;height:32px}
 .tb .nvb{width:30px;height:30px;font-size:17px;flex:none;opacity:.8}
 #navback[hidden]~.nvb{opacity:.25;pointer-events:none}
 .hcards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 14px}
