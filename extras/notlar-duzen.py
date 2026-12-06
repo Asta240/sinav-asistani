@@ -133,7 +133,7 @@ CSS = """<style>/*SA-duzen*/
 .hc b{font:800 21px Lexend;margin-top:14px}
 .hc span{font-size:13px;opacity:.9}
 .hc i{font-style:normal;font:700 11.5px Lexend;align-self:flex-start;background:rgba(255,255,255,.2);border-radius:99px;padding:3px 9px;margin-top:6px}
-.pghd{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 6px 10px;margin:12px 0 18px}
+.pghd{display:none}  /* Yasin: işe yaramıyor, kaldırıldı */
 .pghd .pgtop{background:none;margin:0;padding:6px 8px}
 .pghd .pgbar{margin:0 8px;height:4px;border-radius:99px}
 .pghd .pgbar i{border-radius:99px}
