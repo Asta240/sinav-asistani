@@ -6,15 +6,19 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 ## Önemli çalışma kuralları
 - **Yasin'in istemediği özelliği ekleme.** Bir şey eklemek gerekiyorsa önce sor ("ekleme demedim mi").
 - Cevaplar Türkçe, kısa, adım adım. Değişiklikten sonra ne değiştiğini maddelerle söyle.
-- Her değişikliği test et (headless Chrome + sahte API ile), sonra commit et; **push'u Yasin "yayınla" deyince yap** (Netlify her yayında 15 kredi yer). Netlify (ve Vercel) main'den otomatik yayınlar (~1 dk).
+- Her değişikliği test et (headless Chrome + sahte API ile), commit et ve main'e push et (Vercel). Netlify'a sadece "yayınla" ile `[yayinla]` commit'i gider.
+
+## Yayın düzeni (10 Ara 2026'dan beri)
+- **Kullanıcılar Vercel'i kullanır** (https://sinav-asistani-ten.vercel.app). Her iş test edilip `git push origin main` ile Vercel'e gider (kredisiz). `onizleme` dalı artık kullanılmıyor.
+- **Netlify sadece hocaya sunum** (https://sinav-asistani.netlify.app). `netlify.toml` `ignore`: son commit mesajında `[yayinla]` yoksa Netlify build'i atlar.
+- Yasin **"yayınla"/"release"** deyince: `git commit --allow-empty -m "[yayinla] vX.Y.Z"` + `git push origin main` → Netlify (15 kredi). Kredi takibi aşağıda.
 
 ## Sohbet düzeni (hak tasarrufu)
 - Yasin her işe **yeni sohbet** açar; başlangıç metni "Sohbet Başlatıcı" sayfasından gelir (https://claude.ai/artifact/496TrRXXLFD4CyT7qdwRwh, kenar çubuğunda sabitli). Bu notu + aşağıdaki "Son durum"u okuyup başla. Büyük dosyaların tamamını okuma, `grep -n` ile gereken yeri bul.
-- Yayınlanmamış işler `onizleme` dalında durur. Klonladıktan sonra `git fetch origin onizleme`; onizleme main'i içeriyorsa oradan devam et (`git checkout -B main origin/onizleme`).
-- Yasin **"bitti"** deyince: "Son durum"u güncelle (kalıcı bilgiyi ilgili bölüme taşı; yarım kalan/sıradaki işler en fazla 5 kısa madde; eskiyen maddeleri sil, notu şişirme), commit et, `git push origin main:onizleme` (0 kredi). Cevap tek satır: "Kaydedildi, yeni sohbete geçebilirsin."
-- **"yayınla"** ya da **"release"** deyince: `git push origin main` (Netlify, 15 kredi). Bunu demediyse sadece onizleme.
+- Yasin **"bitti"** deyince: "Son durum"u güncelle (kalıcı bilgiyi ilgili bölüme taşı; yarım kalan/sıradaki işler en fazla 5 kısa madde; eskiyen maddeleri sil, notu şişirme), commit et, `git push origin main` (Vercel, 0 kredi). Cevap tek satır: "Kaydedildi, yeni sohbete geçebilirsin."
 ## Son durum
-- v1.3.8 yayında (7 Ara): Kurul 2 notlarının yeni düzeni (`extras/notlar-duzen.py`) + güncel Kurul 2 notları (bakteri/immünoloji ağaçları). Yasin "yayınla"/"release" demeden yayınlama.
+- v1.3.9 (10 Ara) Vercel'de: Arşiv'de not hesaplayıcı (`renderCalc`, `root.calc`: kurul notu / yıl ortalaması / gereken not / final). Netlify'da hâlâ v1.3.8.
+- v1.3.8 Netlify'da (7 Ara): Kurul 2 notlarının yeni düzeni (`extras/notlar-duzen.py`) + güncel Kurul 2 notları (bakteri/immünoloji ağaçları). Yasin "yayınla"/"release" demeden yayınlama.
 - Kurul 3-4-5 not şablonu kuralları hazır: Asta240/sohbet-baslatici → `templates/KURUL_PLAN.md`; yeni kurullar doğrudan bu sitede, bu düzenle.
 - Önerildi, seçilmedi: notlar↔site bağlantısı (slayt bitince konu %, konudan nota 📘, yanlışlar plana, sınav sabahı listesi, seri); kurul sekmeleri kaydırınca sabit.
 - Ayarlar ve giriş ekranı sadeleştirme açısından henüz gözden geçirilmedi.
@@ -37,7 +41,7 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 ## Kurul notları (v1.3.2)
 - Not sayfaları `notlar/kurul-N.html` (Yasin'in claude.ai not artifact'inin kopyası; testler, yanlışlar, terimler içinde). Kurul sayfasında 4. sekme "📘 Slayt notları" (`data-tab="notes"`, `#notesTab`): sekmede portal kartı + ENTER butonu (klavyede Enter da) → `openPortal()` tam ekran `#portal` (daire açılma animasyonu, iframe), sağ üstte ✕ / Esc / geri tuşu `closePortal()`; iframe geçmişe kayıt eklemesin diye src hazır yeni iframe konur, kapanışta `history.go`. Not sayfasında ☰ menü ≥900px solda hep açık (`/*SA-side*/` stili); eşleşme `kurulNo(ad)` ile `NOTES` (src) üzerinden.
 - **Kurul 2 kaynağı:** Yasin'in bu (SA sohbetlerinin açıldığı) hesabındaki "Kurul 2" (`b5844eaf-9ae9-43b6-98af-d417ef69b9fb`, herkese açık, sürüm `1796484605-0582`) ve "Kurul 2 · Yasin" (`73d0ffcb-d475-4fd2-97fc-1a78a424744e`, sürüm `1796484575-5164`). Diğer hesaptaki Kurul 2 bunların aynısı; buradakiler güncellenince o da güncellenir. Sitedeki kopya diğer hesaptan yüklenen dosya (7 Ara güncellendi, ≈2,3 MB), bu hesaptakinden (≈1,9 MB) farklı olabilir. Diğer hesaptaki eski "Kurul 2 · Yasin" (WLQVvuee9FetniFyCzpCWF, `ed8ea268…`) **kaynak değil, ondan güncelleme yapma.**
-- **Kural + otomatik güncelleme (dosya yükletmeden):** SA sohbeti başında `get_artifact 73d0ffcb-d475-4fd2-97fc-1a78a424744e` → sürüm yukarıdakinden farklıysa Yasin'e söyle ve: `read_file(slug, paths=["index.html"])` (sohbete okumaz, dosyayı diske kaydeder; çıktıdaki yolu kullan) → `python3 extras/notlar-ekle.py YOL 2 "Kurul 2 - Slayt Notları"` → `python3 build.py` → test → commit → `git push origin main:onizleme` → buradaki sürüm numaralarını güncelle. Sayfa açılamıyorsa (yanlış hesap) HTML yüklemesini iste. **"release"/"yayınla" denmedikçe yayınlama.**
+- **Kural + otomatik güncelleme (dosya yükletmeden):** SA sohbeti başında `get_artifact 73d0ffcb-d475-4fd2-97fc-1a78a424744e` → sürüm yukarıdakinden farklıysa Yasin'e söyle ve: `read_file(slug, paths=["index.html"])` (sohbete okumaz, dosyayı diske kaydeder; çıktıdaki yolu kullan) → `python3 extras/notlar-ekle.py YOL 2 "Kurul 2 - Slayt Notları"` → `python3 build.py` → test → commit → `git push origin main` (Vercel) → buradaki sürüm numaralarını güncelle. Sayfa açılamıyorsa (yanlış hesap) HTML yüklemesini iste. Netlify için "yayınla" beklenir.
 - Ekleme/güncelleme: Yasin HTML'i yükler → `python3 extras/notlar-ekle.py DOSYA.html N "Kurul N - Slayt Notları"` → `python3 build.py`. Script devir notunu siler, başlığı koyar, localStorage anahtarlarını `kN:` önekiyle ayırır (kurullar karışmasın), `NOTES`'a ekler. Netlify build `notlar/*.html`'i dist'e kopyalar. Bulut senkronu (claude.use) burada çalışmaz; onun yerine v1.3.5'ten beri not verisi hesaba kaydedilir: shim her değişiklikte `parent.saNoteSync()` çağırır → `pushNotes()` `kN:` anahtarlarını (Route/Pos/Dev/Acc/An hariç, `NOTE_SKIP`) `root.noteData={t,d}`e yazar → sunucu; `syncNotesIn()` (applyRemote + saPoll) daha yeni ise localStorage'a geri yazar (cihaz zamanı `sa-note-t:KOD`).
 
 ## Not sayfası düzeni (KURUL_PLAN 5. adım)
@@ -71,11 +75,6 @@ claude.ai artifact'lerini sadece Yasin'in kendi Claude hesabındaki bir oturum g
 - Görünümler: home · add (Kurul ekle) · settings · faq · kurul (sekmeler: today/topics/program). Menü: `#drawer`.
 - Kurul kodu: `encodeFolder/decodeFolder` (deflate-raw + base64url, `KRL1.`). Eşleştirme `matchFolder` kurul **numarasına** göre.
 - Ayarlar `root.settings`: verdict, count, prio, quote, attend, theme (varsayılan koyu).
-
-## Önizleme (kredisiz)
-- **Dec 2026 düzeni:** Netlify (main) = sunum sitesi, Vercel = Yasin'in kullandığı **alpha**. Vercel'de Production Branch `onizleme` yapılınca https://sinav-asistani-ten.vercel.app hep onizleme'yi gösterir.
-- Değişiklikleri önce `git push origin main:onizleme` ile **onizleme** dalına at → Vercel önizlemesi: https://sinav-asistani-git-onizleme-webteam7.vercel.app (VPN gerekir, aynı veritabanı). Netlify'a gitmez (0 kredi).
-- Yasin "yayınla" deyince `git push origin main` → Netlify (15 kredi).
 
 ## Ek özellikler
 - Takma ad: `root.profile.name` (kayıtta seçilir, ana sayfada ✏️). Kayıtta dil de seçilir.

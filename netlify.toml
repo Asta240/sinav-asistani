@@ -1,5 +1,7 @@
 # Netlify ayarları (vercel.app Türkiye'de engellendiği için site burada da yayınlanır)
+# Netlify = sadece hocaya sunum sitesi. Son commit mesajında [yayinla] yoksa build atlanır (kredi gitmesin).
 [build]
+  ignore = "! git log -1 --pretty=%B | grep -q '\\[yayinla\\]'"
   command = "mkdir -p dist && cp index.html manifest.webmanifest sw.js icon-192.png icon-512.png icon-maskable-512.png apple-touch-icon.png dist/ && mkdir -p dist/notlar && cp notlar/*.html dist/notlar/"
   publish = "dist"
   functions = "netlify/functions"
