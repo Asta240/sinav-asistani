@@ -73,6 +73,7 @@ claude.ai artifact'lerini sadece Yasin'in kendi Claude hesabındaki bir oturum g
 - Ayarlar `root.settings`: verdict, count, prio, quote, attend, theme (varsayılan koyu).
 
 ## Önizleme (kredisiz)
+- **Dec 2026 düzeni:** Netlify (main) = sunum sitesi, Vercel = Yasin'in kullandığı **alpha**. Vercel'de Production Branch `onizleme` yapılınca https://sinav-asistani-ten.vercel.app hep onizleme'yi gösterir.
 - Değişiklikleri önce `git push origin main:onizleme` ile **onizleme** dalına at → Vercel önizlemesi: https://sinav-asistani-git-onizleme-webteam7.vercel.app (VPN gerekir, aynı veritabanı). Netlify'a gitmez (0 kredi).
 - Yasin "yayınla" deyince `git push origin main` → Netlify (15 kredi).
 

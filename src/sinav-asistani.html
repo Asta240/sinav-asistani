@@ -783,6 +783,17 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 .trk-seg{display:inline-flex;padding:4px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
 .trk-seg button{background:none;border:0;color:var(--muted);padding:8px 14px;border-radius:9px;font-weight:700}
 .trk-seg button.on{background:var(--accent);color:#fff}.trk-seg button.on .muted{color:rgba(255,255,255,.8)}
+#calcBox{margin-top:22px}.calc h3{margin:0 0 2px}.calc-seg{margin:14px 0;flex-wrap:wrap}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:10px 0}
+.calc-grid label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--muted);font-weight:600}
+.calc-sub{margin:16px 0 8px;display:flex;flex-direction:column;gap:2px}
+.calc-rows .cr{display:grid;grid-template-columns:minmax(0,1fr) 84px 84px 38px;gap:6px;margin-bottom:6px;align-items:center}
+.calc-rows .cr-h{font-size:12px;color:var(--muted);font-weight:600;margin-bottom:2px}.calc-rows .cr button{padding:8px 0}
+.calc-add{margin-top:4px}.calc-note{font-size:12.5px;margin:8px 0 0}
+.calc-res{margin-top:16px}.calc-outs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.calc-out{background:var(--accent-soft);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.calc-out span{font-size:12.5px;color:var(--muted);font-weight:600}.calc-out b{font-size:22px}.calc-out.big b{font-size:30px;color:var(--accent)}
+.calc-st{margin:10px 0 0;font-weight:700}.calc-st.good{color:var(--good)}.calc-st.bad{color:var(--bad)}
 .trk-add{font-weight:700}
 #navArch,#navArchLbl,#navUpd{display:none!important}
 #tabbar{display:none}
@@ -1074,6 +1085,7 @@ table.wk td.tdy .cell{box-shadow:0 0 0 2px var(--accent)}
   <div id="trackView" style="display:none">
     <div class="page-h"><h2 id="trackTitle">Kurullarım</h2><p class="muted" id="trackSub">Takip ettiğin kurullar. Birine bas, kurul sayfası açılsın.</p></div>
     <div id="trackList"></div>
+    <div id="calcBox" style="display:none"></div>
   </div>
   <div id="portal" hidden><div class="pt-splash"><div class="pt-rings"><i></i><i></i></div><div class="pt-ic">📘</div><b class="pt-t"></b><span class="pt-s">Notlara giriliyor…</span></div>
     <iframe class="pt-frame" title="Slayt notları"></iframe><button class="pt-x" data-pexit="1" aria-label="Notlardan çık" title="Çık (Esc)">✕</button></div>
@@ -1206,6 +1218,7 @@ const $ = id => document.getElementById(id);
 // ===== İngilizce sözlük (TR → EN). Anahtar: ekranda görünen metin (boşluklar sadeleştirilmiş).
 // {#} = sayı, {*} = herhangi bir metin. Yeni Türkçe metin eklersen buraya İngilizcesini de ekle.
 const EN = {
+"🧮 Not hesaplayıcı":"🧮 Grade calculator","Kurul notunu, yıl ortalamanı ve finalden ne alman gerektiğini hesapla. Yazdıkların hesabına kaydedilir.":"Calculate your block grade, yearly average and the final score you need. Your entries are saved to your account.","Kurul notu":"Block grade","Yıl ortalaması":"Yearly average","Gereken not":"Required grade","Final":"Final","Teorik soru sayısı":"Theory questions","Yanlış sayısı":"Wrong answers","Uygulama sınavları":"Practical exams","Puan payı: dersin kurul notundaki puanı (ör. 8,49). Aldığın: o sınavdan yüzde kaç aldın.":"Points: the course's share of the block grade (e.g. 8.49). Score: your percentage on that exam.","Ders":"Course","Puan payı":"Points","Aldığın %":"Score %","+ Uygulama ekle":"+ Add practical","Uygulama yoksa teorik 100 puan üzerinden hesaplanır.":"With no practicals, theory counts for all 100 points.","Kurul":"Block","Ağırlık":"Weight","Notun":"Grade","+ Kurul ekle":"+ Add block","Ağırlık: kurulun AKTS'si ya da sistemdeki oranı (ör. 159/655 → 159). Hepsi eşitse 1 bırak. Notunu bilmediğin kurulu boş bırak.":"Weight: the block's ECTS or its ratio in the system (e.g. 159/655 → 159). Leave 1 if all are equal. Leave unknown grades empty.","Muafiyet sınırı":"Exemption threshold","Hedef ortalama":"Target average","Yıl içi ortalaman":"Your in-year average","Final notu":"Final score","Yıl içi oranı %":"In-year weight %","Final barajı":"Final minimum","Geçme notu":"Passing grade","Yıl içi ortalamanı boş bırakırsan “Yıl ortalaması” sekmesindeki sonuç kullanılır.":"If left empty, the result from the “Yearly average” tab is used.","Uygulama":"Practical","Teorik":"Theory","Kurul notun":"Your block grade","✓ Muafiyet sınırının üstündesin":"✓ You are above the exemption threshold","Muafiyete":"You are","puan eksik":"points short of exemption","Notu girilmeyen kurullar hesaba katılmadı.":"Blocks without a grade were not included.","Kalan kurullarda ortalama":"Average needed in remaining blocks","gerekli":"required","Bu hedefe ulaşmak mümkün değil":"This target is not reachable","✓ Zaten hedefin üstündesin":"✓ You are already above the target","Yıl içinden gelen":"From in-year","Geçmek için gereken final":"Final needed to pass","mümkün değil":"not possible","Yılsonu notun":"Your year-end grade","Final barajının altında, kalıyorsun":"Below the final minimum, you fail","Geçme notunun altında":"Below the passing grade","✓ Geçiyorsun":"✓ You pass","Yıl içi ortalamanı yaz ya da “Yıl ortalaması” sekmesine notlarını gir.":"Enter your in-year average or fill in the “Yearly average” tab.","Notu boş kurul yok. “Yıl ortalaması” sekmesinde notunu bilmediğin kurulların notunu boş bırak.":"No block without a grade. In the “Yearly average” tab, leave unknown grades empty.","Not hesaplayıcı":"Grade calculator",
 "Öneri kutusu":"Suggestion box","Ana sayfadaki “Öneri ve şikayet” kutusundan siteyle ilgili fikirler doğrudan yöneticiye gönderilebilir.":"Ideas about the site can be sent straight to the admin from the “Suggestions & feedback” box on the home page.",
 "💡 Öneri ve şikayet":"💡 Suggestions & feedback","Siteyle ilgili fikrini ya da sorununu yaz, doğrudan yöneticiye gider.":"Write your idea or problem about the site; it goes straight to the admin.","Gönder":"Send","Önce bir şey yaz.":"Write something first.","Gönderiliyor…":"Sending…","Teşekkürler, yöneticiye iletildi ✓":"Thanks, sent to the admin ✓","Gönderilemedi.":"Couldn't send.","Bağlantı yok, sonra tekrar dene.":"No connection, try again later.","📮 Kurul istekleri ve öneriler":"📮 Block requests and suggestions",
 "Yeni ana sayfa":"New home page","Ana sayfa yeniden düzenlendi: selamlama başlığı, ilerleme halkalı “Devam et” kartı ve sayfanın renk temasına uyan ferah, bulanık arka plan.":"The home page was redesigned: a greeting header, a “Continue” card with a progress ring and a fresh, green-toned background.",
@@ -1770,6 +1783,8 @@ document.addEventListener("click", e=>{ const u=e.target.closest("#verFoot"); if
 // KURALLAR: yeni sürüm EN ÜSTE eklenir · bir sürümde en fazla 3 madde (4. madde yeni yama sürümü açar: v1.0.1, v1.0.2…)
 // Kullanıcı görmediği sürümü açılışta bir kez görür; "Anladım" deyince root.settings.seenVer kaydedilir (cihazlar arası).
 const UPDATE_LOG = [
+  { ver:"v1.3.9", date:"2026-12-10", items:[
+    ["YENİ","Not hesaplayıcı","Arşiv sayfasına not hesaplayıcı eklendi: kurul notu, ağırlıklı yıl ortalaması, hedef için gereken not ve final hesabı. Girilen değerler hesaba kaydedilir."]]},
   { ver:"v1.3.8", date:"2026-12-07", items:[
     ["YENİ","Slayt notlarında yeni düzen","Kurul 2 slayt notlarında ikonlu sekmeler (Ana sayfa, Slaytlar, Testler, Terimler, Yedek), renkli ana sayfa kutucukları ve sade bir slayt seçme menüsü."],
     ["YENİ","Testine geç","Bir slaytın son bölümünde doğrudan o slaytın testine ya da sonraki slayta geçilebilir."],
@@ -1895,7 +1910,7 @@ const UPDATE_LOG = [
 ];
 const LATEST = UPDATE_LOG[0].ver;
 // "YENİ" şeridi: özelliğin eklendiği sürüm çıktıktan sonraki 7 gün boyunca gösterilir
-const NEW_IN = { updlog:"v1.0.0", lang:"v1.0.1", stats:"v1.0.1", ics:"v1.0.1", pwa:"v1.0.2", today:"v1.0.2", badges:"v1.0.2", name:"v1.0.3", notes:"v1.0.3", board:"v1.0.4", countdown:"v1.1.0", focus:"v1.1.0", analysis:"v1.1.0", dayhours:"v1.2.0", auth:"v1.2.0", color:"v1.2.8" };
+const NEW_IN = { updlog:"v1.0.0", lang:"v1.0.1", stats:"v1.0.1", ics:"v1.0.1", pwa:"v1.0.2", today:"v1.0.2", badges:"v1.0.2", name:"v1.0.3", notes:"v1.0.3", board:"v1.0.4", countdown:"v1.1.0", focus:"v1.1.0", analysis:"v1.1.0", dayhours:"v1.2.0", auth:"v1.2.0", color:"v1.2.8", calc:"v1.3.9" };
 // Şerit: sürüm çıktıktan sonra 7 gün görünür; kullanıcı o yeni şeye bir kez basınca kaybolur (root.settings.seenNew)
 const newRib = k => { const v=UPDATE_LOG.find(x=>x.ver===NEW_IN[k]); const seen=root && root.settings && root.settings.seenNew && root.settings.seenNew[k];
   return v && !seen && (Date.now()-new Date(v.date+"T00:00").getTime()) < 7*864e5 ? `<span class="new-rib" data-rib="${k}">YENİ</span>` : ""; };
@@ -2387,7 +2402,87 @@ function renderDrawer(){
       : L.length ? `<div class="kc-grid">${L.map((f,i)=>kurulCard(f,i)).join("")}</div>` : `<p class="muted">${listSec==="arch"?"Arşivde kurul yok.":"Henüz kurul yok."}</p>`);
   $("navArch").style.display = arch.length ? "" : "none"; $("archCount").textContent = arch.length ? `(${arch.length})` : "";
   $("navArch").classList.toggle("on", view==="arch" || (view==="kurul" && !!(state&&state.archived)));
+  if($("calcBox")){ $("calcBox").style.display = listSec==="arch" ? "" : "none"; if(listSec==="arch" && !$("calcBox").contains(document.activeElement)) renderCalc(); }
 }
+// ---- Not hesaplayıcı (Arşiv sayfasında; veriler root.calc → hesaba kaydedilir) ----
+const CALC_TABS=[["kn","Kurul notu"],["yil","Yıl ortalaması"],["ger","Gereken not"],["fin","Final"]];
+function calcData(){ const c = root.calc = root.calc || {};
+  c.tab = c.tab || "kn";
+  c.kn = c.kn || {q:"100", w:"", prac:[]};
+  c.yil = c.yil || {rows:[1,2,3,4,5].map(i=>({n:i+". Kurul", w:"1", g:""})), muaf:"80"};
+  c.ger = c.ger || {hedef:"80"};
+  c.fin = c.fin || {yi:"60", ort:"", f:"", baraj:"50", gec:"60"};
+  return c; }
+const cNum = v => { if(v==null || String(v).trim()==="") return NaN; return parseFloat(String(v).replace(",", ".")); };
+const cFmt = x => isFinite(x) ? (Math.round(x*100)/100).toLocaleString("tr-TR",{maximumFractionDigits:2}) : "–";
+let calcSaveT=null;
+function calcSave(){ clearTimeout(calcSaveT); calcSaveT=setTimeout(save, 700); }
+function calcYil(c){ // ağırlıklı ortalama: sadece notu girilen kurullar
+  let sw=0, sg=0, swAll=0, rem=[];
+  c.yil.rows.forEach(r=>{ const w=cNum(r.w), g=cNum(r.g); const ww=isFinite(w)&&w>0?w:0; swAll+=ww; if(isFinite(g)){ sw+=ww; sg+=ww*g; } else if(ww) rem.push(r); });
+  return {avg: sw ? sg/sw : NaN, sw, sg, swAll, rem}; }
+function calcResult(){ const c=calcData(), t=c.tab;
+  const box = (lbl, val, sub, cls="") => `<div class="calc-out ${cls}"><span>${lbl}</span><b>${val}</b>${sub?`<small>${sub}</small>`:""}</div>`;
+  if(t==="kn"){ const k=c.kn; let P=0, got=0;
+    k.prac.forEach(p=>{ const pp=cNum(p.p), s=cNum(p.s); if(isFinite(pp)){ P+=pp; if(isFinite(s)) got+=pp*s/100; } });
+    const q=cNum(k.q), w=isFinite(cNum(k.w))?cNum(k.w):0, TP=100-P;
+    const teo = q>0 ? Math.max(0,(q-w))/q*TP : NaN;
+    return `<div class="calc-outs">${box("Uygulama", cFmt(got), `/ ${cFmt(P)}`)}${box("Teorik", cFmt(teo), `/ ${cFmt(TP)}`)}${box("Kurul notun", cFmt(got+teo), "/ 100", "big")}</div>`; }
+  const Y=calcYil(c);
+  if(t==="yil"){ const m=cNum(c.yil.muaf);
+    let st=""; if(isFinite(Y.avg) && isFinite(m)) st = Y.avg>=m ? `<p class="calc-st good">✓ Muafiyet sınırının üstündesin</p>` : `<p class="calc-st bad">Muafiyete <b>${cFmt(m-Y.avg)}</b> puan eksik</p>`;
+    return `<div class="calc-outs">${box("Yıl içi ortalaman", cFmt(Y.avg), "/ 100", "big")}</div>${st}${Y.rem.length && isFinite(Y.avg)?`<p class="muted calc-note">Notu girilmeyen kurullar hesaba katılmadı.</p>`:""}`; }
+  if(t==="ger"){ const h=cNum(c.ger.hedef);
+    if(!Y.rem.length) return `<p class="muted calc-note">Notu boş kurul yok. “Yıl ortalaması” sekmesinde notunu bilmediğin kurulların notunu boş bırak.</p>`;
+    if(!isFinite(h)) return "";
+    const need=(h*Y.swAll - Y.sg)/(Y.swAll - Y.sw);
+    const st = need>100 ? `<p class="calc-st bad">Bu hedefe ulaşmak mümkün değil</p>` : need<=0 ? `<p class="calc-st good">✓ Zaten hedefin üstündesin</p>` : "";
+    return `<div class="calc-outs">${box("Kalan kurullarda ortalama", cFmt(Math.max(0,need)), "gerekli", "big")}</div>${st}<p class="muted calc-note">Kalan kurullar: ${Y.rem.map(r=>esc(r.n||"?")).join(", ")}</p>`; }
+  if(t==="fin"){ const f=c.fin, yi=cNum(f.yi), ort=isFinite(cNum(f.ort))?cNum(f.ort):Y.avg, fn=cNum(f.f), br=cNum(f.baraj), gc=cNum(f.gec);
+    if(!isFinite(ort) || !isFinite(yi)) return `<p class="muted calc-note">Yıl içi ortalamanı yaz ya da “Yıl ortalaması” sekmesine notlarını gir.</p>`;
+    const fw=(100-yi)/100, part=ort*yi/100;
+    const needF = fw>0 ? Math.max(isFinite(br)?br:0, (gc-part)/fw) : NaN;
+    let out = box("Yıl içinden gelen", cFmt(part), `/ ${cFmt(yi)}`);
+    out += box("Geçmek için gereken final", needF>100?"–":cFmt(needF), needF>100?"mümkün değil":"/ 100", "big");
+    let st="";
+    if(isFinite(fn)){ const tot=part+fn*fw; out += box("Yılsonu notun", cFmt(tot), "/ 100");
+      st = isFinite(br)&&fn<br ? `<p class="calc-st bad">Final barajının altında, kalıyorsun</p>` : isFinite(gc)&&tot<gc ? `<p class="calc-st bad">Geçme notunun altında</p>` : `<p class="calc-st good">✓ Geçiyorsun</p>`; }
+    return `<div class="calc-outs">${out}</div>${st}`; }
+  return ""; }
+function calcBody(){ const c=calcData(), t=c.tab;
+  const fld = (lbl, path, val, ph="") => `<label>${lbl}<input type="text" inputmode="decimal" data-cf="${path}" value="${esc(val??"")}" placeholder="${ph}"></label>`;
+  if(t==="kn"){ const k=c.kn;
+    return `<div class="calc-grid">${fld("Teorik soru sayısı","kn.q",k.q,"100")}${fld("Yanlış sayısı","kn.w",k.w,"0")}</div>
+      <div class="calc-sub"><b>Uygulama sınavları</b><small class="muted">Puan payı: dersin kurul notundaki puanı (ör. 8,49). Aldığın: o sınavdan yüzde kaç aldın.</small></div>
+      <div class="calc-rows">${k.prac.length?`<div class="cr cr-h"><span>Ders</span><span>Puan payı</span><span>Aldığın %</span><span></span></div>`:""}
+      ${k.prac.map((p,i)=>`<div class="cr"><input type="text" data-cf="kn.prac.${i}.n" value="${esc(p.n)}" placeholder="Ders"><input type="text" inputmode="decimal" data-cf="kn.prac.${i}.p" value="${esc(p.p)}" placeholder="0"><input type="text" inputmode="decimal" data-cf="kn.prac.${i}.s" value="${esc(p.s)}" placeholder="100"><button class="ghost" data-cdel="kn.prac.${i}" aria-label="Sil">✕</button></div>`).join("")}</div>
+      <button class="ghost calc-add" data-cadd="prac">+ Uygulama ekle</button>
+      <p class="muted calc-note">Uygulama yoksa teorik 100 puan üzerinden hesaplanır.</p>`; }
+  if(t==="yil"||t==="ger"){ const y=c.yil;
+    const rows = `<div class="calc-rows"><div class="cr cr-h"><span>Kurul</span><span>Ağırlık</span><span>Notun</span><span></span></div>
+      ${y.rows.map((r,i)=>`<div class="cr"><input type="text" data-cf="yil.rows.${i}.n" value="${esc(r.n)}" placeholder="Kurul"><input type="text" inputmode="decimal" data-cf="yil.rows.${i}.w" value="${esc(r.w)}" placeholder="1"><input type="text" inputmode="decimal" data-cf="yil.rows.${i}.g" value="${esc(r.g)}" placeholder="–"><button class="ghost" data-cdel="yil.rows.${i}" aria-label="Sil">✕</button></div>`).join("")}</div>
+      <button class="ghost calc-add" data-cadd="row">+ Kurul ekle</button>
+      <p class="muted calc-note">Ağırlık: kurulun AKTS'si ya da sistemdeki oranı (ör. 159/655 → 159). Hepsi eşitse 1 bırak. Notunu bilmediğin kurulu boş bırak.</p>`;
+    return t==="yil" ? `${rows}<div class="calc-grid">${fld("Muafiyet sınırı","yil.muaf",y.muaf,"80")}</div>`
+      : `<div class="calc-grid">${fld("Hedef ortalama","ger.hedef",c.ger.hedef,"80")}</div>${rows}`; }
+  if(t==="fin"){ const f=c.fin, Y=calcYil(c);
+    return `<div class="calc-grid">${fld("Yıl içi ortalaman","fin.ort",f.ort,isFinite(Y.avg)?cFmt(Y.avg):"")}${fld("Final notu","fin.f",f.f,"–")}${fld("Yıl içi oranı %","fin.yi",f.yi,"60")}${fld("Final barajı","fin.baraj",f.baraj,"50")}${fld("Geçme notu","fin.gec",f.gec,"60")}</div>
+      <p class="muted calc-note">Yıl içi ortalamanı boş bırakırsan “Yıl ortalaması” sekmesindeki sonuç kullanılır.</p>`; }
+  return ""; }
+function renderCalc(){ const el=$("calcBox"); if(!el) return; const c=calcData();
+  el.innerHTML = `<div class="card calc"><div class="calc-h"><div><h3>🧮 Not hesaplayıcı${newRib("calc")}</h3><small class="muted">Kurul notunu, yıl ortalamanı ve finalden ne alman gerektiğini hesapla. Yazdıkların hesabına kaydedilir.</small></div></div>
+    <div class="trk-seg calc-seg">${CALC_TABS.map(([v,l])=>`<button data-ctab="${v}" class="${c.tab===v?"on":""}">${l}</button>`).join("")}</div>
+    <div class="calc-body">${calcBody()}</div><div id="calcRes" class="calc-res">${calcResult()}</div></div>`; }
+function calcPath(path){ const ks=path.split("."); let o=calcData(); for(let i=0;i<ks.length-1;i++) o=o[ks[i]]; return [o, ks[ks.length-1]]; }
+(function(){ const box=()=>$("calcBox");
+  document.addEventListener("input", e=>{ const inp=e.target.closest?.("[data-cf]"); if(!inp || !box().contains(inp)) return; const [o,k]=calcPath(inp.dataset.cf); o[k]=inp.value; $("calcRes").innerHTML=calcResult(); calcSave(); });
+  document.addEventListener("click", e=>{ const b=e.target.closest?.("[data-ctab],[data-cadd],[data-cdel]"); if(!b || !box().contains(b)) return; const c=calcData(); markNewSeen("calc");
+    if(b.dataset.ctab) c.tab=b.dataset.ctab;
+    else if(b.dataset.cadd==="prac") c.kn.prac.push({n:"",p:"",s:""});
+    else if(b.dataset.cadd==="row") c.yil.rows.push({n:(c.yil.rows.length+1)+". Kurul", w:"1", g:""});
+    else if(b.dataset.cdel){ const [o,k]=calcPath(b.dataset.cdel); o.splice(+k,1); }
+    renderCalc(); calcSave(); });
+})();
 // ---- Saat başı değişen söz (CardiacAI) ----
 const QUOTES = [
   "Bugün okuduğun her sayfa, yarın bir hastanın güvendiği bilgi olacak.",
