@@ -9,7 +9,8 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - Her değişikliği test et (headless Chrome + sahte API ile), commit et ve main'e push et (Vercel). Netlify'a sadece "yayınla" ile `[yayinla]` commit'i gider.
 
 ## Yayın düzeni (10 Ara 2026'dan beri)
-- **Kullanıcılar Vercel'i kullanır** (https://sinav-asistani-ten.vercel.app). Her iş test edilip `git push origin main` ile Vercel'e gider (kredisiz). `onizleme` dalı artık kullanılmıyor.
+- **Kullanıcılar Vercel'i kullanır** (https://sinav-asistani-ten.vercel.app). Her iş test edilip `git push origin main` ile Vercel'e gider (kredisiz). `onizleme` dalı silindi (15 Ara), kullanılmıyor; önizleme yok, iş direkt main'e.
+- İki site **aynı Upstash veritabanını** kullanır (15 Ara kontrol: /api/library ve /api/notes aynı) → hesaplar, kurullar, notlar ortak; aktarma gerekmez.
 - **Netlify sadece hocaya sunum** (https://sinav-asistani.netlify.app). `netlify.toml` `ignore`: son commit mesajında `[yayinla]` yoksa Netlify build'i atlar.
 - Yasin **"yayınla"/"release"** deyince: `git commit --allow-empty -m "[yayinla] vX.Y.Z"` + `git push origin main` → Netlify (15 kredi). Kredi takibi aşağıda.
 
