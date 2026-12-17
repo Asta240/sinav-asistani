@@ -493,11 +493,12 @@ main.hdiff .star{color:light-dark(#64748b,#9aa7b8);font-weight:700;opacity:.9}
 
 <script>
 {
-const L=[];
-const S={};
+window.__LV=(function(){if(!/\.vercel\.app$/.test(location.hostname))return {};try{var x=new XMLHttpRequest();x.open('GET','https://raw.githubusercontent.com/Asta240/sinav-asistani/main/notlar-kaynak/kurul-3.json?t='+Date.now(),false);x.send();if(x.status==200)return JSON.parse(x.responseText)}catch(e){}return {}})();
+const L=window.__LV.L||[];
+const S=window.__LV.S||{};
 const tags={cok:['t-cok','Çok önemli'],sinav:['t-sinav','Sınavlık'],mantik:['t-mantik','Mantığını anla'],cizik:['t-cizik','Slaytta üstü çizili']};
 const main=document.getElementById('main'),side=document.getElementById('side'),scrim=document.getElementById('scrim'),list=document.getElementById('list'),tb=document.querySelector('.tb');
-const Q={};
+const Q=window.__LV.Q||{};
 addEventListener('scroll',()=>{const d=document.documentElement;const m=d.scrollHeight-innerHeight;document.getElementById('bar').style.width=(m>40?scrollY/m*100:0)+'%'},{passive:true});
 const st=x=>x.replace(/★ ?/g,'<span class="star" title="kesin bil">★</span> ');
 const sec=(s,i,lid)=>{
@@ -594,7 +595,7 @@ pkEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retur
  if(b.dataset.hs){closePick();location.hash=b.dataset.hs;return}
  if(b.dataset.l!==undefined){closePick();savePos();if(b.dataset.l!==curId())location.hash=b.dataset.l;return}
  if(b.dataset.pg!==undefined){closePick();gotoPg(+b.dataset.pg);return}});
-const TM=[];
+const TM=window.__LV.TM||[];
 let tmTyped='',tmMode='list',tmLes=0,tmDeck=[],tmI=0,tmOk=0,tmBad=0,tmShow=false,tmQ='';
 const tmPool=()=>TM.filter(x=>!tmLes||x[0]===tmLes);
 const tmShuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
