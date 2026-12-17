@@ -793,6 +793,9 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 .calc-res{margin-top:16px}.calc-outs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
 .calc-out{background:var(--accent-soft);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
 .calc-out span{font-size:12.5px;color:var(--muted);font-weight:600}.calc-out b{font-size:22px}.calc-out.big b{font-size:30px;color:var(--accent)}
+.calc-h{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.calc-set{padding:6px 10px}
+.calc-wz{margin-top:14px}.calc-wz h4{margin:4px 0 12px;font-size:17px}.calc-wz-ch{display:flex;gap:8px;flex-wrap:wrap}.calc-wz-ch button.on{outline:2px solid var(--accent)}
+.calc-wz-nav{display:flex;gap:8px;justify-content:space-between;margin-top:14px}.calc-wz-nav:empty{display:none}
 .calc-st{margin:10px 0 0;font-weight:700}.calc-st.good{color:var(--good)}.calc-st.bad{color:var(--bad)}
 .trk-add{font-weight:700}
 #navArch,#navArchLbl,#navUpd{display:none!important}
@@ -1219,7 +1222,7 @@ const $ = id => document.getElementById(id);
 // ===== İngilizce sözlük (TR → EN). Anahtar: ekranda görünen metin (boşluklar sadeleştirilmiş).
 // {#} = sayı, {*} = herhangi bir metin. Yeni Türkçe metin eklersen buraya İngilizcesini de ekle.
 const EN = {
-"🧮 Not hesaplayıcı":"🧮 Grade calculator","Kurul notunu, yıl ortalamanı ve finalden ne alman gerektiğini hesapla. Yazdıkların hesabına kaydedilir.":"Calculate your block grade, yearly average and the final score you need. Your entries are saved to your account.","Kurul notu":"Block grade","Yıl ortalaması":"Yearly average","Gereken not":"Required grade","Final":"Final","Teorik soru sayısı":"Theory questions","Yanlış sayısı":"Wrong answers","Uygulama sınavları":"Practical exams","Puan payı: dersin kurul notundaki puanı (ör. 8,49). Aldığın: o sınavdan yüzde kaç aldın.":"Points: the course's share of the block grade (e.g. 8.49). Score: your percentage on that exam.","Ders":"Course","Puan payı":"Points","Aldığın %":"Score %","+ Uygulama ekle":"+ Add practical","Uygulama yoksa teorik 100 puan üzerinden hesaplanır.":"With no practicals, theory counts for all 100 points.","Kurul":"Block","Ağırlık":"Weight","Notun":"Grade","+ Kurul ekle":"+ Add block","Ağırlık: kurulun AKTS'si ya da sistemdeki oranı (ör. 159/655 → 159). Hepsi eşitse 1 bırak. Notunu bilmediğin kurulu boş bırak.":"Weight: the block's ECTS or its ratio in the system (e.g. 159/655 → 159). Leave 1 if all are equal. Leave unknown grades empty.","Muafiyet sınırı":"Exemption threshold","Hedef ortalama":"Target average","Yıl içi ortalaman":"Your in-year average","Final notu":"Final score","Yıl içi oranı %":"In-year weight %","Final barajı":"Final minimum","Geçme notu":"Passing grade","Yıl içi ortalamanı boş bırakırsan “Yıl ortalaması” sekmesindeki sonuç kullanılır.":"If left empty, the result from the “Yearly average” tab is used.","Uygulama":"Practical","Teorik":"Theory","Kurul notun":"Your block grade","✓ Muafiyet sınırının üstündesin":"✓ You are above the exemption threshold","Muafiyete":"You are","puan eksik":"points short of exemption","Notu girilmeyen kurullar hesaba katılmadı.":"Blocks without a grade were not included.","Kalan kurullarda ortalama":"Average needed in remaining blocks","gerekli":"required","Bu hedefe ulaşmak mümkün değil":"This target is not reachable","✓ Zaten hedefin üstündesin":"✓ You are already above the target","Yıl içinden gelen":"From in-year","Geçmek için gereken final":"Final needed to pass","mümkün değil":"not possible","Yılsonu notun":"Your year-end grade","Final barajının altında, kalıyorsun":"Below the final minimum, you fail","Geçme notunun altında":"Below the passing grade","✓ Geçiyorsun":"✓ You pass","Yıl içi ortalamanı yaz ya da “Yıl ortalaması” sekmesine notlarını gir.":"Enter your in-year average or fill in the “Yearly average” tab.","Notu boş kurul yok. “Yıl ortalaması” sekmesinde notunu bilmediğin kurulların notunu boş bırak.":"No block without a grade. In the “Yearly average” tab, leave unknown grades empty.","Not hesaplayıcı":"Grade calculator",
+"🧮 Not hesaplayıcı":"🧮 Grade calculator","Kurul notunu, yıl ortalamanı ve finalden ne alman gerektiğini hesapla. Yazdıkların hesabına kaydedilir.":"Calculate your block grade, yearly average and the final score you need. Your entries are saved to your account.","Kurul notu":"Block grade","Yıl ortalaması":"Yearly average","Tıp fakültesinde misin?":"Are you in medical school?","Evet, tıp":"Yes, medicine","Hayır, başka bölüm":"No, another major","Tıpta not kurul sistemine göre, diğer bölümlerde ders sistemine göre hesaplanır.":"In medicine grades follow the block system; other majors use the course system.","Geçme notu kaç?":"What is the passing grade?","Finalsiz geçme (muafiyet) notu var mı?":"Is there a grade to pass without the final (exemption)?","Var":"Yes","Yok":"No","Finalsiz geçme notu":"Pass-without-final grade","Hedef ortalaman kaç?":"What is your target average?","Hedef ortalama":"Target average","İleri →":"Next →","← Geri":"← Back","Bitir ✓":"Finish ✓","{#} / 4":"{#} / 4","Ortalama":"Average","Ders":"Course","+ Ders ekle":"+ Add course","Kalan derslerde ortalama":"Average needed in remaining courses","Kalan dersler":"Remaining courses","Kalan kurullar":"Remaining blocks","Notu girilmeyen dersler hesaba katılmadı.":"Courses without a grade were not counted.","Notu boş ders yok. “Ortalama” sekmesinde notunu bilmediğin derslerin notunu boş bırak.":"No course is missing a grade. In the “Average” tab, leave blank the courses whose grade you don't know.","Yıl içi ortalamanı yaz ya da “Ortalama” sekmesine notlarını gir.":"Enter your in-term average or fill in the “Average” tab.","Ağırlık: dersin AKTS'si ya da kredisi. Hepsi eşitse 1 bırak. Notunu bilmediğin dersi boş bırak.":"Weight: the course's ECTS or credits. Leave 1 if all are equal. Leave blank a course whose grade you don't know.","Yıl içi ortalamanı boş bırakırsan “Ortalama” sekmesindeki sonuç kullanılır.":"If you leave your in-term average blank, the result from the “Average” tab is used.","Ortalamanı ve finalden ne alman gerektiğini hesapla. Yazdıkların hesabına kaydedilir.":"Calculate your average and what you need on the final. What you enter is saved to your account.","✓ Finalsiz geçiyorsun (sınır {*})":"✓ You pass without the final (threshold {*})","Not hesaplayıcı ayarları":"Grade calculator settings","Başka bölümler":"Other majors","Gereken not":"Required grade","Final":"Final","Teorik soru sayısı":"Theory questions","Yanlış sayısı":"Wrong answers","Uygulama sınavları":"Practical exams","Puan payı: dersin kurul notundaki puanı (ör. 8,49). Aldığın: o sınavdan yüzde kaç aldın.":"Points: the course's share of the block grade (e.g. 8.49). Score: your percentage on that exam.","Ders":"Course","Puan payı":"Points","Aldığın %":"Score %","+ Uygulama ekle":"+ Add practical","Uygulama yoksa teorik 100 puan üzerinden hesaplanır.":"With no practicals, theory counts for all 100 points.","Kurul":"Block","Ağırlık":"Weight","Notun":"Grade","+ Kurul ekle":"+ Add block","Ağırlık: kurulun AKTS'si ya da sistemdeki oranı (ör. 159/655 → 159). Hepsi eşitse 1 bırak. Notunu bilmediğin kurulu boş bırak.":"Weight: the block's ECTS or its ratio in the system (e.g. 159/655 → 159). Leave 1 if all are equal. Leave unknown grades empty.","Muafiyet sınırı":"Exemption threshold","Hedef ortalama":"Target average","Yıl içi ortalaman":"Your in-year average","Final notu":"Final score","Yıl içi oranı %":"In-year weight %","Final barajı":"Final minimum","Geçme notu":"Passing grade","Yıl içi ortalamanı boş bırakırsan “Yıl ortalaması” sekmesindeki sonuç kullanılır.":"If left empty, the result from the “Yearly average” tab is used.","Uygulama":"Practical","Teorik":"Theory","Kurul notun":"Your block grade","✓ Muafiyet sınırının üstündesin":"✓ You are above the exemption threshold","Muafiyete":"You are","puan eksik":"points short of exemption","Notu girilmeyen kurullar hesaba katılmadı.":"Blocks without a grade were not included.","Kalan kurullarda ortalama":"Average needed in remaining blocks","gerekli":"required","Bu hedefe ulaşmak mümkün değil":"This target is not reachable","✓ Zaten hedefin üstündesin":"✓ You are already above the target","Yıl içinden gelen":"From in-year","Geçmek için gereken final":"Final needed to pass","mümkün değil":"not possible","Yılsonu notun":"Your year-end grade","Final barajının altında, kalıyorsun":"Below the final minimum, you fail","Geçme notunun altında":"Below the passing grade","✓ Geçiyorsun":"✓ You pass","Yıl içi ortalamanı yaz ya da “Yıl ortalaması” sekmesine notlarını gir.":"Enter your in-year average or fill in the “Yearly average” tab.","Notu boş kurul yok. “Yıl ortalaması” sekmesinde notunu bilmediğin kurulların notunu boş bırak.":"No block without a grade. In the “Yearly average” tab, leave unknown grades empty.","Not hesaplayıcı":"Grade calculator",
 "Öneri kutusu":"Suggestion box","Ana sayfadaki “Öneri ve şikayet” kutusundan siteyle ilgili fikirler doğrudan yöneticiye gönderilebilir.":"Ideas about the site can be sent straight to the admin from the “Suggestions & feedback” box on the home page.",
 "💡 Öneri ve şikayet":"💡 Suggestions & feedback","Siteyle ilgili fikrini ya da sorununu yaz, doğrudan yöneticiye gider.":"Write your idea or problem about the site; it goes straight to the admin.","Gönder":"Send","Önce bir şey yaz.":"Write something first.","Gönderiliyor…":"Sending…","Teşekkürler, yöneticiye iletildi ✓":"Thanks, sent to the admin ✓","Gönderilemedi.":"Couldn't send.","Bağlantı yok, sonra tekrar dene.":"No connection, try again later.","📮 Kurul istekleri ve öneriler":"📮 Block requests and suggestions",
 "Yeni ana sayfa":"New home page","Ana sayfa yeniden düzenlendi: selamlama başlığı, ilerleme halkalı “Devam et” kartı ve sayfanın renk temasına uyan ferah, bulanık arka plan.":"The home page was redesigned: a greeting header, a “Continue” card with a progress ring and a fresh, green-toned background.",
@@ -1784,6 +1787,9 @@ document.addEventListener("click", e=>{ const u=e.target.closest("#verFoot"); if
 // KURALLAR: yeni sürüm EN ÜSTE eklenir · bir sürümde en fazla 3 madde (4. madde yeni yama sürümü açar: v1.0.1, v1.0.2…)
 // Kullanıcı görmediği sürümü açılışta bir kez görür; "Anladım" deyince root.settings.seenVer kaydedilir (cihazlar arası).
 const UPDATE_LOG = [
+  { ver:"v1.4.0", date:"2026-12-17", items:[
+    ["DEĞİŞİKLİK","Not hesaplayıcı ayarları","Not hesaplayıcı ilk açılışta bölümü (tıp ya da başka bölüm), geçme notunu, varsa finalsiz geçme notunu ve hedef ortalamayı sorar. Ayarlar ⚙️ butonuyla değiştirilebilir."],
+    ["DEĞİŞİKLİK","Başka bölümler","Tıp dışındaki bölümlerde hesaplayıcı kurul yerine ders sistemiyle çalışır."]]},
   { ver:"v1.3.9", date:"2026-12-10", items:[
     ["YENİ","Not hesaplayıcı","Arşiv sayfasına not hesaplayıcı eklendi: kurul notu, ağırlıklı yıl ortalaması, hedef için gereken not ve final hesabı. Girilen değerler hesaba kaydedilir."]]},
   { ver:"v1.3.8", date:"2026-12-07", items:[
@@ -2413,7 +2419,20 @@ function calcData(){ const c = root.calc = root.calc || {};
   c.yil = c.yil || {rows:[1,2,3,4,5].map(i=>({n:i+". Kurul", w:"1", g:""})), muaf:"80"};
   c.ger = c.ger || {hedef:"80"};
   c.fin = c.fin || {yi:"60", ort:"", f:"", baraj:"50", gec:"60"};
+  c.setup = c.setup || {done:false, step:0, gec:c.fin.gec, muaf:c.yil.muaf, hedef:c.ger.hedef};
+  if(!calcTip(c) && c.tab==="kn") c.tab="yil";
   return c; }
+const calcTip = c => (c.setup && c.setup.tip)!=="diger";
+const calcMuaf = c => !(c.setup && c.setup.muafVar===false);
+const calcTabs = c => calcTip(c) ? CALC_TABS : [["yil","Ortalama"],["ger","Gereken not"],["fin","Final"]];
+function calcSetupHTML(c){ const s=c.setup, st=s.step||0;
+  const fld = (lbl, path, val, ph) => `<div class="calc-grid"><label>${lbl}<input type="text" inputmode="decimal" data-cf="${path}" value="${esc(val??"")}" placeholder="${ph}"></label></div>`;
+  const nav = (next) => `<div class="calc-wz-nav">${st?`<button class="ghost" data-cwz="back">← Geri</button>`:""}${next||""}</div>`;
+  const q = (t, body) => `<div class="calc-wz"><small class="muted">${st+1} / 4</small><h4>${t}</h4>${body}</div>`;
+  if(st===0) return q("Tıp fakültesinde misin?", `<div class="calc-wz-ch"><button data-cwz="tip">Evet, tıp</button><button data-cwz="diger">Hayır, başka bölüm</button></div><p class="muted calc-note">Tıpta not kurul sistemine göre, diğer bölümlerde ders sistemine göre hesaplanır.</p>${nav()}`);
+  if(st===1) return q("Geçme notu kaç?", `${fld("Geçme notu","setup.gec",s.gec,"60")}${nav(`<button data-cwz="next">İleri →</button>`)}`);
+  if(st===2) return q("Finalsiz geçme (muafiyet) notu var mı?", `<div class="calc-wz-ch"><button data-cwz="muafvar" class="${s.muafVar===true?"on":""}">Var</button><button data-cwz="muafyok">Yok</button></div>${s.muafVar===true?fld("Finalsiz geçme notu","setup.muaf",s.muaf,"80"):""}${nav(s.muafVar===true?`<button data-cwz="next">İleri →</button>`:"")}`);
+  return q("Hedef ortalaman kaç?", `${fld("Hedef ortalama","setup.hedef",s.hedef,"80")}${nav(`<button data-cwz="done">Bitir ✓</button>`)}`); }
 const cNum = v => { if(v==null || String(v).trim()==="") return NaN; return parseFloat(String(v).replace(",", ".")); };
 const cFmt = x => isFinite(x) ? (Math.round(x*100)/100).toLocaleString("tr-TR",{maximumFractionDigits:2}) : "–";
 let calcSaveT=null;
@@ -2422,7 +2441,7 @@ function calcYil(c){ // ağırlıklı ortalama: sadece notu girilen kurullar
   let sw=0, sg=0, swAll=0, rem=[];
   c.yil.rows.forEach(r=>{ const w=cNum(r.w), g=cNum(r.g); const ww=isFinite(w)&&w>0?w:0; swAll+=ww; if(isFinite(g)){ sw+=ww; sg+=ww*g; } else if(ww) rem.push(r); });
   return {avg: sw ? sg/sw : NaN, sw, sg, swAll, rem}; }
-function calcResult(){ const c=calcData(), t=c.tab;
+function calcResult(){ const c=calcData(), t=c.tab, T=calcTip(c);
   const box = (lbl, val, sub, cls="") => `<div class="calc-out ${cls}"><span>${lbl}</span><b>${val}</b>${sub?`<small>${sub}</small>`:""}</div>`;
   if(t==="kn"){ const k=c.kn; let P=0, got=0;
     k.prac.forEach(p=>{ const pp=cNum(p.p), s=cNum(p.s); if(isFinite(pp)){ P+=pp; if(isFinite(s)) got+=pp*s/100; } });
@@ -2431,18 +2450,20 @@ function calcResult(){ const c=calcData(), t=c.tab;
     return `<div class="calc-outs">${box("Uygulama", cFmt(got), `/ ${cFmt(P)}`)}${box("Teorik", cFmt(teo), `/ ${cFmt(TP)}`)}${box("Kurul notun", cFmt(got+teo), "/ 100", "big")}</div>`; }
   const Y=calcYil(c);
   if(t==="yil"){ const m=cNum(c.yil.muaf);
-    let st=""; if(isFinite(Y.avg) && isFinite(m)) st = Y.avg>=m ? `<p class="calc-st good">✓ Muafiyet sınırının üstündesin</p>` : `<p class="calc-st bad">Muafiyete <b>${cFmt(m-Y.avg)}</b> puan eksik</p>`;
-    return `<div class="calc-outs">${box("Yıl içi ortalaman", cFmt(Y.avg), "/ 100", "big")}</div>${st}${Y.rem.length && isFinite(Y.avg)?`<p class="muted calc-note">Notu girilmeyen kurullar hesaba katılmadı.</p>`:""}`; }
+    let st=""; if(calcMuaf(c) && isFinite(Y.avg) && isFinite(m)) st = Y.avg>=m ? `<p class="calc-st good">✓ Muafiyet sınırının üstündesin</p>` : `<p class="calc-st bad">Muafiyete <b>${cFmt(m-Y.avg)}</b> puan eksik</p>`;
+    return `<div class="calc-outs">${box("Yıl içi ortalaman", cFmt(Y.avg), "/ 100", "big")}</div>${st}${Y.rem.length && isFinite(Y.avg)?`<p class="muted calc-note">${T?"Notu girilmeyen kurullar hesaba katılmadı.":"Notu girilmeyen dersler hesaba katılmadı."}</p>`:""}`; }
   if(t==="ger"){ const h=cNum(c.ger.hedef);
-    if(!Y.rem.length) return `<p class="muted calc-note">Notu boş kurul yok. “Yıl ortalaması” sekmesinde notunu bilmediğin kurulların notunu boş bırak.</p>`;
+    if(!Y.rem.length) return `<p class="muted calc-note">${T?"Notu boş kurul yok. “Yıl ortalaması” sekmesinde notunu bilmediğin kurulların notunu boş bırak.":"Notu boş ders yok. “Ortalama” sekmesinde notunu bilmediğin derslerin notunu boş bırak."}</p>`;
     if(!isFinite(h)) return "";
     const need=(h*Y.swAll - Y.sg)/(Y.swAll - Y.sw);
     const st = need>100 ? `<p class="calc-st bad">Bu hedefe ulaşmak mümkün değil</p>` : need<=0 ? `<p class="calc-st good">✓ Zaten hedefin üstündesin</p>` : "";
-    return `<div class="calc-outs">${box("Kalan kurullarda ortalama", cFmt(Math.max(0,need)), "gerekli", "big")}</div>${st}<p class="muted calc-note">Kalan kurullar: ${Y.rem.map(r=>esc(r.n||"?")).join(", ")}</p>`; }
+    return `<div class="calc-outs">${box(T?"Kalan kurullarda ortalama":"Kalan derslerde ortalama", cFmt(Math.max(0,need)), "gerekli", "big")}</div>${st}<p class="muted calc-note">${T?"Kalan kurullar":"Kalan dersler"}: ${Y.rem.map(r=>esc(r.n||"?")).join(", ")}</p>`; }
   if(t==="fin"){ const f=c.fin, yi=cNum(f.yi), ort=isFinite(cNum(f.ort))?cNum(f.ort):Y.avg, fn=cNum(f.f), br=cNum(f.baraj), gc=cNum(f.gec);
-    if(!isFinite(ort) || !isFinite(yi)) return `<p class="muted calc-note">Yıl içi ortalamanı yaz ya da “Yıl ortalaması” sekmesine notlarını gir.</p>`;
+    if(!isFinite(ort) || !isFinite(yi)) return `<p class="muted calc-note">${T?"Yıl içi ortalamanı yaz ya da “Yıl ortalaması” sekmesine notlarını gir.":"Yıl içi ortalamanı yaz ya da “Ortalama” sekmesine notlarını gir."}</p>`;
     const fw=(100-yi)/100, part=ort*yi/100;
     const needF = fw>0 ? Math.max(isFinite(br)?br:0, (gc-part)/fw) : NaN;
+    const mf=cNum(c.yil.muaf);
+    if(calcMuaf(c) && isFinite(mf) && ort>=mf) return `<div class="calc-outs">${box("Yıl içi ortalaman", cFmt(ort), "/ 100", "big")}</div><p class="calc-st good">✓ Finalsiz geçiyorsun (sınır ${cFmt(mf)})</p>`;
     let out = box("Yıl içinden gelen", cFmt(part), `/ ${cFmt(yi)}`);
     out += box("Geçmek için gereken final", needF>100?"–":cFmt(needF), needF>100?"mümkün değil":"/ 100", "big");
     let st="";
@@ -2450,7 +2471,7 @@ function calcResult(){ const c=calcData(), t=c.tab;
       st = isFinite(br)&&fn<br ? `<p class="calc-st bad">Final barajının altında, kalıyorsun</p>` : isFinite(gc)&&tot<gc ? `<p class="calc-st bad">Geçme notunun altında</p>` : `<p class="calc-st good">✓ Geçiyorsun</p>`; }
     return `<div class="calc-outs">${out}</div>${st}`; }
   return ""; }
-function calcBody(){ const c=calcData(), t=c.tab;
+function calcBody(){ const c=calcData(), t=c.tab, T=calcTip(c);
   const fld = (lbl, path, val, ph="") => `<label>${lbl}<input type="text" inputmode="decimal" data-cf="${path}" value="${esc(val??"")}" placeholder="${ph}"></label>`;
   if(t==="kn"){ const k=c.kn;
     return `<div class="calc-grid">${fld("Teorik soru sayısı","kn.q",k.q,"100")}${fld("Yanlış sayısı","kn.w",k.w,"0")}</div>
@@ -2460,27 +2481,39 @@ function calcBody(){ const c=calcData(), t=c.tab;
       <button class="ghost calc-add" data-cadd="prac">+ Uygulama ekle</button>
       <p class="muted calc-note">Uygulama yoksa teorik 100 puan üzerinden hesaplanır.</p>`; }
   if(t==="yil"||t==="ger"){ const y=c.yil;
-    const rows = `<div class="calc-rows"><div class="cr cr-h"><span>Kurul</span><span>Ağırlık</span><span>Notun</span><span></span></div>
-      ${y.rows.map((r,i)=>`<div class="cr"><input type="text" data-cf="yil.rows.${i}.n" value="${esc(r.n)}" placeholder="Kurul"><input type="text" inputmode="decimal" data-cf="yil.rows.${i}.w" value="${esc(r.w)}" placeholder="1"><input type="text" inputmode="decimal" data-cf="yil.rows.${i}.g" value="${esc(r.g)}" placeholder="–"><button class="ghost" data-cdel="yil.rows.${i}" aria-label="Sil">✕</button></div>`).join("")}</div>
-      <button class="ghost calc-add" data-cadd="row">+ Kurul ekle</button>
-      <p class="muted calc-note">Ağırlık: kurulun AKTS'si ya da sistemdeki oranı (ör. 159/655 → 159). Hepsi eşitse 1 bırak. Notunu bilmediğin kurulu boş bırak.</p>`;
-    return t==="yil" ? `${rows}<div class="calc-grid">${fld("Muafiyet sınırı","yil.muaf",y.muaf,"80")}</div>`
+    const rows = `<div class="calc-rows"><div class="cr cr-h"><span>${T?"Kurul":"Ders"}</span><span>Ağırlık</span><span>Notun</span><span></span></div>
+      ${y.rows.map((r,i)=>`<div class="cr"><input type="text" data-cf="yil.rows.${i}.n" value="${esc(r.n)}" placeholder="${T?"Kurul":"Ders"}"><input type="text" inputmode="decimal" data-cf="yil.rows.${i}.w" value="${esc(r.w)}" placeholder="1"><input type="text" inputmode="decimal" data-cf="yil.rows.${i}.g" value="${esc(r.g)}" placeholder="–"><button class="ghost" data-cdel="yil.rows.${i}" aria-label="Sil">✕</button></div>`).join("")}</div>
+      <button class="ghost calc-add" data-cadd="row">${T?"+ Kurul ekle":"+ Ders ekle"}</button>
+      <p class="muted calc-note">${T?"Ağırlık: kurulun AKTS'si ya da sistemdeki oranı (ör. 159/655 → 159). Hepsi eşitse 1 bırak. Notunu bilmediğin kurulu boş bırak.":"Ağırlık: dersin AKTS'si ya da kredisi. Hepsi eşitse 1 bırak. Notunu bilmediğin dersi boş bırak."}</p>`;
+    return t==="yil" ? `${rows}${calcMuaf(c)?`<div class="calc-grid">${fld("Finalsiz geçme notu","yil.muaf",y.muaf,"80")}</div>`:""}`
       : `<div class="calc-grid">${fld("Hedef ortalama","ger.hedef",c.ger.hedef,"80")}</div>${rows}`; }
   if(t==="fin"){ const f=c.fin, Y=calcYil(c);
     return `<div class="calc-grid">${fld("Yıl içi ortalaman","fin.ort",f.ort,isFinite(Y.avg)?cFmt(Y.avg):"")}${fld("Final notu","fin.f",f.f,"–")}${fld("Yıl içi oranı %","fin.yi",f.yi,"60")}${fld("Final barajı","fin.baraj",f.baraj,"50")}${fld("Geçme notu","fin.gec",f.gec,"60")}</div>
-      <p class="muted calc-note">Yıl içi ortalamanı boş bırakırsan “Yıl ortalaması” sekmesindeki sonuç kullanılır.</p>`; }
+      <p class="muted calc-note">${T?"Yıl içi ortalamanı boş bırakırsan “Yıl ortalaması” sekmesindeki sonuç kullanılır.":"Yıl içi ortalamanı boş bırakırsan “Ortalama” sekmesindeki sonuç kullanılır."}</p>`; }
   return ""; }
 function renderCalc(){ const el=$("calcBox"); if(!el) return; const c=calcData();
-  el.innerHTML = `<div class="card calc"><div class="calc-h"><div><h3>🧮 Not hesaplayıcı${newRib("calc")}</h3><small class="muted">Kurul notunu, yıl ortalamanı ve finalden ne alman gerektiğini hesapla. Yazdıkların hesabına kaydedilir.</small></div></div>
-    <div class="trk-seg calc-seg">${CALC_TABS.map(([v,l])=>`<button data-ctab="${v}" class="${c.tab===v?"on":""}">${l}</button>`).join("")}</div>
+  const head = `<div class="calc-h"><div><h3>🧮 Not hesaplayıcı${newRib("calc")}</h3><small class="muted">${calcTip(c)?"Kurul notunu, yıl ortalamanı ve finalden ne alman gerektiğini hesapla.":"Ortalamanı ve finalden ne alman gerektiğini hesapla."} Yazdıkların hesabına kaydedilir.</small></div>${c.setup.done?`<button class="ghost calc-set" data-cwz="reset" aria-label="Ayarlar">⚙️</button>`:""}</div>`;
+  if(!c.setup.done){ el.innerHTML = `<div class="card calc">${head}${calcSetupHTML(c)}</div>`; return; }
+  el.innerHTML = `<div class="card calc">${head}
+    <div class="trk-seg calc-seg">${calcTabs(c).map(([v,l])=>`<button data-ctab="${v}" class="${c.tab===v?"on":""}">${l}</button>`).join("")}</div>
     <div class="calc-body">${calcBody()}</div><div id="calcRes" class="calc-res">${calcResult()}</div></div>`; }
 function calcPath(path){ const ks=path.split("."); let o=calcData(); for(let i=0;i<ks.length-1;i++) o=o[ks[i]]; return [o, ks[ks.length-1]]; }
 (function(){ const box=()=>$("calcBox");
-  document.addEventListener("input", e=>{ const inp=e.target.closest?.("[data-cf]"); if(!inp || !box().contains(inp)) return; const [o,k]=calcPath(inp.dataset.cf); o[k]=inp.value; $("calcRes").innerHTML=calcResult(); calcSave(); });
-  document.addEventListener("click", e=>{ const b=e.target.closest?.("[data-ctab],[data-cadd],[data-cdel]"); if(!b || !box().contains(b)) return; const c=calcData(); markNewSeen("calc");
-    if(b.dataset.ctab) c.tab=b.dataset.ctab;
+  document.addEventListener("input", e=>{ const inp=e.target.closest?.("[data-cf]"); if(!inp || !box().contains(inp)) return; const [o,k]=calcPath(inp.dataset.cf); o[k]=inp.value; const r=$("calcRes"); if(r) r.innerHTML=calcResult(); calcSave(); });
+  document.addEventListener("click", e=>{ const b=e.target.closest?.("[data-ctab],[data-cadd],[data-cdel],[data-cwz]"); if(!b || !box().contains(b)) return; const c=calcData(); markNewSeen("calc");
+    const s=c.setup, z=b.dataset.cwz;
+    if(z==="tip"||z==="diger"){ s.tip=z; s.step=1; }
+    else if(z==="next") s.step=(s.step||0)+1;
+    else if(z==="back") s.step=Math.max(0,(s.step||0)-1);
+    else if(z==="muafvar") s.muafVar=true;
+    else if(z==="muafyok"){ s.muafVar=false; s.step=3; }
+    else if(z==="reset"){ s.done=false; s.step=0; }
+    else if(z==="done"){ s.done=true; c.fin.gec=s.gec||"60"; c.yil.muaf=s.muafVar?(s.muaf||""):""; c.ger.hedef=s.hedef||"";
+      const tip=calcTip(c); c.yil.rows.forEach(r=>{ r.n=String(r.n||"").replace(tip?/^(\d+)\. Ders$/:/^(\d+)\. Kurul$/, tip?"$1. Kurul":"$1. Ders"); });
+      if(!tip && c.tab==="kn") c.tab="yil"; }
+    else if(b.dataset.ctab) c.tab=b.dataset.ctab;
     else if(b.dataset.cadd==="prac") c.kn.prac.push({n:"",p:"",s:""});
-    else if(b.dataset.cadd==="row") c.yil.rows.push({n:(c.yil.rows.length+1)+". Kurul", w:"1", g:""});
+    else if(b.dataset.cadd==="row") c.yil.rows.push({n:(c.yil.rows.length+1)+(calcTip(c)?". Kurul":". Ders"), w:"1", g:""});
     else if(b.dataset.cdel){ const [o,k]=calcPath(b.dataset.cdel); o.splice(+k,1); }
     renderCalc(); calcSave(); });
 })();
