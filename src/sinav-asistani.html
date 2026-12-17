@@ -796,7 +796,9 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 .calc-h{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.calc-set{padding:6px 10px}
 .calc-wz{margin-top:14px}.calc-wz h4{margin:4px 0 12px;font-size:17px}.calc-wz-ch{display:flex;gap:8px;flex-wrap:wrap}.calc-wz-ch button.on{outline:2px solid var(--accent)}
 .calc-wz-nav{display:flex;gap:8px;justify-content:space-between;margin-top:14px}.calc-wz-nav:empty{display:none}
-.calc-st{margin:10px 0 0;font-weight:700}.calc-st.good{color:var(--good)}.calc-st.bad{color:var(--bad)}
+.calc-st{margin:10px 0 0;font-weight:700}
+button,a,[role=button],summary{touch-action:manipulation}
+th.exam-d{color:var(--bad)}td.exam-c{vertical-align:middle;text-align:center}td.exam-c div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:22px;padding:10px;border-radius:12px;background:color-mix(in srgb,var(--bad) 14%,transparent)}td.exam-c b{font-size:14px;color:var(--bad)}.exam-e{margin-top:8px;color:var(--bad)}.calc-st.good{color:var(--good)}.calc-st.bad{color:var(--bad)}
 .trk-add{font-weight:700}
 #navArch,#navArchLbl,#navUpd{display:none!important}
 #tabbar{display:none}
@@ -1463,7 +1465,7 @@ const EN = {
 "📖 Bugün derste: {*}":"📖 In lecture today: {*}","— {#} sa":"— {#} h","— {#} sa ✓ biter":"— {#} h ✓ finishes","✓ biter":"✓ finishes","{*} · yapıldı":"{*} · done",
 "Sonraki günler":"Coming days","Kalan {*} günü göster":"Show the remaining {*} days","Genel tekrar: özetler, kendi notların, çıkmış sorular":"General review: summaries, your notes, past questions",
 "sınavdan önceki gün":"the day before the exam","Kalan günlerde soru çöz ve tekrar yap.":"Solve questions and review in the remaining days.","🎉 Her şey bitmiş!":"🎉 Everything is done!",
-"Bu hafta":"This week","{#}. hafta":"Week {#}","Gelecek hafta":"Next week","{#} konu · {*}":"{#} topics · {*}","Bu hafta ders yok.":"No lectures this week.","‹ Önceki":"‹ Previous","Sonraki ›":"Next ›","Saat":"Time","Ders":"Course","Konu":"Topic",
+"Bu hafta":"This week","Sınav günü":"Exam day","Sınav günü:":"Exam day:","{#}. hafta":"Week {#}","Gelecek hafta":"Next week","{#} konu · {*}":"{#} topics · {*}","Bu hafta ders yok.":"No lectures this week.","‹ Önceki":"‹ Previous","Sonraki ›":"Next ›","Saat":"Time","Ders":"Course","Konu":"Topic",
 "Ders programı yok. PDF Ayırıcı'dan aldığın kurul kodunu yukarıdaki \"📥 Kurul kodu ekle\" ile yükle — ilerlemen silinmeden saat, ders, konu ve hoca buraya gelir.":"No timetable. Load the block code from the PDF Splitter with \"📥 Add block code\" above — times, courses, topics and lecturers appear here without losing your progress.",
 "Devamsızlık":"Absence","Katıldım":"Attended","Gelmedim":"Absent","✓ katıldım":"✓ attended","✗ gelmedim":"✗ absent","Bütün gün:":"Whole day:","Bütün gün katıldım":"Attended the whole day","Bütün gün gelmedim":"Absent the whole day",
 "Hakkım (saat)":"Allowance (hours)","Programda ya da Bugün kartında ✓ katıldım / ✗ gelmedim işaretle.":"Mark ✓ attended / ✗ absent in the timetable or on the Today card.",
@@ -1788,7 +1790,8 @@ document.addEventListener("click", e=>{ const u=e.target.closest("#verFoot"); if
 const UPDATE_LOG = [
   { ver:"v1.4.0", date:"2026-12-17", items:[
     ["DEĞİŞİKLİK","Not hesaplayıcı ayarları","Not hesaplayıcı ilk açılışta bölümü (tıp ya da başka bölüm), geçme notunu, varsa finalsiz geçme notunu ve hedef ortalamayı sorar. Ayarlar ⚙️ butonuyla değiştirilebilir."],
-    ["DEĞİŞİKLİK","Başka bölümler","Tıp dışındaki bölümlerde hesaplayıcı kurul yerine ders sistemiyle çalışır."]]},
+    ["DEĞİŞİKLİK","Başka bölümler","Tıp dışındaki bölümlerde hesaplayıcı kurul yerine ders sistemiyle çalışır."],
+    ["DÜZELTME","Ders programı","Ders programında sınavın olduğu son hafta ve sınav günü gösterilir. Haftalar arasında hızlı geçerken ekranın yakınlaşması düzeltildi."]]},
   { ver:"v1.3.9", date:"2026-12-10", items:[
     ["YENİ","Not hesaplayıcı","Arşiv sayfasına not hesaplayıcı eklendi: kurul notu, ağırlıklı yıl ortalaması, hedef için gereken not ve final hesabı. Girilen değerler hesaba kaydedilir."]]},
   { ver:"v1.3.8", date:"2026-12-07", items:[
@@ -3646,7 +3649,9 @@ function renderWeek(){
   if(!S.length){ if(!state.topics.length){ el.style.display="none"; return; } el.style.display="";
     el.innerHTML=`<div class="wk-h"><h2>📅 Ders programı</h2></div><div class="empty">Bu kurulda okul ders programı yok. Kurul kitapçığından program eklemek için PDF Ayırıcı'yı kullanabilirsin.<div style="margin-top:10px"><button class="ghost" data-kstep="code">📄 Nasıl eklerim?</button></div></div>`; return; }
   el.style.display="";
-  const dates=S.map(r=>r.date).sort(); const first=mondayOf(new Date(dates[0]+"T00:00:00")), last=mondayOf(new Date(dates[dates.length-1]+"T00:00:00"));
+  const dates=S.map(r=>r.date).sort(); const exISO=/^\d{4}-\d{2}-\d{2}$/.test(state.examDate||"")?state.examDate:"";
+  const lastISO=exISO&&exISO>dates[dates.length-1]?exISO:dates[dates.length-1];
+  const first=mondayOf(new Date(dates[0]+"T00:00:00")), last=mondayOf(new Date(lastISO+"T00:00:00"));
   const nWeeks=Math.round((last-first)/(7*86400000))+1;
   if(weekOff===null){ const cur=Math.round((mondayOf(todayStart())-first)/(7*86400000)); weekOff=Math.min(nWeeks-1,Math.max(0,cur)); }
   weekOff=Math.min(nWeeks-1,Math.max(0,weekOff));
@@ -3654,7 +3659,7 @@ function renderWeek(){
   const days=[...Array(7)].map((_,i)=>{ const x=new Date(mon); x.setDate(x.getDate()+i); return x; });
   const isos=days.map(toISO);
   const wk=S.filter(r=>isos.includes(r.date));
-  const showDays=days.filter((d,i)=> i<5 || wk.some(r=>r.date===isos[i]));
+  const showDays=days.filter((d,i)=> i<5 || wk.some(r=>r.date===isos[i]) || isos[i]===exISO);
   const slots=[...new Set(wk.map(r=>(r.time||"").split("-")[0]))].filter(Boolean).sort();
   const todayISO=toISO(todayStart());
   // grid + dikey birleştirme (aynı ders+konu art arda ise tek kutu)
@@ -3666,9 +3671,10 @@ function renderWeek(){
   }
   const keysAt=(ri,ci)=>{ const ks=[]; for(let k=ri;k<ri+span[ri][ci];k++) ks.push(attKey(grid[k][ci])); return ks; };
   const head=showDays.map(d=>{ const dk=wk.filter(r=>r.date===toISO(d)).map(attKey);
-    return `<th class="${toISO(d)===todayISO?"today":""}">${d.toLocaleDateString(LOC(),{weekday:"long"})}<small>${d.toLocaleDateString(LOC(),{day:"numeric",month:"short"})}</small>${dk.length?`<div class="dayatt">${attBtns(dk).replace('title="Katıldım"','title="Bütün gün katıldım"').replace('title="Gelmedim"','title="Bütün gün gelmedim"')}</div>`:""}</th>`; }).join("");
+    return `<th class="${toISO(d)===todayISO?"today":""}${toISO(d)===exISO?" exam-d":""}">${d.toLocaleDateString(LOC(),{weekday:"long"})}<small>${d.toLocaleDateString(LOC(),{day:"numeric",month:"short"})}</small>${dk.length?`<div class="dayatt">${attBtns(dk).replace('title="Katıldım"','title="Bütün gün katıldım"').replace('title="Gelmedim"','title="Bütün gün gelmedim"')}</div>`:""}</th>`; }).join("");
   const body=slots.map((sl,ri)=>`<tr><td class="tm">${esc(sl)}</td>${showDays.map((d,ci)=>{
       if(skip[ri][ci]) return ""; const r=grid[ri][ci];
+      if(toISO(d)===exISO && !grid.some(g=>g[ci])){ if(ri) return ""; return `<td class="exam-c" rowspan="${slots.length}"><div>📝<b>Sınav günü</b></div></td>`; }
       const tq=toISO(d)===todayISO?" tdy":""; if(!r) return `<td class="empty-c${tq}"></td>`;
       const ks=keysAt(ri,ci), st=attOf(ks);
       return `<td class="${tq}" rowspan="${span[ri][ci]}"><div class="cell cc ${r.type==="uygulama"?"uyg":""} ${st==="a"?"absent":""}" style="--h:${hueByName(r.course)}">${attBtns(ks)}<b>${esc(shortCourse(r.course))}</b>${esc(r.topic||"")}${r.teacher?`<span class="hoca">${esc(r.teacher)}</span>`:""}</div></td>`;
@@ -3676,7 +3682,7 @@ function renderWeek(){
   const used=[...new Set(S.map(r=>shortCourse(r.course)))];
   el.innerHTML=`<div class="wk-h"><h2>📅 Ders programı <span class="muted">· ${weekOff+1}. hafta / ${nWeeks}</span></h2>
       <div class="wk-nav"><button class="ghost" id="wkIcs" title="Ders programını ve sınav tarihini takvimine ekle">📅 Takvime ekle${newRib("ics")}</button><button class="ghost" id="wkPrev" ${weekOff===0?"disabled":""}>‹ Önceki</button><button class="ghost" id="wkNow">Bu hafta</button><button class="ghost" id="wkNext" ${weekOff>=nWeeks-1?"disabled":""}>Sonraki ›</button></div></div>
-    <div class="wk-wrap">${slots.length?`<table class="wk"><thead><tr><th style="background:none;width:52px"></th>${head}</tr></thead><tbody>${body}</tbody></table>`:`<div class="empty">Bu hafta ders yok.</div>`}</div>
+    <div class="wk-wrap">${slots.length?`<table class="wk"><thead><tr><th style="background:none;width:52px"></th>${head}</tr></thead><tbody>${body}</tbody></table>`:`<div class="empty">Bu hafta ders yok.${isos.includes(exISO)?`<div class="exam-e">📝 <b>Sınav günü:</b> ${new Date(exISO+"T00:00:00").toLocaleDateString(LOC(),{weekday:"long",day:"numeric",month:"long"})}</div>`:""}</div>`}</div>
     <div class="legend">${used.map(n=>`<span><span class="dot" style="--h:${hueByName(n)}"></span>${esc(n)}</span>`).join("")}<span><span class="cell uyg" style="display:inline-block;width:18px;height:12px;border-radius:3px;margin-right:6px;border:1px solid var(--line)"></span>uygulama</span></div>`;
   $("wkPrev").onclick=()=>{ weekOff--; renderWeek(); };
   $("wkNext").onclick=()=>{ weekOff++; renderWeek(); };
