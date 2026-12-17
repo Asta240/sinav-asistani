@@ -18,7 +18,8 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - Yasin her işe **yeni sohbet** açar; başlangıç metni "Sohbet Başlatıcı" sayfasından gelir (https://claude.ai/artifact/496TrRXXLFD4CyT7qdwRwh, kenar çubuğunda sabitli). Bu notu + aşağıdaki "Son durum"u okuyup başla. Büyük dosyaların tamamını okuma, `grep -n` ile gereken yeri bul.
 - Yasin **"bitti"** deyince: "Son durum"u güncelle (kalıcı bilgiyi ilgili bölüme taşı; yarım kalan/sıradaki işler en fazla 5 kısa madde; eskiyen maddeleri sil, notu şişirme), commit et, `git push origin main` (Vercel, 0 kredi). Cevap tek satır: "Kaydedildi, yeni sohbete geçebilirsin."
 ## Son durum
-- v1.3.9 (10 Ara) Vercel'de: Arşiv'de not hesaplayıcı (`renderCalc`, `root.calc`: kurul notu / yıl ortalaması / gereken not / final). Netlify'da hâlâ v1.3.8.
+- v1.4.0 (17 Ara) Vercel'de: not hesaplayıcı ilk açılışta 4 soru (`root.calc.setup`: tip/diger, gec, muafVar+muaf, hedef; `calcSetupHTML`, ⚙️ `data-cwz="reset"`); tıp değilse "Kurul notu" sekmesi yok, kurul→ders. Ders programı sınav haftasına kadar gider, sınav günü `td.exam-c`; butonlarda `touch-action:manipulation`. Netlify'da hâlâ v1.3.8.
+- v1.3.9 (10 Ara): Arşiv'de not hesaplayıcı (`renderCalc`, `root.calc`: kurul notu / yıl ortalaması / gereken not / final).
 - v1.3.8 Netlify'da (7 Ara): Kurul 2 notlarının yeni düzeni (`extras/notlar-duzen.py`) + güncel Kurul 2 notları (bakteri/immünoloji ağaçları). Yasin "yayınla"/"release" demeden yayınlama.
 - Kurul 3-4-5 not şablonu kuralları hazır: Asta240/sohbet-baslatici → `templates/KURUL_PLAN.md`; yeni kurullar doğrudan bu sitede, bu düzenle.
 - Önerildi, seçilmedi: notlar↔site bağlantısı (slayt bitince konu %, konudan nota 📘, yanlışlar plana, sınav sabahı listesi, seri); kurul sekmeleri kaydırınca sabit.
