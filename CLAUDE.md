@@ -22,6 +22,7 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - v1.3.9 (10 Ara): Arşiv'de not hesaplayıcı (`renderCalc`, `root.calc`: kurul notu / yıl ortalaması / gereken not / final).
 - v1.3.8 Netlify'da (7 Ara): Kurul 2 notlarının yeni düzeni (`extras/notlar-duzen.py`) + güncel Kurul 2 notları (bakteri/immünoloji ağaçları). Yasin "yayınla"/"release" demeden yayınlama.
 - Kurul 3-4-5 not şablonu kuralları hazır: Asta240/sohbet-baslatici → `templates/KURUL_PLAN.md`; yeni kurullar doğrudan bu sitede, bu düzenle.
+- Kurul 3 (Ürogenital ve Endokrin, zümrüt) not sayfası açık ama boş (`notlar-kaynak/kurul-3.js`, 0 slayt); slayt PDF'leri gelince eklenecek. Dersleri görmek için Yasin'den kurul kodu (KRL1.) ya da liste istendi, cevap gelmedi.
 - Önerildi, seçilmedi: notlar↔site bağlantısı (slayt bitince konu %, konudan nota 📘, yanlışlar plana, sınav sabahı listesi, seri); kurul sekmeleri kaydırınca sabit.
 - Ayarlar ve giriş ekranı sadeleştirme açısından henüz gözden geçirilmedi.
 
