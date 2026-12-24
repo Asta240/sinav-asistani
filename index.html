@@ -1789,6 +1789,8 @@ document.addEventListener("click", e=>{ const u=e.target.closest("#verFoot"); if
 // KURALLAR: yeni sürüm EN ÜSTE eklenir · bir sürümde en fazla 3 madde (4. madde yeni yama sürümü açar: v1.0.1, v1.0.2…)
 // Kullanıcı görmediği sürümü açılışta bir kez görür; "Anladım" deyince root.settings.seenVer kaydedilir (cihazlar arası).
 const UPDATE_LOG = [
+  { ver:"v1.4.1", date:"2026-12-24", items:[
+    ["DÜZELTME","Ders programı","Ders programında katıldım ya da gelmedim işaretlenince tablo başa dönmez, bulunduğun yerde kalır."]]},
   { ver:"v1.4.0", date:"2026-12-17", items:[
     ["DEĞİŞİKLİK","Not hesaplayıcı ayarları","Not hesaplayıcı ilk açılışta bölümü (tıp ya da başka bölüm), geçme notunu, varsa finalsiz geçme notunu ve hedef ortalamayı sorar. Ayarlar ⚙️ butonuyla değiştirilebilir."],
     ["DEĞİŞİKLİK","Başka bölümler","Tıp dışındaki bölümlerde hesaplayıcı kurul yerine ders sistemiyle çalışır."],
@@ -3584,7 +3586,10 @@ document.addEventListener("click", e=>{
   e.stopPropagation(); const keys=box.dataset.attkeys.split(","); state.attend=state.attend||{};
   const v=b.dataset.att, cur=attOf(keys);
   const apply=()=>{ keys.forEach(k=>{ if(cur===v) delete state.attend[k]; else state.attend[k]=v; });   // aynı butona tekrar basınca işaret kalkar
-    save(); renderToday(lastC); renderWeek(); renderAbsence(); };
+    const kk=box.dataset.attkeys, pos=()=>{ const x=[...document.querySelectorAll("[data-attkeys]")].find(x=>x.dataset.attkeys===kk && x.closest("#weekCard")===wkEl); return x&&x.getClientRects().length ? x.getBoundingClientRect().top : null; };
+    const wkEl=box.closest("#weekCard"), y0=pos();   // işaretlenen ders ekranda aynı yerde kalsın
+    save(); renderToday(lastC); renderWeek(); renderAbsence();
+    const y1=pos(); if(y0!=null && y1!=null && Math.abs(y1-y0)>1) window.scrollBy({top:y1-y0,behavior:"instant"}); };
   if(cur!==v && keys.some(keyFuture)){   // gelecekteki derse işaret → onay
     const fd=keys.filter(keyFuture).map(k=>k.split("|")[0]).sort()[0];
     const dl=new Date(fd+"T00:00:00").toLocaleDateString(LOC(),{day:"numeric",month:"long",weekday:"long"});
@@ -3681,10 +3686,13 @@ function renderWeek(){
       return `<td class="${tq}" rowspan="${span[ri][ci]}"><div class="cell cc ${r.type==="uygulama"?"uyg":""} ${st==="a"?"absent":""}" style="--h:${hueByName(r.course)}">${attBtns(ks)}<b>${esc(shortCourse(r.course))}</b>${esc(r.topic||"")}${r.teacher?`<span class="hoca">${esc(r.teacher)}</span>`:""}</div></td>`;
     }).join("")}</tr>`).join("");
   const used=[...new Set(S.map(r=>shortCourse(r.course)))];
+  const wkKey=(state.id||"")+"|"+toISO(mon), oldW=el.querySelector(".wk-wrap"), keepX=oldW && el.dataset.wk===wkKey ? oldW.scrollLeft : 0;   // aynı hafta yeniden çizilince yana kaydırılan yer korunur
+  el.dataset.wk=wkKey;
   el.innerHTML=`<div class="wk-h"><h2>📅 Ders programı <span class="muted">· ${weekOff+1}. hafta / ${nWeeks}</span></h2>
       <div class="wk-nav"><button class="ghost" id="wkIcs" title="Ders programını ve sınav tarihini takvimine ekle">📅 Takvime ekle${newRib("ics")}</button><button class="ghost" id="wkPrev" ${weekOff===0?"disabled":""}>‹ Önceki</button><button class="ghost" id="wkNow">Bu hafta</button><button class="ghost" id="wkNext" ${weekOff>=nWeeks-1?"disabled":""}>Sonraki ›</button></div></div>
     <div class="wk-wrap">${slots.length?`<table class="wk"><thead><tr><th style="background:none;width:52px"></th>${head}</tr></thead><tbody>${body}</tbody></table>`:`<div class="empty">Bu hafta ders yok.${isos.includes(exISO)?`<div class="exam-e">📝 <b>Sınav günü:</b> ${new Date(exISO+"T00:00:00").toLocaleDateString(LOC(),{weekday:"long",day:"numeric",month:"long"})}</div>`:""}</div>`}</div>
     <div class="legend">${used.map(n=>`<span><span class="dot" style="--h:${hueByName(n)}"></span>${esc(n)}</span>`).join("")}<span><span class="cell uyg" style="display:inline-block;width:18px;height:12px;border-radius:3px;margin-right:6px;border:1px solid var(--line)"></span>uygulama</span></div>`;
+  if(keepX) el.querySelector(".wk-wrap").scrollLeft=keepX;
   $("wkPrev").onclick=()=>{ weekOff--; renderWeek(); };
   $("wkNext").onclick=()=>{ weekOff++; renderWeek(); };
   $("wkNow").onclick=()=>{ weekOff=null; renderWeek(); };

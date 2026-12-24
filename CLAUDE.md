@@ -18,9 +18,10 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - Yasin her işe **yeni sohbet** açar; başlangıç metni "Sohbet Başlatıcı" sayfasından gelir (https://claude.ai/artifact/496TrRXXLFD4CyT7qdwRwh, kenar çubuğunda sabitli). Bu notu + aşağıdaki "Son durum"u okuyup başla. Büyük dosyaların tamamını okuma, `grep -n` ile gereken yeri bul.
 - Yasin **"bitti"** deyince: "Son durum"u güncelle (kalıcı bilgiyi ilgili bölüme taşı; yarım kalan/sıradaki işler en fazla 5 kısa madde; eskiyen maddeleri sil, notu şişirme), commit et, `git push origin main` (Vercel, 0 kredi). Cevap tek satır: "Kaydedildi, yeni sohbete geçebilirsin."
 ## Son durum
-- v1.4.0 (17 Ara) Vercel'de: not hesaplayıcı ilk açılışta 4 soru (`root.calc.setup`: tip/diger, gec, muafVar+muaf, hedef; `calcSetupHTML`, ⚙️ `data-cwz="reset"`); tıp değilse "Kurul notu" sekmesi yok, kurul→ders. Ders programı sınav haftasına kadar gider, sınav günü `td.exam-c`; butonlarda `touch-action:manipulation`. Netlify'da hâlâ v1.3.8.
+- v1.4.1 (24 Ara) Vercel + Netlify: ders programında ✓/✗ basınca tablo başa dönmüyor (`renderWeek` aynı haftada `.wk-wrap` scrollLeft korur, `apply` dikey kaymayı düzeltir).
+- v1.4.0 (17 Ara) Vercel'de: not hesaplayıcı ilk açılışta 4 soru (`root.calc.setup`: tip/diger, gec, muafVar+muaf, hedef; `calcSetupHTML`, ⚙️ `data-cwz="reset"`); tıp değilse "Kurul notu" sekmesi yok, kurul→ders. Ders programı sınav haftasına kadar gider, sınav günü `td.exam-c`; butonlarda `touch-action:manipulation`.
 - v1.3.9 (10 Ara): Arşiv'de not hesaplayıcı (`renderCalc`, `root.calc`: kurul notu / yıl ortalaması / gereken not / final).
-- v1.3.8 Netlify'da (7 Ara): Kurul 2 notlarının yeni düzeni (`extras/notlar-duzen.py`) + güncel Kurul 2 notları (bakteri/immünoloji ağaçları). Yasin "yayınla"/"release" demeden yayınlama.
+- v1.3.8 (7 Ara): Kurul 2 notlarının yeni düzeni (`extras/notlar-duzen.py`) + güncel Kurul 2 notları (bakteri/immünoloji ağaçları). Yasin "yayınla"/"release" demeden yayınlama.
 - Kurul 3-4-5 not şablonu kuralları hazır: Asta240/sohbet-baslatici → `templates/KURUL_PLAN.md`; yeni kurullar doğrudan bu sitede, bu düzenle.
 - Kurul 3 (Ürogenital ve Endokrin, zümrüt) not sayfası açık ama boş (`notlar-kaynak/kurul-3.js`, 0 slayt); slayt PDF'leri gelince eklenecek. Dersleri görmek için Yasin'den kurul kodu (KRL1.) ya da liste istendi, cevap gelmedi.
 - Önerildi, seçilmedi: notlar↔site bağlantısı (slayt bitince konu %, konudan nota 📘, yanlışlar plana, sınav sabahı listesi, seri); kurul sekmeleri kaydırınca sabit.
@@ -33,7 +34,7 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 
 ## Netlify kredi takibi
 - Her yayın (push to main) 15 kredi, ayda 300 → **ayda en fazla 20 yayın**. Her "release/yayınla"da aşağıya tarih + sürüm ekle, bu ayın sayısını say ve Yasin'e tek satır söyle: "Bu ay N yayın, X kredi kaldı". 16+ olunca uyar (son 4 hak), 20'de yayınlama, sor. Yeni ayda listeyi sıfırla (eski ayı tek satır özetle).
-- Aralık 2026: 6 Ara v1.3.1 · 6 Ara v1.3.2 · 6 Ara v1.3.4 · 6 Ara v1.3.5 · 6 Ara v1.3.7 · 7 Ara v1.3.8 (en az 6 yayın = 90 kredi, ≤210 kaldı; 6 Ara öncesi kayıt yok, Netlify panelinden kontrol edilebilir).
+- Aralık 2026: 6 Ara v1.3.1 · 6 Ara v1.3.2 · 6 Ara v1.3.4 · 6 Ara v1.3.5 · 6 Ara v1.3.7 · 7 Ara v1.3.8 · 24 Ara v1.4.1 (en az 7 yayın = 105 kredi, ≤195 kaldı; 6 Ara öncesi kayıt yok, Netlify panelinden kontrol edilebilir).
 
 ## Sadeleştirmeler (v1.3.1–1.3.4)
 - Kurul sayfası: tek "Başlarken" kutusu `renderSteps()` (`#kSteps`, adımlar + sekme açıklaması, bitince gizli; `#tabTip` artık kullanılmıyor), başlıkta sınav tarihi yok, Bugün kartında saat sayacı ve buton ipucu yok, boş planda "⚡ Otomatik plan yap / ✍️ Kendim seçeyim".
