@@ -24,6 +24,7 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - v1.3.8 (7 Ara): Kurul 2 notlarının yeni düzeni (`extras/notlar-duzen.py`) + güncel Kurul 2 notları (bakteri/immünoloji ağaçları). Yasin "yayınla"/"release" demeden yayınlama.
 - Kurul 3-4-5 not şablonu kuralları hazır: Asta240/sohbet-baslatici → `templates/KURUL_PLAN.md`; yeni kurullar doğrudan bu sitede, bu düzenle.
 - v1.4.2 (26 Ara) Vercel'de: Kurul 3'e 8 slayt (F1 Tiroit, F2 Pankreas, H1 Üriner, M1 Tanı, M2 Enterobacterales, M3 E. coli-Klebsiella, M4 Enterobacter-Serratia, M5 Campylobacter-Helicobacter) + Testler > Çıkmış sorular (323 soru, 6 ders). Netlify'da yok ("yayınla" bekliyor). Slaytlardaki TUS soruları istenmedi, konmadı.
+- Kurul 3 görünüm (Yasin istedi): hocanın dediği yer için bölüm yeşile boyanmaz (çizgi, etiket, yeşil numara yok), sadece cümlede küçük ★.
 - Kurul 3 hocaya sorulacak iki çelişki: C. freundii lizin/ONPG ve Hafnia üreaz (slayt metni ile tablosu ters; derste not düşüldü).
 - Önerildi, seçilmedi: notlar↔site bağlantısı (slayt bitince konu %, konudan nota 📘, yanlışlar plana, sınav sabahı listesi, seri); kurul sekmeleri kaydırınca sabit.
 - Ayarlar ve giriş ekranı sadeleştirme açısından henüz gözden geçirilmedi.
