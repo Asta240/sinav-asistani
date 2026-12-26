@@ -23,7 +23,8 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 - v1.3.9 (10 Ara): Arşiv'de not hesaplayıcı (`renderCalc`, `root.calc`: kurul notu / yıl ortalaması / gereken not / final).
 - v1.3.8 (7 Ara): Kurul 2 notlarının yeni düzeni (`extras/notlar-duzen.py`) + güncel Kurul 2 notları (bakteri/immünoloji ağaçları). Yasin "yayınla"/"release" demeden yayınlama.
 - Kurul 3-4-5 not şablonu kuralları hazır: Asta240/sohbet-baslatici → `templates/KURUL_PLAN.md`; yeni kurullar doğrudan bu sitede, bu düzenle.
-- Kurul 3 (Ürogenital ve Endokrin, zümrüt) not sayfası açık ama boş (`notlar-kaynak/kurul-3.js`, 0 slayt); slayt PDF'leri gelince eklenecek. Dersleri görmek için Yasin'den kurul kodu (KRL1.) ya da liste istendi, cevap gelmedi.
+- v1.4.2 (26 Ara) Vercel'de: Kurul 3'e 8 slayt (F1 Tiroit, F2 Pankreas, H1 Üriner, M1 Tanı, M2 Enterobacterales, M3 E. coli-Klebsiella, M4 Enterobacter-Serratia, M5 Campylobacter-Helicobacter) + Testler > Çıkmış sorular (323 soru, 6 ders). Netlify'da yok ("yayınla" bekliyor). Slaytlardaki TUS soruları istenmedi, konmadı.
+- Kurul 3 hocaya sorulacak iki çelişki: C. freundii lizin/ONPG ve Hafnia üreaz (slayt metni ile tablosu ters; derste not düşüldü).
 - Önerildi, seçilmedi: notlar↔site bağlantısı (slayt bitince konu %, konudan nota 📘, yanlışlar plana, sınav sabahı listesi, seri); kurul sekmeleri kaydırınca sabit.
 - Ayarlar ve giriş ekranı sadeleştirme açısından henüz gözden geçirilmedi.
 
@@ -51,6 +52,8 @@ Proje sahibi: Yasin (Türkçe, samimi ve kısa yazar; hızlı yazdığı için y
 ## Not sayfası düzeni (KURUL_PLAN 5. adım)
 - `extras/notlar-duzen.py notlar/kurul-N.html` (v1.3.8'de yayında): not sayfasına site düzenini uygular (yan menü ikonlu Ana sayfa/Slaytlar/Testler/Terimler + Ayarlar>Yedek, ana sayfada renkli büyük kutucuklar → kaldığın yerden → ilerleme, üst çubukta sadece küçük ‹ geri (sayfa geçmişi), sade slayt menüsü (bölüm numaraları + slayt kartları), tek kart slayt başlığı, son bölümde "Testine geç / Sonraki slayt"). `notlar-ekle.py` her güncellemede bunu kendisi çağırır; kaynak değişip bir parça bulunamazsa "UYARI" yazar.
 - Plan dosyası: Asta240/sohbet-baslatici → `templates/KURUL_PLAN.md` (yeni kurul şablonu kuralları).
+- **Kurul 3'e slayt ekleme:** her ders ayrı dosya `notlar-kaynak/k3/<ders>.js` (örnek: `tiroit.js`; soru biçimi `[soru, DOĞRU, 4 yanlış]`, şık yerini `ortak.js` dağıtır), sonra `notlar-kaynak/kurul-3.js` listesine adını SONA ekle (sıra değişirse test kayıtları değil ama terim/test numarası kayar) → `node <sohbet-baslatici>/templates/kurul/kur.js 3 notlar-kaynak/kurul-3.js .` → `python3 build.py`. İşaretler: `{h}` hocanın dediği (yeşil ★; Yasin'in/Hasan'ın slaytında KIRMIZI çizgi/yıldız), `<mark>` SARI çizilen, `★` kesin bil, `{s}` çıkmış ◆.
+- **Çıkmışlar:** `notlar-kaynak/k3/cikmis.json` (biçim iskeletteki `const CK` yorumunda; sayfa `#ck`, `#ck-fiz`…). Yeni ders eklenince ilgili konu grubuna `les:"ders-id"` yaz ("Konuya git" çalışsın) ve sorulan yerlere `{s}` koy.
 - **Kurul 3+ canlı içerik (17 Ara):** `kur.js` ayrıca `notlar-kaynak/kurul-N.json` yazar; Vercel'de not sayfası içeriği GitHub raw'dan çeker (Netlify/yerelde gömülü hali). `vercel.json` ignoreCommand = `tools/vercel-ignore.sh`: sadece `notlar-kaynak/`, `notlar/kurul-3+.html`, `*.md` değişince deploy yok. Push'tan önce `bash tools/vercel-ignore.sh; echo $?` (0 = deploy yok). Raw önbelleği yüzünden yeni slayt birkaç dakikada görünür.
 
 ## Parçalar

@@ -1,0 +1,15 @@
+// Kurul 3 ortak: şema çizicileri + ders toplayıcı. Metinde {h} = hocanın dediği yer (yeşil ★), {s} = çıkmış ◆, ★ = kesin bil, <mark> = slaytta sarı çizilen yer
+const bas=(t,alt,c)=>`<text x="200" y="20" text-anchor="middle" font-size="14" font-weight="800" style="fill:var(${c})">${t}</text><text x="200" y="38" text-anchor="middle" font-size="11" class="m">${alt}</text>`;
+const kutu=(t,alt,c,satir)=>{let y=52,g='';satir.forEach(([a,b])=>{if(a.length*7.1+b.length*6>366)throw 'kutu uzun: '+a+' | '+b;g+=`<rect x="8" y="${y}" width="384" height="32" rx="8" style="fill:var(--bg);stroke:var(--line)"/><text x="18" y="${y+21}" font-size="12" font-weight="800" style="fill:var(${c})">${a}</text><text x="384" y="${y+21}" text-anchor="end" font-size="12">${b}</text>`;y+=38});return `<svg viewBox="0 0 400 ${y}">${bas(t,alt,c)}${g}</svg>`};
+const ok=(x,y,c)=>`<path d="M${x} ${y}v12m-4 -5l4 5l4 -5" fill="none" stroke-width="2" style="stroke:var(${c})"/>`;
+const dikey=(t,alt,c,ad)=>{let y=52,g='';ad.forEach((a,i)=>{if(a.length*7>335)throw 'dikey uzun: '+a;g+=`<rect x="30" y="${y}" width="340" height="30" rx="9" style="fill:var(--bg);stroke:var(--line)"/><text x="200" y="${y+20}" text-anchor="middle" font-size="12.5" font-weight="700">${a}</text>`;if(i<ad.length-1)g+=ok(200,y+32,c);y+=48});return `<svg viewBox="0 0 400 ${y-8}">${bas(t,alt,c)}${g}</svg>`};
+// üç sütun: [etiket, sol, sağ]
+const karsi=(t,alt,c,bs,satir)=>{let y=78,g=`<text x="196" y="66" text-anchor="middle" font-size="12.5" font-weight="800" style="fill:var(${c})">${bs[0]}</text><text x="322" y="66" text-anchor="middle" font-size="12.5" font-weight="800" style="fill:var(${c})">${bs[1]}</text>`;satir.forEach(([a,b,d])=>{if(a.length*6.6>124||b.length*6>126||d.length*6>126)throw 'karsi uzun: '+[a,b,d].join(' | ');g+=`<rect x="8" y="${y}" width="384" height="30" rx="8" style="fill:var(--bg);stroke:var(--line)"/><text x="16" y="${y+20}" font-size="11.5" font-weight="800">${a}</text><text x="196" y="${y+20}" text-anchor="middle" font-size="11.5">${b}</text><text x="322" y="${y+20}" text-anchor="middle" font-size="11.5">${d}</text>`;y+=35});return `<svg viewBox="0 0 400 ${y}">${bas(t,alt,c)}${g}</svg>`};
+// soru: [soru, DOĞRU, yanlış×4] → doğru şıkkın yeri sabit ama karışık dağıtılır
+const YER=[2,0,4,1,3,3,1,0,4,2,1,4,2,3,0,4,2,0,3,1,0,3,1,4,2,1,0,2,4,3];
+const sorular=(q,kay)=>({mc:q.map((x,i)=>{if(x.length!==6)throw 'soru '+(i+1)+': '+x[0];const p=YER[(i+kay)%30],y=x.slice(2);y.splice(p,0,x[1]);return [x[0],y,p]}),fb:[],dy:[]});
+const h=x=>x.replace(/\{h\}/g,'<span class="gstar" title="hoca söyledi">&#9733;</span>');
+const topla=ds=>{const S={},L=[],Q={},TM=[];ds.forEach((d,i)=>{for(const k in d.S){if(S[k])throw 'çift şema '+k;S[k]=d.S[k]}
+ const secs=d.secs.map(s=>({t:s.t,pg:s.pg||'',tag:s.tag,...(s.odak?{odak:1}:{}),akis:s.akis.map(x=>typeof x==='string'?h(x):x)}));
+ L.push({id:d.id,tab:d.tab,grp:d.grp,title:d.title,date:d.date,secs});try{Q[i+1]=sorular(d.q,i*7)}catch(e){throw d.id+' '+e}d.tm.forEach(t=>TM.push([i+1,...t]))});return {S,L,Q,TM}};
+module.exports={kutu,dikey,karsi,bas,ok,topla};

@@ -1,0 +1,5421 @@
+[
+{
+"id": "ck-ana",
+"d": "Anatomi",
+"g": [
+{
+"t": "Endokrin Organlar",
+"q": [
+[
+"Hangisi tiroit bezinin anterior komşuluğunda bulunur?",
+[
+"A. thyroidea superior",
+"N. laryngeus superior r externus",
+"Margo anterior",
+"Trachea",
+"Oesophagus"
+],
+0,
+{
+"y": "22-23",
+"e": "A. thyroidea superior beze üst-ön taraftan girer ve ön dalını verir. N. laryngeus superior'un dış dalı üst kutbun arkasında seyreder. Margo anterior bezin kendi kenarıdır, komşuluk değildir. Trachea ve oesophagus iç yan taraftadır.",
+"n": "Soru hatırlanarak yazılmış, şıkları eksikti. Cevap kaynaktaki gibi bırakıldı.",
+"k": "D, E"
+}
+],
+[
+"Aşağıdaki endokrin bezlerden hangisi salgısını depolar?",
+[
+"Gl. thyroidea",
+"Gl. parathyroidea",
+"Pineal bez",
+"Gl. suprarenalis",
+"Ovarium"
+],
+0,
+{
+"y": "23-24",
+"e": "Tiroid, hormonunu folikül içindeki kolloidde tiroglobuline bağlı olarak haftalarca depolar. Diğer bezlerde böyle büyük bir hücre dışı depo yoktur.",
+"k": "D, E"
+}
+],
+[
+"Hipofiz bezinin sap kısmı olan infundibulum'un başladığı tuber cinereum bölgesi kabarıktır. Bu kabarık alana ne denir?",
+[
+"Eminentia mediana",
+"Corpus mamillare",
+"Chiasma opticum",
+"Pars distalis",
+"Pars intermedia"
+],
+0,
+{
+"y": "24-25",
+"e": "Tuber cinereum'daki kabarık alan eminentia mediana'dır, infundibulum buradan başlar. Corpus mamillare bunun arkasında, chiasma opticum önündedir. Pars distalis ve intermedia ön hipofizin bölümleridir.",
+"k": "B, C, D, E"
+}
+],
+[
+"Gl. suprarenalis'in arka yüz komşuluğu hangisidir?",
+[
+"Diaphragma",
+"Dalak",
+"Karaciğer",
+"Mide",
+"Pankreas kuyruğu"
+],
+0,
+{
+"y": "25-26",
+"e": "Böbrek üstü bezleri arkada diyaframa yaslanır. Karaciğer sağ bezin, mide, dalak ve pankreas sol bezin ön tarafındadır."
+}
+],
+[
+"Gl. thyroidea'nın facies anterolateralis komşuluğunda hangisi bulunmaz?",
+[
+"Fascia pretrachealis",
+"m. sternothyroideus",
+"m. sternohyoideus",
+"m. stylohyoideus",
+"m. omohyoideus venter superior"
+],
+3,
+{
+"y": "25-26",
+"e": "M. stylohyoideus hyoid kemiğin üstündedir, tiroide komşu değildir. Sternothyroideus, sternohyoideus, omohyoideus'un üst karnı ve pretrakeal fasya bezin ön-dış yüzünü örter."
+}
+]
+]
+},
+{
+"t": "Pelvis",
+"q": [
+[
+"Aşağıda verilen damarlardan hangisinin anastomozu (corona mortis) klinik açıdan oldukça önemlidir?",
+[
+"a.vesicalis sup. - a.vesicalis inf.",
+"a.rectalis media - a.rectalis inf.",
+"a.obturatoria - a.epigastrica inf.",
+"a.vesicalis sup. - a.uterina",
+"a. vaginalis - a.perinealis"
+],
+2,
+{
+"y": "22-23",
+"e": "Corona mortis, a. obturatoria ile a. epigastrica inferior'un pubis üzerindeki anastomozudur. Fıtık ve pelvis ameliyatlarında yaralanırsa ciddi kanar. Diğer anastomozlar bu adı almaz."
+}
+],
+[
+"Hangisi doğumda en çok yaralanan kastır?",
+[
+"M.pubococcygeus",
+"M.puborectalis",
+"M.iliococcygeus",
+"M.levator prostate",
+"M.puboperinealis"
+],
+0,
+{
+"y": "22-23",
+"e": "M. pubococcygeus, levator ani'nin en içteki parçasıdır ve vajinayı çevreler. Doğumda en çok gerilen ve yırtılan kısım budur. Iliococcygeus daha dışta kalır, levator prostatae erkekte bulunur."
+}
+],
+[
+"Flexura anorectalis’in devamlılığından sorumlu primer yapı nedir?",
+[
+"M. iliococcygeus",
+"M. pubococcygeus",
+"M. coccygeus",
+"M. puborectalis",
+"M. sphincter ani internus"
+],
+3,
+{
+"y": "24-25",
+"e": "M. puborectalis anorektal birleşkeyi arkadan askı gibi öne çeker ve açıyı oluşturur. Kasılı kalması dışkı tutmayı sağlar. Diğer kaslar bu askıyı yapmaz.",
+"k": "A, B, C, E"
+}
+],
+[
+"Aşağıdaki bilgilerden hangisi A. iliaca interna'nın dalları için yanlıştır?",
+[
+"a. uterina, embriyonik olarak erkekteki ductus deferens’in karşılığıdır.",
+"a. glutea superior, a. iliaca interna'nın en büyük dalıdır.",
+"a. obturatoria'nın r. pelvicus dalı, a. epigastrica inferior ile corona mortis anastomozunu yapar.",
+"a. vesicalis inferior'un kadında karşılığı a. vaginalis'tir.",
+"a.uterina cervix uterinin yaklaşık 2 cm lateralinde,üreteri önden çaprazlar."
+],
+2,
+{
+"y": "25-26",
+"e": "B, D ve E doğrudur: a. glutea superior en büyük daldır, a. vesicalis inferior'un kadındaki karşılığı a. vaginalis'tir, a. uterina üreteri önden çaprazlar.",
+"n": "Soru iptal edilmiş. C'deki dal \"r. pubicus\" olmalı; A'da da a. uterina ductus deferens'in değil, a. ductus deferentis'in karşılığıdır. İki yanlış şık var."
+}
+]
+]
+},
+{
+"t": "Böbrekler ve Üreterler",
+"q": [
+[
+"Üreteri hangisi beslemez?",
+[
+"A.pudenda interna",
+"A.renalis",
+"A. İliaca interna",
+"A.testicularis",
+"Aorta abdominalis"
+],
+0,
+{
+"y": "22-23, 24-25",
+"e": "Üreter yukarıdan aşağı a. renalis, aorta, a. testicularis/ovarica ve a. iliaca interna dallarıyla beslenir. A. pudenda interna perineum ve dış genital bölgeye gider."
+}
+],
+[
+"Hangisi proximalden distale 3.damardır?",
+[
+"A.interlobaris",
+"A.interlobularis",
+"A.arcuata",
+"A.renalis",
+"A.segmentalis"
+],
+0,
+{
+"y": "22-23",
+"e": "Sıra: a. renalis, a. segmentalis, a. interlobaris, a. arcuata, a. interlobularis. Üçüncü sırada interlobaris vardır."
+}
+],
+[
+"Sol böbrek ön yüzü hangisiyle komşu değildir?",
+[
+"İleum",
+"Flexura coli sinistra",
+"Dalak",
+"Gl.suprarenalis sinistra",
+"Mide"
+],
+0,
+{
+"y": "22-23",
+"e": "Sol böbreğin önünde mide, dalak, pankreas, sol kolon fleksurası, jejunum ve sol böbrek üstü bezi bulunur. İleum sağ alt karında kalır."
+}
+],
+[
+"Hangisi sağ böbrek ön yüz komşuluklarından değildir?",
+[
+"Hepar",
+"Flexura coli dextra",
+"Jejunum",
+"Flexura duodenojejunalis",
+"Gl. suprarenalis Dexter"
+],
+3,
+{
+"y": "23-24",
+"e": "Sağ böbreğin önünde karaciğer, sağ kolon fleksurası, duodenum'un inen parçası, ince bağırsak ve sağ böbrek üstü bezi vardır. Flexura duodenojejunalis orta hattın solundadır.",
+"i": 1
+}
+],
+[
+"Hangisi böbrek arka yüz komşuluklarından değildir?",
+[
+"m. psoas minör",
+"Diyafram",
+"n. iliohypogastricus",
+"m. transversus abdominis",
+"m. quadratus lumborum"
+],
+0,
+{
+"y": "23-24",
+"e": "Böbreğin arkasında diyafram, m. psoas major, m. quadratus lumborum, m. transversus abdominis ve n. iliohypogastricus gibi sinirler bulunur. Komşu olan psoas, minor değil major'dur.",
+"i": 1
+}
+],
+[
+"Aşağıdakilerden hangisi üreterin anatomik darlıklarından biri değildir?",
+[
+"Uretero-pelvik bileşke",
+"a. iliaca communis çaprazı",
+"Mesaneye giriş yeri (intramural parça)",
+"Spina ischiadica hizası",
+"Pelvis renalis çıkışı"
+],
+3,
+{
+"y": "25-26",
+"e": "Üreter üç yerde daralır: pelvis renalis'ten çıkış, iliak damarları çaprazladığı yer ve mesane duvarını geçtiği yer. Spina ischiadica hizasında yön değiştirir, daralmaz."
+}
+]
+]
+},
+{
+"t": "Vesica Urinaria (Mesane) ve Üretra",
+"q": [
+[
+"Mesane yan yüzünde bulunan yapı hangisidir?",
+[
+"Cervix uteri",
+"Colon sigmoideum",
+"Prostat",
+"Üreter",
+"Levator ani"
+],
+4,
+{
+"y": "22-23",
+"e": "Mesanenin alt-yan yüzleri levator ani ve obturatorius internus kasına komşudur. Cervix uteri ve üreter arkada, prostat altta, sigmoid kolon üsttedir."
+}
+],
+[
+"Prostatın üstüne hangi mesane bölümü oturur?",
+[
+"Cervix vesicae",
+"Corpus vesicae",
+"Fundus vesicae",
+"Apex vesicae",
+"Trigonum vesicae"
+],
+0,
+{
+"y": "22-23",
+"e": "Mesane boynu (cervix vesicae) prostatın tabanına oturur. Apex öne bakar, fundus arka-alt yüzdür, corpus ortadadır."
+}
+],
+[
+"Erkek üretrasının en dar yeri neresidir?",
+[
+"Ostium urethrae externum",
+"Ostium urethrae internum",
+"Fossa navicularis",
+"Pars membranacea",
+"Pars prostatica"
+],
+0,
+{
+"y": "22-23",
+"e": "Erkek üretrasının en dar yeri dış ağzıdır. Pars prostatica en geniş bölümdür. Pars membranacea ikinci en dar yerdir. Fossa navicularis genişliktir."
+}
+],
+[
+"Hangisi uretra masculinanın 2. en dar yeridir?",
+[
+"Pars spongioza",
+"Pars membranacea",
+"Pars prostatica",
+"Ostium urethra externum",
+"Pars intramuralis"
+],
+1,
+{
+"y": "23-24",
+"e": "En dar yer ostium urethrae externum, ikincisi pars membranacea'dır. Pars spongiosa ve prostatica içinde genişlemeler vardır.",
+"i": 1
+}
+],
+[
+"Aşağıdakilerden hangisi vesica urinaria'nın arka yüz komşuluklarından değildir?",
+[
+"Ductus deferens",
+"Gl. vesiculosa",
+"Üreter",
+"Cervix uteri",
+"m. obturatorius internus"
+],
+4,
+{
+"y": "23-24",
+"e": "Mesanenin arkasında erkekte ductus deferens ve vesicula seminalis, kadında cervix uteri ve vajina, ikisinde de üreterler vardır. M. obturatorius internus yan taraftadır.",
+"i": 1
+}
+],
+[
+"Crista urethralis'in ortasındaki kabartıya ne ad verilir?",
+[
+"Colliculus seminalis",
+"Utriculus prostaticus",
+"Sinus prostaticus",
+"Uvula vesicae",
+"Bulbus penis"
+],
+0,
+{
+"y": "24-25",
+"e": "Pars prostatica'daki crista urethralis'in orta kabartısı colliculus seminalis'tir. Utriculus prostaticus bunun üzerindeki küçük çukur, sinus prostaticus iki yanındaki oluktur. Uvula vesicae mesanededir.",
+"k": "B, C, D, E"
+}
+],
+[
+"Mesane’nin yan yüz komşuluğunda aşağıdaki hangi yapı bulunur?",
+[
+"Rectum",
+"Uterus",
+"Symphysis pubica",
+"M. obturatorius internus",
+"Vesicula seminalis"
+],
+3,
+{
+"y": "24-25",
+"e": "M. obturatorius internus mesanenin yan komşusudur. Rectum, uterus ve vesicula seminalis arkada, symphysis pubica öndedir.",
+"k": "A, B, C, E"
+}
+],
+[
+"Aşağıdakilerden hangisi erkek üretrasının darlıklarından biri değildir?",
+[
+"Ostium urethrae internum",
+"Pars membranacea",
+"Ostium urethrae externum",
+"Fossa intrabulbaris urethrae",
+"Fossa navicularis urethrae’nın arkası"
+],
+3,
+{
+"y": "25-26",
+"e": "Darlıklar: iç ağız, pars membranacea, fossa navicularis'in arkası ve dış ağız. Fossa intrabulbaris ise genişliktir."
+}
+],
+[
+"Aşağıdaki arterlerden hangisinin mesanenin (vesica urinaria) beslenmesinde rolü yoktur?",
+[
+"a. vesicalis superior",
+"a. vesicalis inferior",
+"a. glutea superior",
+"a. obturatoria",
+"a. uterina"
+],
+2,
+{
+"y": "25-26",
+"e": "A. glutea superior gluteal bölge kaslarına gider. Mesaneyi a. vesicalis superior ve inferior, ek olarak a. obturatoria ve kadında a. uterina besler."
+}
+],
+[
+"Üreterlerin mesaneye giriş yerlerinin (kateterizasyon) tespiti için kılavuz sayılan anatomik oluşum hangisidir?",
+[
+"Plica interureterica",
+"Plica umbilicalis mediana",
+"Cervix vesicae",
+"Uvula vesicae",
+"Apex vesicae"
+],
+0,
+{
+"y": "25-26",
+"e": "Plica interureterica iki üreter ağzını birleştiren kıvrımdır, sistoskopide yol gösterir. Plica umbilicalis mediana urachus artığıdır. Uvula vesicae üretra ağzının hemen arkasındaki kabartıdır."
+}
+]
+]
+},
+{
+"t": "Perineum",
+"q": [
+[
+"Aşağıdaki yapılardan hangisi spatium perinei superficialisde değildir?",
+[
+"Gl. Bulbourethralis",
+"M. İschiocavernosus",
+"M. Bulbospongiosus",
+"Crus penis",
+"Bulbus penis"
+],
+0,
+{
+"y": "22-23",
+"e": "Gl. bulbourethralis derin perineal aralıktadır. Ischiocavernosus, bulbospongiosus, crus penis ve bulbus penis yüzeyel aralıktadır."
+}
+],
+[
+"Hangisi perineumun sınırlarından değildir?",
+[
+"Tuber ischiadicum",
+"Ramus ossis ischi",
+"Ramus inferior ossis pubis",
+"Lig. sacrospinale",
+"Lig sacrotuberale"
+],
+3,
+{
+"y": "23-24, 24-25",
+"e": "Perineum'u symphysis pubica, pubis ve ischium kolları, tuber ischiadicum, lig. sacrotuberale ve coccyx sınırlar. Lig. sacrospinale daha derindedir, sınır yapmaz."
+}
+],
+[
+"\"Diaphragma urogenitale ile lig. arcuatum pubis arasından.......... geçer. \" cümlesindeki boşluk hangisiyle tamamlanmalı?",
+[
+"V. dorsalis superficialis penis",
+"V. profunda penis",
+"V. dorsalis profunda penis",
+"A. profunda penis",
+"A. dorsalis penis"
+],
+2,
+{
+"y": "23-24",
+"e": "V. dorsalis profunda penis, lig. arcuatum pubis'in altından geçip prostat çevresindeki ven ağına açılır. Yüzeyel ven v. saphena magna'ya gider. A. dorsalis ve profunda penis bu aralıktan geçmez.",
+"i": 1
+}
+],
+[
+"a- membrana perinei b- Colles c- diaphragma urogenitale d- spatium perinei superficialis Hangi seçenekte yapılar yüzeyelden derine doğru sıralanmıştır?",
+[
+"a b c d",
+"b a d c",
+"d b a c",
+"b d a c",
+"c a d b"
+],
+3,
+{
+"y": "24-25",
+"e": "Yüzeyelden derine: Colles fasyası, yüzeyel perineal aralık, membrana perinei, diaphragma urogenitale. Diğer dizilimlerde bu sıra bozulur.",
+"k": "A, B, C, E"
+}
+],
+[
+"Perineum'u ön ve arka olarak ayıran, centrum tendinium üzerinden geçen çizgi aşağıdakilerden hangisidir?",
+[
+"Spina ischiadica'ları birleştiren çizgi",
+"Tuber ischiadicum'ların ön uçlarını birleştiren çizgi",
+"Arcus pubicus hattı",
+"Linea terminalis",
+"Symphysis pubica alt ucu"
+],
+1,
+{
+"y": "25-26",
+"e": "Tuber ischiadicum'ları birleştiren çizgi perineum'u önde ürogenital, arkada anal üçgene ayırır. Spina ischiadica'lar daha derindedir, linea terminalis pelvis girişine aittir."
+}
+],
+[
+"Aşağıdakilerden hangisi spatium perinei superficiale’de bulunur?",
+[
+"m. sphincter urethrae externus",
+"gl. bulbourethralis",
+"m. transversus perinei profundus",
+"m. bulbospongiosus",
+"Urethra'nın pars membranacea’sı"
+],
+3,
+{
+"y": "25-26",
+"e": "M. bulbospongiosus yüzeyel perineal aralıktadır. Dış üretra sfinkteri, gl. bulbourethralis, derin transvers kas ve pars membranacea derin aralıktadır."
+}
+]
+]
+},
+{
+"t": "Kadın Genital Organları",
+"q": [
+[
+"Lig.teres uteriyle ilgili hangisi yanlıştır?",
+[
+"Labium minus`ta sonlanır",
+"Gubernaculum artığıdır.",
+"Gebe uterus’un tansiyonunu engeller.",
+"İnguinal kanaldan ilioinguinal ve genitofemoral sinirler ile birlikte geçer.",
+"Lig. Teres uteri, uterus’un antevert ve antelflex kalmasını sağlar."
+],
+0,
+{
+"y": "22-23",
+"e": "Lig. teres uteri labium majus'ta sonlanır. Gubernaculum artığıdır, inguinal kanaldan geçer ve uterusun öne eğik durmasına yardım eder; diğer ifadeler doğru kabul edilir."
+}
+],
+[
+"Aşağıdaki homolog eşleştirmelerden hangisi yanlıştır?",
+[
+"Labium minus pudenti- scrotum",
+"Bulbus vestibuli- corpus spongiosum",
+"Hymen- colliculus spermaticus",
+"Clitoris- penis",
+"Labium majus pudendi- scrotum"
+],
+0,
+{
+"y": "23-24",
+"e": "şık: D, E) Labium minus'un karşılığı penisin alt yüzüdür, scrotum'un karşılığı labium majus'tur. Bulbus vestibuli ile corpus spongiosum, clitoris ile penis eşleşmesi doğrudur.",
+"i": 1
+}
+],
+[
+"Hangisi tuba uterina’nın en uzun kısmıdır?",
+[
+"Infundibulum",
+"Ampulla",
+"Isthmus",
+"Pars uterina",
+"Fimbriae tubae"
+],
+1,
+{
+"y": "24-25",
+"e": "Ampulla tüpün en uzun ve en geniş kısmıdır, döllenme burada olur. Isthmus dar bölümdür. Pars uterina en kısa ve en dar yerdir. Infundibulum huni, fimbriae saçak kısmıdır.",
+"k": "A, C, D, E"
+}
+],
+[
+"Embriyonik olarak erkekteki a.ductus deferentis'in karşılığı olan arter aşağıdakilerden hangisidir?",
+[
+"A.uterina",
+"A. ovarica",
+"A. vaginalis",
+"A. vesicalis superior",
+"A. pudenda interna"
+],
+0,
+{
+"y": "24-25",
+"e": "A. ductus deferentis ile a. uterina birbirinin karşılığıdır. A. ovarica'nın karşılığı a. testicularis, a. vaginalis'in karşılığı a. vesicalis inferior'dur.",
+"k": "B, C, D, E"
+}
+],
+[
+"Ovariumun lateral yüzü ile komşuluk yapan sinir hangisidir?",
+[
+"n. obturatorius",
+"a. umbilicalis",
+"v. iliaca interna",
+"Ureter",
+"a. iliaca externa"
+],
+0,
+{
+"y": "25-26",
+"e": "Ovarium fossa ovarica'da durur, n. obturatorius bu çukurun yan duvarından geçer. Diğer şıklar sinir değildir; damar ya da üreterdir."
+}
+]
+]
+},
+{
+"t": "Erkek Genital Sistemi",
+"q": [
+[
+"I- Ductus excretorius II- Rete testis III- Tubuli seminiferi recti IV- Ductus semicircularis V- Ductuli efferentes Hangileri spermiyumun geçtiği kanallardır?",
+[
+"II-III-V",
+"I-II-IV",
+"II-III-IV",
+"I-IV-V",
+"III-IV-V"
+],
+0,
+{
+"y": "22-23",
+"e": "Sperm yolu: tubuli seminiferi recti, rete testis, ductuli efferentes, epididymis, ductus deferens. Ductus excretorius vesicula seminalis'in kanalıdır, ductus semicircularis iç kulaktadır.",
+"k": "B, C, D, E"
+}
+],
+[
+"Cutis scrotinin altındaki ( cutis scroti hariç) 4. Tabaka hangi oluşumun devamıdır?",
+[
+"Camper fasciası",
+"M.obliquus abdominis ext.",
+"M.obliquus abdominis int.",
+"Fascia transversalis",
+"Periton"
+],
+3,
+{
+"y": "22-23",
+"e": "Derinin altında sırayla tunica dartos, fascia spermatica externa, fascia cremasterica ve fascia spermatica interna vardır. Dördüncüsü olan fascia spermatica interna, fascia transversalis'ten gelir. Externa dış oblik, cremasterica iç oblik kastan gelir."
+}
+],
+[
+"1. Tunica dartos 2. Deri 3. Fascia spermatica externa 4. Fascia cremasterica Fascia spermatica internaya ulaşmak için yukarıdaki yapılar hangi sırayla kesilir?",
+[
+"1-2-3-4",
+"2-1-3-4",
+"2-3-1-4",
+"2-1-4-3",
+"1-2-4-3"
+],
+1,
+{
+"y": "23-24",
+"e": "Dıştan içe: deri, tunica dartos, fascia spermatica externa, fascia cremasterica. Sonra fascia spermatica interna'ya ulaşılır.",
+"k": "A, B, C, D, E"
+}
+],
+[
+"A. ductus deferentes sırasıyla hangisinin dalıdır/ ve kadındaki karşılığı nedir?",
+[
+"A. vesicalis superior/ a. vaginalis",
+"A. umbilicalis/ a. uterina",
+"A. vesicalis inferior/ a. Vaginalis",
+"A. pudenda interna/ a. rectalis media",
+"A. iliaca externa/ a. ovarica"
+],
+1,
+{
+"y": "23-24",
+"e": "E) A. ductus deferentis a. umbilicalis'ten çıkar, kadındaki karşılığı a. uterina'dır. A. vaginalis ise a. vesicalis inferior'un karşılığıdır.",
+"i": 1
+}
+],
+[
+"Aşağıdaki hangi damar scrotum’un beslenmesi için dal vermez?",
+[
+"A. pudenda interna",
+"A. pudenda externa",
+"A. cremasterica",
+"A. perinealis",
+"A.epigastrica superior"
+],
+4,
+{
+"y": "24-25",
+"e": "A. epigastrica superior karın ön duvarının üst kısmını besler. Scrotum'a a. pudenda interna ve externa ile a. cremasterica dal verir, a. perinealis de interna'nın dalıdır.",
+"k": "A, B, C, D"
+}
+],
+[
+"“Tunica albuginea, lamina visceralis'in altındaki tabakadır ve testis'in arka-dış tarafından içeri doğru ……………………adı ile girer.” boşluğuna gelmesi gereken uygun yapı hangisidir",
+[
+"Rete testis",
+"Mediastinum testis",
+"Lobuli testis",
+"Epididymis",
+"Ductuli efferentes"
+],
+1,
+{
+"y": "24-25",
+"e": "Tunica albuginea testisin arkasında kalınlaşıp içeri girer, buna mediastinum testis denir. Rete testis bunun içindeki kanal ağıdır. Lobuli testis bölmelerle ayrılan alanlardır.",
+"k": "A, C, D, E"
+}
+],
+[
+"Erkekte erektil yapılardan kanın büyük bölümünü drene eden, Ligamentum suspensorium penisi delip plexus venosus prostaticus'a açılan ven hangisidir?",
+[
+"v. dorsalis superficialis penis",
+"v. dorsalis profunda penis",
+"v. bulbi penis",
+"v. helicinae",
+"v. urethralis"
+],
+1,
+{
+"y": "25-26",
+"e": "V. dorsalis profunda penis erektil dokunun kanını toplayıp plexus venosus prostaticus'a boşaltır. Yüzeyel ven deri kanını taşır ve v. saphena magna'ya gider."
+}
+]
+]
+}
+]
+},
+{
+"id": "ck-his",
+"d": "Histoloji ve Embriyoloji",
+"g": [
+{
+"t": "Endokrin Histolojisi, Hipofiz ve Epifiz Bezi",
+"q": [
+[
+"Aşağıdaki endokrin hücrelerden hangisi oranjofil boyanır?",
+[
+"Somatotrop",
+"Mammotrop",
+"Tirotrop",
+"Gonadotrop",
+"Adrenokortikotrop"
+],
+0,
+{
+"y": "22-23, 23-24, 24-25, 25-26",
+"e": "Somatotroplar asidofildir ve orange G ile turuncu boyanır. Mammotrop da asidofildir ama karminle kırmızı boyanır (karminofil). Tirotrop, gonadotrop ve kortikotrop bazofildir."
+}
+],
+[
+"Adenohipofizin kromofil hücrelerinden en büyük salgı granülü olan hangisidir?",
+[
+"Gonadotrop",
+"Adrenokortikotrop",
+"Tirotrop",
+"Mammotrop",
+"Somatotrop"
+],
+3,
+{
+"y": "22-23, 23-24, 24-25, 25-26",
+"e": "Mammotrop granülleri özellikle gebelik ve emzirmede çok büyür, yaklaşık 600 nm'ye çıkar. Somatotrop granülleri 300-400 nm civarındadır, diğerlerininki daha küçüktür.",
+"n": "23-24'te \"adrenal bezin\" yazılmış; doğrusu adenohipofiz."
+}
+]
+]
+},
+{
+"t": "Endokrin Histolojisi 2, Tiroit-Paratiroit",
+"q": [
+[
+"Aşağıdaki endokrin hücrelerden hangisi kutuplaşma (polarite) gösterir?",
+[
+"Adrenal korteks hücreleri",
+"Pinealositler",
+"Tiroid folikül hücreleri",
+"Parafoliküler hücreler",
+"Paratiroid esas hücreleri"
+],
+2,
+{
+"y": "22-23, 23-24, 24-25, 25-26",
+"e": "Tiroid folikül hücresinin tepesi kolloide, tabanı damara bakar; bu yüzden belirgin kutupludur. Diğer endokrin hücreler kordon veya küme yapar, böyle bir lümene bakmaz."
+}
+]
+]
+},
+{
+"t": "Adrenal Bez Histolojisi ve Embriyolojisi",
+"q": [
+[
+"Aşağıdaki hücrelerden hangisi salgıladıkları hormonları salgı granüllerinde biriktirmez?",
+[
+"Feokromositler",
+"Somatotroplar",
+"Adrenal korteks hücreleri",
+"Gonadotroplar",
+"Parafoliküler hücreler"
+],
+2,
+{
+"y": "22-23, 23-24, 24-25, 25-26",
+"e": "Steroid hormonlar yağda çözünür, yapılınca hemen dışarı geçer, granülde birikmez. Diğer hücreler protein veya amin yapılı hormonlarını granülde saklar."
+}
+]
+]
+},
+{
+"t": "Hipofiz, Epifiz, Tiroid, Paratiroid Embriyolojisi",
+"q": [
+[
+"Hangisi nöral kristadan gelişir?",
+[
+"Paratiroidlerin oksifil hücreleri",
+"Paratiroidlerin esas hücreleri",
+"Adenohipofizin kromofil hücreleri",
+"Tiroidin foliküler hücreleri",
+"Tiroidin parafoliküler hücreleri"
+],
+4,
+{
+"y": "22-23, 23-24, 24-25, 25-26",
+"e": "Parafoliküler (C) hücreler nöral krista kökenlidir ve kalsitonin salgılar. Folikül hücreleri ağız tabanı endoderminden, paratiroid hücreleri 3. ve 4. yutak ceplerinden, adenohipofiz Rathke kesesinden gelişir.",
+"n": "22-23 dosyasında iki kez yazılmış."
+}
+]
+]
+},
+{
+"t": "Böbrek Histolojisi",
+"q": [
+[
+"Aşağıdakilerden hangisi renin salgılayan hücrelerdir?",
+[
+"Jukstoglomerüler hücreler",
+"Glomerül kapillerlerinin endotel hücreleri",
+"Proksimal tubul hücreleri",
+"Makula densa hücreleri",
+"Distal tubul hücreleri"
+],
+0,
+{
+"y": "22-23, 23-24",
+"e": "Renini afferent arteriyol duvarındaki jukstaglomerüler hücreler salgılar. Makula densa distal tübülde tuzu algılar ve sinyal gönderir, renin yapmaz."
+}
+],
+[
+"Renal korpüskül aşağıdaki yapılardan hangisini içermez?",
+[
+"Bowman kapsülü",
+"Distal tübül",
+"Viseral epitel hücresi",
+"Mezangial hücreler",
+"Glomerül bazal membranı"
+],
+1,
+{
+"y": "22-23, 23-24",
+"e": "Renal korpüskül glomerül ile Bowman kapsülünden oluşur; podosit, mezangial hücre ve bazal membran içindedir. Distal tübül ayrı bir bölümdür."
+}
+],
+[
+"Makula densa hücreleri aşağıdakilerin hangisinde bulunur?",
+[
+"Proksimal Tübül",
+"Toplayıcı Kanal",
+"Distal Tübül",
+"Henle'nin İnce Parçası",
+"Bowman Kapsülü"
+],
+2,
+{
+"y": "24-25, 25-26",
+"e": "Makula densa, distal tübülün glomerülün damar kutbuna değen kısmındaki özelleşmiş hücrelerdir. Proksimal tübül, ince kol, toplayıcı kanal ve Bowman kapsülünde yoktur."
+}
+],
+[
+"Böbrek cisimciğinin süzücü membranında (Filtrasyon bariyeri) yer almayan aşağıdakilerden hangisidir?",
+[
+"Endotel",
+"Podosit",
+"Pedisel",
+"Mezengial hücreler",
+"Bazal membran"
+],
+3,
+{
+"y": "24-25, 25-26",
+"e": "Filtrasyon bariyeri endotel, bazal membran ve podosit ayakçıklarından (pedisel) oluşur. Mezengial hücreler kapillerler arasında destek yapar, bariyerde yer almaz."
+}
+]
+],
+"les": "h-uriner"
+},
+{
+"t": "Böbrek - Üreter - Üretra - Mesane",
+"q": [
+[
+"Böbreklerde oluşan idrarı mesaneye ulaştıran yapı aşağıdakilerden hangisidir?",
+[
+"Üreter",
+"Mesane",
+"Üretra",
+"Distal tubul",
+"Afferent arteriyol"
+],
+0,
+{
+"y": "22-23, 23-24",
+"e": "İdrarı böbrekten mesaneye üreter taşır. Üretra mesaneden dışarı atar. Distal tübül ve afferent arteriyol böbreğin içindedir."
+}
+],
+[
+"Mesane epitel tipi nedir?",
+[
+"Tek katlı yassı epitel",
+"Tek katlı prizmatik epitel",
+"Transisyonel epitel",
+"Çok katlı yassı epitel",
+"Çok katlı kübik epitel"
+],
+2,
+{
+"y": "22-23, 23-24, 24-25, 25-26",
+"e": "Mesane, üreter ve pelvis renalis değişici (transizyonel) epitelle döşelidir. Bu epitel gerilince incelir ve idrara dayanıklıdır. Diğer epiteller bu esnekliği göstermez."
+}
+]
+],
+"les": "h-uriner"
+},
+{
+"t": "Üriner Sistem Embriyolojisi",
+"q": [
+[
+"Böbrek gelişiminde, üreterik tomurcuğun büyümesini ve dallanmasını düzenleyen faktör aşağıdakilerden hangisidir?",
+[
+"IGF",
+"PCNA",
+"EGF",
+"GDNF",
+"VEGF"
+],
+3,
+{
+"y": "22-23, 23-24, 24-25, 25-26",
+"e": "GDNF metanefrik mezenkimden salınır, üreterik tomurcuktaki RET reseptörüne bağlanıp dallanmayı başlatır. VEGF damar gelişiminde etkilidir, PCNA bir çoğalma belirtecidir. IGF ve EGF bu sinyalin ana faktörü değildir."
+}
+],
+[
+"Aşağıdakilerden hangisinden kalıcı böbrek gelişir?",
+[
+"Mezonefroz",
+"Metanefroz",
+"Pronefroz",
+"Splanknik Mezoderm",
+"Ektoderm"
+],
+1,
+{
+"y": "24-25, 25-26",
+"e": "Kalıcı böbrek metanefrozdan gelişir. Pronefroz işlev görmeden kaybolur. Mezonefroz geçici çalışır, kanalı erkekte genital yollara katılır."
+}
+]
+]
+},
+{
+"t": "Erkek Genital Sistem Histolojisi",
+"q": [
+[
+"Hangisi seminifer tübüle ait hücre değildir?",
+[
+"Leydig",
+"Sertoli",
+"Primer spermatosit",
+"Sekonder spermatosit",
+"Spermatogonia"
+],
+0,
+{
+"y": "22-23, 23-24",
+"e": "Leydig hücreleri tübüllerin arasındaki bağ dokusundadır. Sertoli hücresi ile spermatogonia ve spermatositler tübülün içindedir."
+}
+],
+[
+"Ejekülatta sperm morfolojisinin bozuk olmasına ne ad verilir?",
+[
+"Terospermi",
+"Normospermi",
+"Oligospermi",
+"Kriptospermi",
+"Astenospermi"
+],
+0,
+{
+"y": "22-23, 23-24",
+"e": "Teratospermi şekil bozukluğudur. Oligospermi sayı azlığı, astenospermi hareket azlığı, kriptospermi ejakülatta çok az sperm bulunması demektir."
+}
+],
+[
+"Erkek üreme sisteminde Kan-Testis bariyeri hangi bölümde bulunur?",
+[
+"Penis",
+"Seminifer tübül",
+"Ductus ejakülatoryus",
+"Korpus spongiyozum",
+"Ductus deferens"
+],
+1,
+{
+"y": "23-24, 24-25, 25-26",
+"e": "Kan-testis bariyeri seminifer tübülde, komşu Sertoli hücrelerinin arasındaki sıkı bağlantılarla kurulur. Diğer yapılar kanal veya erektil dokudur."
+}
+],
+[
+"Kan testis bariyerini aşağıdakilerden hangisi oluşturur?",
+[
+"Sertoli hücresi",
+"Leydig hücresi",
+"Spermatozit",
+"Spermatid",
+"Myoid hücreler"
+],
+0,
+{
+"y": "24-25, 25-26",
+"e": "Bariyeri Sertoli hücrelerinin sıkı bağlantıları oluşturur. Leydig testosteron yapar, spermatosit ve spermatid germ hücresidir. Myoid hücreler tübülün çevresinde kasılır."
+}
+],
+[
+"Semen içerisindeki spermlere enerji sağlayan früktozdan zengin sıvının sentezlendiği bez hangisidir?",
+[
+"Prostat",
+"Ductus deferens",
+"Ductus efferens",
+"Vesikula seminalis",
+"Littre bezleri"
+],
+3,
+{
+"y": "24-25, 25-26",
+"e": "Vesicula seminalis fruktozdan zengin, semenin en büyük bölümünü oluşturan sıvıyı salgılar. Prostat sitrik asit ve asit fosfatazdan zengin sıvı verir. Littre bezleri mukus salgılar."
+}
+]
+]
+},
+{
+"t": "Dişi Genital Histolojisi 1; Overler",
+"q": [
+[
+"Ovaryumda aşağıdaki hücrelerden hangisi ya da hangileri androjen hormonları salgılar? I. Oosit II. Germinal epitel hücreleri III. Granüloza hücreleri IV. Teka interna hücreleri V. Teka eksterna hücreleri",
+[
+"Yalnız I",
+"I ve III",
+"Yalnız IV",
+"I ve IV",
+"II, IV ve V"
+],
+2,
+{
+"y": "22-23, 24-25, 25-26",
+"e": "Androjeni LH etkisiyle teka interna yapar. Granüloza bu androjeni aromatazla östrojene çevirir. Teka eksterna bağ dokusudur; oosit ve germinal epitel hormon salgılamaz."
+}
+]
+]
+},
+{
+"t": "Dişi Genital Histolojisi 2; Tuba Uterina ve Uterus",
+"q": [
+[
+"Menstrual fazda dökülen endometrial tabaka/tabakalar aşağıdakilerden hangisidir?",
+[
+"Endometrium spongiozum ve kompaktum birlikte",
+"Endometrium bazalis ve kompaktum birlikte",
+"Sadece endometrium spongiozum",
+"Sadece endometrium bazalis",
+"Sadece endometrium kompaktum"
+],
+0,
+{
+"y": "22-23, 24-25",
+"e": "Menstruasyonda fonksiyonel tabaka dökülür; bu da kompaktum ile spongiozumdur. Bazalis kalır ve dokuyu yeniler."
+}
+],
+[
+"Menstual fazda endometriyumun hangi tabakası/tabakaları dökülür?",
+[
+"Endometriyum fonksiyonalis",
+"Endometriyum bazalis",
+"Myometriyum",
+"Perimetriyum",
+"Endometriyum bazalis ve myometriyum birlikte"
+],
+0,
+{
+"y": "23-24",
+"e": "şık: C, D, E) Dökülen kısım fonksiyonel tabakadır. Bazalis yenilenme için kalır. Myometriyum kas, perimetriyum dış örtüdür, dökülmezler.",
+"i": 1
+}
+]
+]
+},
+{
+"t": "Dişi Genital Histolojisi 3; Vagina ve Meme Bezi",
+"q": [
+[
+"Montgomeri bezleri nerede bulunur?",
+[
+"Areola mammada",
+"Serviks mukozasında",
+"Plasentanın desidua bazalisinde",
+"Eksternal vaginal orifisin iki yanında",
+"Klitoris ve dış üretra deliği çevresinde"
+],
+0,
+{
+"y": "22-23, 24-25, 25-26",
+"e": "Montgomery bezleri areoladaki yağ bezi benzeri bezlerdir ve emzirmede meme başını nemli tutar. Vagina girişinin yanındakiler Bartholin, üretra çevresindekiler Skene bezleridir."
+}
+],
+[
+"Meme bezi hangi tipte bir bezdir?",
+[
+"Basit dallanmış alveoler",
+"Bileşik tübüloalveoler",
+"Bileşik alveoler",
+"Basit tübüler",
+"Bileşik Tubuler"
+],
+2,
+{
+"y": "22-23, 23-24",
+"e": "Meme bezi birçok lobdan oluşan, kanalları dallanan bileşik bir bezdir. Süt yapan son kısımlar alveol şeklindedir. Basit bezlerde kanal dallanmaz.",
+"n": "Sınavda \"bileşik alveoler\" kabul edilmiş. Junqueira gibi kitaplarda \"bileşik tubuloalveoler\" geçer; slayttaki ifadeye bak."
+}
+]
+]
+},
+{
+"t": "Dişi Genital Embriyolojisi",
+"q": [
+[
+"Gonadlar hangisinden gelişir?",
+[
+"Lateral plak mezodermi",
+"İntermediyer mezoderm",
+"Paraksiyel mezoderm",
+"Ekstraembriyonik mezoderm",
+"Brakiyal arkus mezodermi"
+],
+1,
+{
+"y": "22-23, 23-24, 24-25, 25-26",
+"e": "Gonadlar intermediyer mezodermin ürogenital kabartısından gelişir. Germ hücreleri ise oraya yolk kesesinden göç eder. Paraksiyel mezodermden somitler, lateral plaktan vücut boşluğu zarları gelişir."
+}
+]
+]
+},
+{
+"t": "Erkek Genital Sistem Embriyolojisi",
+"q": [
+[
+"Testislerin zamanında inmemesi durumuna ne ad verilir?",
+[
+"Kriptorşismus",
+"Hipospadias",
+"Epispadias",
+"Klinefelter sendromu",
+"Turner sendromu"
+],
+0,
+{
+"y": "22-23, 23-24, 24-25, 25-26",
+"e": "İnmemiş testise kriptorşidizm denir. Hipospadias üretra ağzının penisin altında, epispadias üstünde açılmasıdır. Klinefelter (47,XXY) ve Turner (45,X) kromozom bozukluklarıdır."
+}
+],
+[
+"Leydig hücrelerinden Testosteron salınımı ne zaman başlar?",
+[
+"Gestasyonun 8. saati",
+"Gestasyonun 8.haftası",
+"Embriyonik gelişimin 5.ayı",
+"Embriyonik gelişimin 8.ayı",
+"Doğumdan sonra"
+],
+1,
+{
+"y": "22-23, 23-24",
+"e": "Leydig hücreleri gestasyonun 8. haftasında testosteron salgılamaya başlar ve erkek genital yolları bunun etkisiyle gelişir. 5. ve 8. aylar geç kalır."
+}
+]
+]
+}
+]
+},
+{
+"id": "ck-fiz",
+"d": "Fizyoloji",
+"g": [
+{
+"t": "Endokrin Giriş",
+"q": [
+[
+"Peptid ve protein yapılı hormonların sentez, depolanma ve salgılanma süreçleri ile ilgili verilen bilgilerden hangisi yanlıştır?",
+[
+"Granüllü endoplazmik retikulumda (GER) sentezlenirler.",
+"Sentezlenen ilk formları genellikle inaktif \"preprohormon\"dur.",
+"Aktif hormon haline geldikten sonra sekretuvar veziküllerde depolanırlar.",
+"Lipidde çözünürlükleri yüksek olduğu için hücre membranından difüzyonla çıkarlar.",
+"Ekzositozu uyaran temel olaylardan biri sitozolik kalsiyum konsantrasyonunun artmasıdır."
+],
+3,
+{
+"y": "25-26",
+"e": "Peptit hormonlar suda çözünür, zardan geçemez; kalsiyumla uyarılan ekzositozla çıkar. Yağda çözünüp difüzyonla çıkanlar steroidlerdir. Diğer şıklar doğrudur."
+}
+]
+]
+},
+{
+"t": "Hipotalamus ve Hipofiz Hormonları",
+"q": [
+[
+"Hangisi büyüme hormonu sentezini ve salınımını inhibe eder?",
+[
+"Somatostatin",
+"Egzersiz",
+"GhRH",
+"Stres",
+"Azalmış kan glikoz düzeyi"
+],
+0,
+{
+"y": "22-23",
+"e": "Somatostatin GH salgısını baskılar. Egzersiz, stres, GHRH ve kan şekerinin düşmesi GH'yi artırır."
+}
+],
+[
+"Kan basıncının düşmesine cevap olarak nörohipofizden salınan hormon?",
+[
+"Oksitosin",
+"LH",
+"TSH",
+"ACTH",
+"AVP"
+],
+4,
+{
+"y": "22-23",
+"e": "AVP (ADH) nörohipofizden salınır; su tutar ve damarı daraltarak basıncı yükseltir. Oksitosin de oradan çıkar ama basınç düşüşüne yanıt değildir. LH, TSH ve ACTH ön hipofiz hormonudur."
+}
+],
+[
+"Hipotalamusta prolaktin sentez ve salınımını kontrol eden katekolamin?",
+[
+"TRH",
+"GnRH",
+"Dopamin",
+"Adrenalin",
+"ADH"
+],
+2,
+{
+"y": "22-23",
+"e": "Dopamin hipotalamustan gelir ve prolaktini sürekli baskılar, aynı zamanda bir katekolamindir. TRH prolaktini artırabilir ama katekolamin değildir. Adrenalin katekolamindir ama bu görevi yoktur."
+}
+],
+[
+"32 yaşında kadın bir hasta 4 ay adet görmemiş. Gebelik testi negatif çıkmıştır. Anamnezde bir süredir baş ağrısı için analjezik ve nöroleptik ajan kullanma öyküsü vardır. Tanı için hangi hormonun serum seviyesine bakılır?",
+[
+"Prolaktin",
+"ACTH",
+"GH",
+"İnsülin",
+"Parathormon"
+],
+0,
+{
+"y": "22-23",
+"e": "Nöroleptikler dopamin reseptörünü kapatır, prolaktin yükselir. Yüksek prolaktin GnRH'yi baskılayıp adeti keser. Diğer hormonlar bu tabloyu açıklamaz."
+}
+],
+[
+"Aşağıdakilerden hangisini hipotalamus hem salgılar hem depolar?",
+[
+"LH",
+"ADH",
+"Somatostatin",
+"TSH",
+"Somatomedin"
+],
+1,
+{
+"y": "23-24",
+"e": "LH ve TSH ön hipofizde, somatomedin (IGF-1) başlıca karaciğerde yapılır. Somatostatin hipotalamustan portal dolaşıma verilir.",
+"n": "ADH hipotalamusta yapılır, aslında arka hipofizde depolanır. Şıklar içinde en uygunu ADH.",
+"i": 1
+}
+],
+[
+"Hipotalamus ve hipofiz bezi arasındaki ilişki aşağıdaki seçeneklerden hangisinde en doğru bir şekilde açıklanmıştır?",
+[
+"Hipotalamus ile hipofiz arasında hiçbir bağlantı yoktur.",
+"Hipofiz bezi, hipotalamusun tüm salgılarını tek yönlü olarak yönetir.",
+"Hipotalamus, hipofiz bezine hormon salgılamasını düzenleyen salgılar gönderir.",
+"Ön hipofiz hormonları hipotalamusta sentezlenip ön hipofizde depolanır.",
+"Arka hipofiz, hipotalamustan portal damarlarla gelen hormonlarla uyarılır."
+],
+2,
+{
+"y": "24-25",
+"e": "Hipotalamus, uyarıcı ve baskılayıcı hormonlarını portal damarlarla ön hipofize gönderir. Ön hipofiz hormonları hipofizde yapılır. Arka hipofiz portal damarla değil sinir uzantılarıyla bağlıdır.",
+"k": "A, B, D, E"
+}
+],
+[
+"Büyüme hormonu (GH) ve onun düzenleyici mekanizmaları ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+[
+"Salgısını GHRH uyarır, somatostatin baskılar.",
+"Büyüme etkilerinin çoğunu IGF-1 aracılığıyla gösterir.",
+"Salgısı derin uykunun başında artar.",
+"Yağ dokusunda lipolizi artırır.",
+"GH'nin metabolik etkileri sadece anabolik olup, katabolik süreçleri hiç etkilemez."
+],
+4,
+{
+"y": "24-25",
+"e": "GH protein yapımında anabolik, yağ dokusunda kataboliktir (lipoliz yapar). \"Hiç etkilemez\" ifadesi bu yüzden yanlıştır. GHRH, IGF-1 ve uykuyla ilgili ifadeler doğrudur.",
+"k": "A, B, C, D"
+}
+],
+[
+"Aşağıdaki ifadelerden hangisi prolaktin hormonunun fizyolojik etkileri ve düzenleyici mekanizmaları hakkında yanlıştır?",
+[
+"Salgısı hipotalamustan gelen dopamin ile baskılanır.",
+"Meme bezinde süt yapımını uyarır.",
+"Yüksek düzeyleri GnRH salgısını baskılayarak adet düzensizliği yapabilir.",
+"Bebeğin emmesi salgısını artırır.",
+"Prolaktin, hipofiz bezinin arka lobundan salgılanır ve emzirme sırasında süt kanallarının kasılmasını sağlar."
+],
+4,
+{
+"y": "24-25",
+"e": "Prolaktin ön hipofizden salgılanır ve süt yapımını sağlar. Arka hipofizden çıkıp kanalları kasarak sütü fışkırtan oksitosindir. Diğer ifadeler doğrudur.",
+"k": "A, B, C, D"
+}
+],
+[
+"Endokrin olmayan hedef bezin düzenlenmesinde başlıca rol oynayan adenohipofiz hormonu hangisidir?",
+[
+"TSH",
+"ACTH",
+"LH",
+"Prolaktin",
+"FSH"
+],
+3,
+{
+"y": "24-25",
+"e": "Prolaktinin hedefi memedir, endokrin bez değildir. TSH tiroidi, ACTH adrenal korteksi, LH ve FSH gonadları uyarır.",
+"k": "A, B, C, E"
+}
+],
+[
+"Uzun kemiklerin epifiz plakları kapandıktan sonra (ergin yaşta) Büyüme hormonunun (GH) aşırı salgılanması durumunda el, ayak ve yüz kemiklerinde kalınlaşma ile seyreden tablo hangisidir?",
+[
+"Jigantizm (Devlik)",
+"Cücelik",
+"Akromegali",
+"Akromikri",
+"Panhipopituitarizm"
+],
+2,
+{
+"y": "25-26",
+"e": "Epifiz kapandıktan sonra boy uzamaz; fazla GH el, ayak ve yüzü kalınlaştırır, buna akromegali denir. Epifiz açıkken olursa jigantizm gelişir. Cücelik GH eksikliğinde görülür."
+}
+],
+[
+"Hipofiz ön lobunda (adenohipofiz) bulunan hücre grupları ve salgıladıkları hormonlar eşleştirildiğinde, vücuttaki tüm dokularda büyümeyi stimüle eden hormon hangi hücrelerden salgılanır?",
+[
+"Tirotroplar",
+"Kortikotroplar",
+"Somatotroplar",
+"Laktotroplar",
+"Gonadotroplar"
+],
+2,
+{
+"y": "25-26",
+"e": "Büyüme hormonu somatotroplardan salgılanır. Tirotroplar TSH, kortikotroplar ACTH, laktotroplar prolaktin, gonadotroplar FSH ve LH yapar."
+}
+]
+]
+},
+{
+"t": "Tiroit Bezi Fizyolojisi",
+"q": [
+[
+"Tiroid hormonu sekresyonu kontrolünde hangisi hipotalamustan salgılanan bir hormon?",
+[
+"TRH",
+"TSH",
+"T3",
+"T4",
+"Kortizol"
+],
+0,
+{
+"y": "22-23",
+"e": "TRH hipotalamustan çıkar. TSH hipofizden, T3 ve T4 tiroidden, kortizol adrenal korteksten salgılanır."
+}
+],
+[
+"Aşağıdakilerden hangisi TSH 'ın tiroid hormonu üzerindeki etkileri ile ilgili yanlış ifadedir?",
+[
+"Tirozinin iyotlanmasının arttırır.",
+"Tiroid hücrelerinin büyüklüğünü arttırır.",
+"Tiroid salgı aktivitesinin artması",
+"Tiroid hücrelerinin silindirik şekilden kübik şekle dönüştürür.",
+"Tiroglobulinin proteolizini arttırır."
+],
+3,
+{
+"y": "22-23, 23-24",
+"e": "TSH hücreleri büyütür ve kübik şekilden silindirik şekle çevirir; D bunun tersini söyler. İyotlanma, tiroglobulin yıkımı ve salgı TSH ile artar.",
+"k": "E"
+}
+],
+[
+"Bazal metabolizmada azalma, soğuğa dayanıksızlık,bellekte azalma,kuru-sarı deri şikayetleriyle dahiliye polikliniğine gelen hastada hangisi görülmez?",
+[
+"Egzoftalmi, taşikardi",
+"TSH artışı",
+"TSH azalması",
+"T4 azalması",
+"İyot eksikliği"
+],
+0,
+{
+"y": "23-24",
+"e": "Halsiz, üşüyen ve cildi kuru hasta hipotiroidiyi düşündürür. Egzoftalmi ve taşikardi hipertiroidi bulgusudur. TSH primer tipte artar, sekonder tipte azalır; T4 düşer, sebep iyot eksikliği olabilir.",
+"i": 1
+}
+],
+[
+"Tiroid hormonları sentez aşamaları arasında yer almayan seçenek hangisidir",
+[
+"İyotlu tirozil moleküllerinin birleşmesi (Coupling)",
+"İyodür iyonunun oksidasyonu",
+"Tirozinin iyodinasyonu",
+"Tirozinin liyaz tepkimesine uğraması",
+"İyodür iyonunun tiroidde konsantre edilmesi"
+],
+3,
+{
+"y": "23-24",
+"e": "Sentez basamakları: iyodür alımı, oksidasyon, tirozinin iyotlanması ve birleşme (coupling). Liyaz tepkimesi yoktur.",
+"i": 1
+}
+],
+[
+"Aşağıdakilerden hangisi tiroid hormon sentezinde ilk basamaktır?",
+[
+"İyodun kandan bez hücresi ve foliküllere taşınması",
+"Tiroglobulin sentezi",
+"Tirozin aminoasidinin foliküle salınması",
+"İyodun oksidasyonu",
+"İyotlu tirozillerin birleşmesi"
+],
+0,
+{
+"y": "25-26",
+"e": "İlk basamak iyodürün kandan hücreye pompalanmasıdır (NIS). Oksidasyon, iyotlanma ve birleşme bundan sonra gelir."
+}
+]
+],
+"les": "f-tiroit"
+},
+{
+"t": "Adrenal Hormonlar",
+"q": [
+[
+"Aşağıdaki hormonlardan hangisi kan şekerini yükseltmez?",
+[
+"Adrenalin",
+"Tiroksin",
+"ACTH",
+"Aldosteron",
+"Glukagon"
+],
+3,
+{
+"y": "22-23",
+"e": "Aldosteron tuz ve su dengesini düzenler, şekere belirgin etkisi yoktur. Adrenalin ve glukagon glikojeni yıkar. ACTH kortizol üzerinden, tiroksin de emilim ve glukoneogenezle şekeri yükseltir."
+}
+],
+[
+"1- Kandaki Na ve Cl miktarı azalır 2- Kan ozmotik basıncı yükselir 3- Aldosteron salgısı azalır 4- ACTH salgısı azalır Kandaki tuz miktarının artmasına bağlı olarak gerçekleşme sırası nedir?",
+[
+"1-2-3-4",
+"2-4-3-1",
+"4-3-2-1",
+"2-3-1-4",
+"3-4-1-2"
+],
+1,
+{
+"y": "22-23",
+"e": "Tuz artınca önce kanın ozmotik basıncı yükselir. Sonra ACTH, ardından aldosteron azalır. Aldosteron azalınca Na ve Cl idrarla atılır ve kandaki düzeyi düşer.",
+"k": "A, B, C, D, E"
+}
+],
+[
+"Sempatik sinir sistemine bağlantılı olan endokrin organ?",
+[
+"Böbreküstü bezi medullası",
+"Paratiroid",
+"Epifiz",
+"Pankreas",
+"Tiroid"
+],
+0,
+{
+"y": "22-23",
+"e": "Adrenal medulla, sempatik preganglionik liflerin doğrudan uyardığı bir yapıdır ve adrenalin salgılar. Diğerleri sempatik sistemin parçası sayılmaz."
+}
+],
+[
+"Sakarya Üniversitesi Tıp Fakültesi öğrencisinden bir grup bir bahar günü Kartalkaya’ya gezi düzenlerler. Ormanda ilerlerken bir ayı yavrusu gören öğrenciler. Çok sevinir ve ayı yavrusuyla selfie çekinmek isterler. Tam selfie çekilecekken anne ayıyı farkedip kaçmaya başlarlar. Anne ayıdan kaçarken aşağıdaki hormonlardan hangisi artar?",
+[
+"ACTH",
+"Oksitosin",
+"İnsülin",
+"Testosteron",
+"DHEA"
+],
+0,
+{
+"y": "22-23",
+"e": "Korku ve stres hipotalamus-hipofiz-adrenal eksenini çalıştırır, ACTH ve kortizol artar. Streste insülin ve testosteron baskılanır. Oksitosin emme ve doğumla artar."
+}
+],
+[
+"Aşağıdaki hormonların hangisi kandaki miktarı yada dışardan aşırı kullanılması kan glukozunu yükselterek diyabete yol açar?",
+[
+"Kortizol",
+"Parathormon",
+"Kalsitonin",
+"ADH",
+"İnsülin"
+],
+0,
+{
+"y": "23-24",
+"e": "Kortizol glukoneogenezi artırır ve insüline direnç yapar; fazlası steroid diyabetine yol açar. İnsülin şekeri düşürür. Diğerlerinin şekere belirgin etkisi yoktur.",
+"k": "B, C, D, E",
+"i": 1
+}
+],
+[
+"Bir otoimmün hastalığın tedavisi için kortizol uygulanır Kortizol tedavisine yanıt olarak aşağıdakilerden hangisinin oluşma olasılığı en düşüktür?",
+[
+"Hiperglisemi",
+"Kan basıncı artışı",
+"CRH salgısının azalması",
+"Artmış plazma C – peptit seviyesi",
+"Adrenal bezde hipertrofi"
+],
+4,
+{
+"y": "23-24",
+"e": "Dışarıdan verilen kortizol CRH ve ACTH'ı baskılar, adrenal bez küçülür (atrofi). Hipertrofi bu yüzden beklenmez. Hiperglisemi ve buna bağlı C-peptit artışı ile tansiyon artışı görülebilir."
+}
+],
+[
+"Kortizol hormonunun metabolik etkileri ve salgılanma düzeni ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+[
+"Karaciğerde glukoneogenezi artırır.",
+"Yüksek dozda antiinflamatuvar etki gösterir.",
+"Salgılanması ACTH tarafından kontrol edilir.",
+"Kortizol salgısı, sirkadiyen ritimle düzenlenir ve gece yarısı en yüksek seviyelere ulaşır, sabah ise en düşük seviyelerdedir.",
+"Stres durumunda salgısı artar."
+],
+3,
+{
+"y": "24-25",
+"e": "Kortizol sabah en yüksek, gece yarısı en düşüktür; D tersini söyler. Glukoneogenez, antiinflamatuvar etki, ACTH kontrolü ve stresle artış doğrudur.",
+"k": "A, B, C, E"
+}
+],
+[
+"Aldosteronun metabolik etkileri ve aşırı aldosteron üretimi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+[
+"Distal tübül ve toplayıcı kanalda sodyum geri emilimini artırır.",
+"İdrarla potasyum atılımını artırır.",
+"Aşırı üretiminde hipertansiyon görülür.",
+"Aldosteron, kaslarda glikojen depolanmasını artırarak kas gücünü artırır.",
+"Aşırı üretiminde hipokalemiye bağlı kas güçsüzlüğü gelişebilir."
+],
+3,
+{
+"y": "24-25",
+"e": "Fazla aldosteron potasyum kaybettirir, kas gücü artmaz, azalır. Sodyum tutulumu, potasyum atılımı ve hipertansiyon doğrudur.",
+"k": "A, B, C, E"
+}
+],
+[
+"Kortizolün (glukokortikoid) karbonhidrat, protein ve yağ metabolizması üzerindeki etkileri düşünüldüğünde aşağıdakilerden hangisi beklenen bir etkidir?",
+[
+"Hücrelerin glukoz kullanımını artırarak kan şekerini düşürür.",
+"Karaciğer dışındaki tüm hücrelerde protein sentezini artırır.",
+"Karaciğerde glikoneojenezi stimüle ederek kan glikoz düzeyini yükseltir.",
+"İnsüline olan duyarlılığı artırır.",
+"Yağların enerji için kullanılmasını baskılayarak depolanmasını sağlar."
+],
+2,
+{
+"y": "25-26",
+"e": "Kortizol karaciğerde glukoneogenezi artırır, kan şekeri yükselir. Hücrelerin glukoz kullanımını, karaciğer dışı protein yapımını ve insülin duyarlılığını azaltır. Yağları enerji için harekete geçirir."
+}
+],
+[
+"Aldosteron hormonu ve vücuttaki elektrolit dengesi üzerindeki etkileri ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+[
+"Sodyum emilimine bağlı olarak ozmotik basınçla su tutulumu artar.",
+"Kandaki potasyum K(+) ve hidrojen H(+) iyonlarının tutulumunu artırarak asidoza neden olur.",
+"Ter ve tükürük bezlerinden sodyum çıkarılmasını azaltır.",
+"Eksikliğinde kalp debisi azalır ve şoka benzer bir tablo gelişebilir.",
+"Distal tübül ve toplayıcı kanallarda sodyum geri emilimini artırır."
+],
+1,
+{
+"y": "25-26",
+"e": "Aldosteron K ve H iyonlarını tutmaz, attırır; fazlası hipokalemi ve alkaloz yapar. Sodyum ve su tutulumu ile eksikliğinde şok tablosu doğrudur."
+}
+]
+]
+},
+{
+"t": "Pankreas ve Endokrin Fizyolojisi",
+"q": [
+[
+"İnsülin hormonu ile ilgili aşağıdaki önermelerden hangisi yanlıştır?",
+[
+"Yarılanma ömrü kısadır.",
+"Preprohormon olarak sentezlenir.",
+"Tirozin kinaz aracılığı ile hücre içi işlevleri yerine getirir.",
+"Başlıca hedef doku karaciğer ve beyindir.",
+"İnsülinaz enzimi eliminasyonu sağlar."
+],
+3,
+{
+"y": "22-23, 25-26",
+"e": "İnsülinin başlıca hedefleri karaciğer, kas ve yağ dokusudur. Beyin glukozu insüline gerek duymadan alır. Kısa yarı ömür, preprohormon, tirozin kinaz ve insülinaz doğrudur."
+}
+],
+[
+"Aşağıdakilerden hangisi pankreas beta hücrelerinden salınır?",
+[
+"Amilin",
+"Ghrelin",
+"Glukagon",
+"Somatostatin",
+"Nöropeptit y"
+],
+0,
+{
+"y": "22-23, 24-25",
+"e": "Beta hücreleri insülin ve amilin salgılar. Glukagon alfa, somatostatin delta hücrelerinden çıkar. Ghrelin başlıca mideden salınır."
+}
+],
+[
+"Aşağıdakilerden hangisi pankreas beta hücrelerinden insülin ile birlikte salınan bir hormondur?",
+[
+"Glukagon",
+"Leptin",
+"Ghrelin",
+"Somatostatin",
+"Amilin"
+],
+4,
+{
+"y": "25-26",
+"e": "Amilin insülinle aynı granülde depolanır ve birlikte salınır. Glukagon alfa, somatostatin delta hücresinden; leptin yağ dokusundan, ghrelin mideden gelir."
+}
+],
+[
+"İnsülinle ilgili hangisi yanlıştır?",
+[
+"Başlıca hedef doku karaciğer ve beyindir",
+"Delta hücrelerinden sentezlenir",
+"Tirozin kinaz reseptörü aracılığıyla etki eder",
+"Yarı ömrü kısadır",
+"Kan glikoz düzeyini düşürür"
+],
+0,
+{
+"y": "23-24",
+"e": "Delta hücreleri somatostatin salgılar. C, D ve E doğrudur: insülin tirozin kinaz reseptörü kullanır, yarı ömrü kısadır ve kan şekerini düşürür.",
+"n": "İki şık da yanlış bilgi: insülin beta hücresinden salgılanır (B), beyin başlıca hedef değildir (A). Sonraki ve önceki yıllarda sorulan şık A'dır.",
+"k": "C, D, E",
+"i": 1
+}
+]
+],
+"les": "f-pankreas"
+},
+{
+"t": "Paratiroid Bezi ve Kalsiyum Fosfat Dengesi",
+"q": [
+[
+"Aşağıdakilerden hangisi serum fosfattaki artışlara yanıt olarak osteoblastlarda üretilen ve fizyolojik etkilerini proksimal tübül üzerine uygulamak için klotho’nun varlığına ihtiyaç duyan proteindir?",
+[
+"BDNF",
+"FGF-23",
+"IGF-1",
+"NGF",
+"IBMX"
+],
+1,
+{
+"y": "22-23",
+"e": "FGF-23 fosfat yükselince kemikten salınır, klotho ile birlikte proksimal tübülde fosfat atılımını artırır. BDNF ve NGF sinir büyüme faktörüdür. IGF-1 büyümeyle ilgilidir, IBMX bir fosfodiesteraz inhibitörüdür."
+}
+],
+[
+"Hiperparatiroidizmde aşağıdakilerden hangisinin plazma seviyesi düşer?",
+[
+"Fosfat",
+"Potasyum",
+"Sodyum",
+"Kalsiyum",
+"Kalsitonin"
+],
+0,
+{
+"y": "22-23",
+"e": "PTH böbrekten fosfat atılımını artırır, fosfat düşer. Kalsiyum yükselir. Yüksek kalsiyum kalsitonini de artırabilir. Sodyum ve potasyum belirgin değişmez."
+}
+],
+[
+"Aşağıdakilerden hangisi doğrudur?",
+[
+"Kan PH'sı artışı iyonize Ca miktarını artırır",
+"Kan PH'sı azalışı iyonize Ca miktarını azaltır",
+"PTH düzeyi kan Ca düzeyi ile ters ilişkidir",
+"PTH düzeyi kan Ca düzeyi ile doğrusel ilişkidir",
+"PTH kemiklerden Ca salınımını azaltır"
+],
+2,
+{
+"y": "23-24",
+"e": "Kalsiyum düşünce PTH artar, yükselince azalır. Alkalozda albümine bağlanan Ca artar, iyonize Ca düşer; asidozda tersi olur. PTH kemikten Ca salınımını artırır."
+}
+],
+[
+"Aşağıdakilerden hangisi PTH'nın doğrudan etkisidir?",
+[
+"25 hidroksikolekalsiferol oluşum hızını kontrol eder",
+"Kalsiyum bağlayıcı proteinin oluşum hızını kontrol eder",
+"1,25-dihidroksikolekalsiferol oluşum hızını kontrol eder",
+"İnce bağırsak mukozasında kalsiyumun taşınma hızını kontrol eder",
+"Renal tübüler fosfatın yeniden emilimini uyarır"
+],
+2,
+{
+"y": "23-24",
+"e": "PTH böbrekte 1-alfa hidroksilazı uyarır, aktif D vitamini oluşur. 25-hidroksilasyon karaciğerdedir. Bağırsaktaki Ca taşınması ve bağlayıcı protein D vitamini aracılığıyla, dolaylı etkilenir. PTH fosfat geri emilimini azaltır.",
+"i": 1
+}
+],
+[
+"Parathormonun (PTH) etkileri ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+[
+"Kemikten kalsiyum salınımını artırır.",
+"Böbrek distal tübülünde kalsiyum geri emilimini artırır.",
+"Böbrekten fosfat atılımını artırır.",
+"Böbrekte aktif D vitamini oluşumunu artırır.",
+"PTH, böbreklerde su ve sodyum geri emilimini artırarak vücuttaki sıvı dengesini düzenler."
+],
+4,
+{
+"y": "24-25",
+"e": "B, C, D) PTH'nin su ve sodyum dengesini düzenleme görevi yoktur; bunu ADH ve aldosteron yapar. Diğer şıklar PTH'nin bilinen etkileridir."
+}
+],
+[
+"Klinik olarak ‘’ hipokalsemik tetani ‘’ gelişen bir hastada aşağıdaki bulgulardan hangisinin görülmesi beklenmez?",
+[
+"Sinir ve kas hücrelerinde Na+ geçirgenliğinin artmasıyla eksitabilitenin yükselmesi",
+"Kol kaslarının spazmı sonucu oluşan karpopedal spazm",
+"Kalbin QT aralığında kısalma ve nöronal aktivitelerde depresyon",
+"Larinks kaslarında şiddetli spazm (laringospazm) nedeniyle solunum yolu tıkanıklığı",
+"Motor sinirlerde oluşan spontan deşarjlar"
+],
+2,
+{
+"y": "25-26",
+"e": "Hipokalsemide QT uzar ve sinirler aşırı uyarılır; C hiperkalsemi bulgusudur. Na geçirgenliği artışı, karpopedal spazm, laringospazm ve spontan deşarj tetanide görülür."
+}
+]
+]
+},
+{
+"t": "Erkek Üreme Fizyolojisi",
+"q": [
+[
+"Aşağıda verilen hücre ve salgıladıkları hormon eşlemelerinden hangisi yanlıştır?",
+[
+"Sertoli hücreleri-İnhibin, Androjen bağlayıcı protein",
+"Granuloza hücreleri- Östrojen, Progesteron",
+"Leydig hücreleri- Testosteron, Müllerian inhibiting faktör",
+"Sinsityotrofoblast hücreleri- Koryonik gonadotropin (hCG)",
+"Korpus luteum-Östrojen, Progesteron"
+],
+2,
+{
+"y": "22-23",
+"e": "Müllerian inhibe edici faktör Sertoli hücresinden salgılanır. Leydig sadece testosteron yapar. Diğer eşleşmeler doğrudur."
+}
+],
+[
+"İnhibin, hipofiz hormonlarından hangisinin salgılanmasını inhibe eder?",
+[
+"FSH",
+"LH",
+"ACTH",
+"Prolaktin",
+"TSH"
+],
+0,
+{
+"y": "22-23",
+"e": "İnhibin ön hipofizde yalnız FSH'yi baskılar. LH'yi testosteron, ACTH'ı kortizol, TSH'yi tiroid hormonları baskılar. Prolaktini dopamin baskılar."
+}
+],
+[
+"Spermatogenezde rolü olmayan hormon hangisidir?",
+[
+"Gh",
+"Östrojen",
+"Dihidrotestosteron",
+"LH",
+"FSH"
+],
+2,
+{
+"y": "22-23",
+"e": "Spermatogenezde testosteron, LH, FSH, östrojen ve GH rol alır. DHT ise prostat, dış genital bölge ve kıllanma üzerinde etkilidir."
+}
+],
+[
+"Semene sıvı bakımından en çok katkı yapan bez aşağıdakilerden hangisidir?",
+[
+"Epididimis",
+"Prostat",
+"Testis",
+"V.seminalis",
+"Bulboüretral bez"
+],
+3,
+{
+"y": "23-24",
+"e": "Semenin yaklaşık %60'ı vesicula seminalis'ten gelir. Prostat yaklaşık %30, testis ve epididimis %10 kadar katkı verir. Bulboüretral bezin payı çok azdır.",
+"i": 1
+}
+],
+[
+"Sertoli hücrelerinin aşağıdaki fonksiyonlarından hangisi FSH hormon sekresyonunun negatif geribildirim kontrolüne aracılık eder?",
+[
+"Androjen bağlayıcı protein sentezi",
+"Kan-testis bariyerini oluşturma",
+"Germ hücrelerine besin sağlama",
+"İnhibin sentezi",
+"Müllerian inhibe edici faktör sentezi"
+],
+3,
+{
+"y": "24-25",
+"e": "Sertoli'den salınan inhibin hipofizde FSH'yi azaltır. Androjen bağlayıcı protein testosteronu tübülde tutar. Bariyer ve besleme FSH'nin geri bildirimine aracılık etmez.",
+"k": "A, B, C, E"
+}
+],
+[
+"Erkeklerde Sertoli hücrelerinden salgılanarak ön hipofizde FSH salınımını baskılayan hormon aşağıdakilerden hangisidir?",
+[
+"Progesteron",
+"Testosteron",
+"LH",
+"Dihidrotestosteron",
+"İnhibin"
+],
+4,
+{
+"y": "25-26",
+"e": "İnhibin FSH'yi özgül olarak baskılar. Testosteron daha çok GnRH ve LH'yi baskılar ve Leydig'den çıkar. LH hipofiz hormonudur."
+}
+],
+[
+"Leydig hücrelerinden testosteron salgısını aşağıdakilerden hangisi stimüle eder?",
+[
+"İnhibin",
+"TRH",
+"ACTH",
+"LH",
+"Prolaktin"
+],
+3,
+{
+"y": "25-26",
+"e": "LH Leydig hücresindeki reseptörüne bağlanıp testosteronu artırır. İnhibin FSH'yi baskılar, ACTH adrenal kortekse, TRH hipofize etki eder. Yüksek prolaktin testosteronu azaltır."
+}
+]
+]
+},
+{
+"t": "Kadın Üreme Fizyolojisi",
+"q": [
+[
+"Oogenezin hangi aşamasında folikülde folikül Sıvısı oluşmaya başlar?",
+[
+"Primordial folikül",
+"Primer folikül",
+"Sekonder folikül",
+"Graaf folikül",
+"Atretik folikül"
+],
+2,
+{
+"y": "23-24",
+"e": "Granüloza hücreleri arasında sıvı birikmesi sekonder (antral) folikülle başlar. Primordial ve primer folikülde sıvı yoktur. Graaf folikülünde antrum zaten büyümüştür.",
+"i": 1
+}
+],
+[
+"Aşağıdakilerden hangisi ovulasyon gerçekleştikten sonra artan hormondur?",
+[
+"FSH",
+"LH",
+"GnRH",
+"Testosteron",
+"Progesteron"
+],
+4,
+{
+"y": "24-25",
+"e": "Ovulasyondan sonra korpus luteum oluşur ve progesteron salgılar. FSH ve LH bu dönemde baskılanır. GnRH da azalır.",
+"k": "A, B, C, D"
+}
+],
+[
+"Yenidoğan bir kız çocuğunun ovaryumunda aşağıdakilerden hangisi bulunur?",
+[
+"Primordial folikül",
+"Sekonder folikül",
+"Graaf folikülü",
+"Korpus luteum",
+"Korpus albikans"
+],
+0,
+{
+"y": "24-25",
+"e": "Kız bebek primordial foliküllerle doğar, oositler 1. mayozda bekler. Sekonder folikülün olgunlaşması, Graaf folikülü ve korpus luteum ergenlik sonrasının düzenli bulgularıdır.",
+"k": "B, C, D, E"
+}
+],
+[
+"Menopozun temel fizyopatolojik mekanizması aşağıdakilerden hangisidir?",
+[
+"Ön hipofizden salgılanan FSH ve LH düzeylerinin azalması.",
+"Gonadotropinlerle uyarılabilecek over folikül rezervinin tükenmesi.",
+"Korpus luteumdan progesteron salgısının tamamen ortadan kalkması.",
+"Endometriumun atrofisi.",
+"Hipotalamusun gonadotropinlere duyarsızlaşması."
+],
+1,
+{
+"y": "25-26",
+"e": "Menopozda overde uyarılabilecek folikül kalmaz, östrojen düşer. Geri bildirim kalktığı için FSH ve LH artar, azalmaz. Progesteron kaybı ve endometrium atrofisi sebep değil sonuçtur."
+}
+]
+]
+},
+{
+"t": "Yenidoğan Fizyolojisi",
+"q": [
+[
+"Fetal dolaşım ile ilgili aşağıdakilerden hangisi doğrudur? I. Pulmoner arter basıncı aort basıncından düşüktür II. Sağ atriyum basıncı sol atriyum basıncından yüksektir III. Beyne gönderilen kanın oksijen konsantrasyonu alt ekstremitelere gönderilenden daha yüksektir",
+[
+"II ve III",
+"I-II-III",
+"I ve II",
+"II",
+"I ve III"
+],
+0,
+{
+"y": "22-23",
+"e": "Akciğerler kapalı olduğu için fetüste sağ atriyum basıncı soldan yüksektir (II doğru). Oksijeni yüksek kan foramen ovale üzerinden beyne gider (III doğru). Pulmoner arter basıncı aorttan yüksektir, I yanlıştır."
+}
+],
+[
+"Doğumdan sonra pulmoner dolaşım değişiklikleriyle aşağıdakilerden hangisi doğrudur?",
+[
+"Sağ atrium basıncı azalır",
+"Pulmoner direnç artar",
+"Foramen ovale kapanır",
+"Sol atrium basıncı sağ atrium basıncından daha düşüktür",
+"Duktus arteriozustan sağdan sola akım artar"
+],
+2,
+{
+"y": "23-24",
+"e": "İlk nefesle akciğer damarları açılır, pulmoner direnç düşer; B bu yüzden yanlıştır. Duktus arteriozustaki sağdan sola akım da biter, E yanlıştır.",
+"n": "Kaynakta D işaretli ama D yanlış: doğumdan sonra sol atriyum basıncı sağdan YÜKSEK olur, foramen ovale bu yüzden kapanır. Sağ atriyum basıncı da azaldığı için A da doğrudur.",
+"k": "E"
+}
+],
+[
+"Hangisi yeni doğanda hipoksi sebeplerinden biri değildir?",
+[
+"Göbek kordonunun sıkışması",
+"Amnion sıvısının boşalması",
+"Plasentanın erken ayrılması",
+"Anneye aşırı anestezi verilmesi",
+"Uzamış doğumda fetal beyin hasarı"
+],
+1,
+{
+"y": "24-25",
+"e": "Amnion sıvısının boşalması doğumun normal parçasıdır. Kordon sıkışması, plasentanın erken ayrılması, aşırı anestezi ve uzamış doğum bebeği oksijensiz bırakabilir.",
+"k": "A, C, D, E"
+}
+],
+[
+"Fötusta parsiyel oksijen basıncı (PO₂) en yüksek aşağıdakilerden hangisinde bulunur?",
+[
+"Duktus arteriozus",
+"Duktus venozus",
+"Umbilikal arter",
+"Pulmoner arter",
+"Sağ ventrikül"
+],
+1,
+{
+"y": "25-26",
+"e": "Plasentadan gelen oksijenli kan umbilikal venden duktus venozusa geçer, PO₂ burada en yüksektir. Umbilikal arter plasentaya kirli kan taşır. Sağ ventrikül, pulmoner arter ve duktus arteriozusta kan karışmıştır."
+}
+]
+]
+},
+{
+"t": "Gebelik ve Laktasyon",
+"q": [
+[
+"Esas olarak meme bezleri ve uterus üzerine etkili olan ve miyoepitel hücreleri kasılması neden olarak sütünün fışkırarak meme dışına verilmesini sağlayan hormon hangisidir?",
+[
+"Prolaktin",
+"Arjinin vasopressin",
+"Oksitosin",
+"Büyüme hormonu",
+"FSH"
+],
+2,
+{
+"y": "22-23",
+"e": "Oksitosin miyoepitel hücrelerini kasarak sütü fışkırtır ve uterusu kasar. Prolaktin sütü yapar, fışkırtmaz. ADH suyu, GH büyümeyi, FSH folikülü etkiler."
+}
+],
+[
+"Hangisi oksitosin sekresyonuna neden olmaz?",
+[
+"Osmolarite artışı",
+"Bebeğin görülmesi",
+"Cervixin dilatasyonu",
+"Orgazm",
+"Emme"
+],
+0,
+{
+"y": "22-23, 23-24",
+"e": "Osmolarite artışı ADH'yi uyarır. Emme, bebeği görme, serviksin gerilmesi ve orgazm oksitosini artırır."
+}
+],
+[
+"Oksitosin için hangi ifade yanlıştır?",
+[
+"Uterus üzerine etkisi östrojenle antagonist şekilde gerçekleşir",
+"Doğuma yakın uterusta oksitosin reseptörlerinin sayısı artar",
+"Hipofiz arka lobundan salgılanır",
+"Uterus kasılmalarını güçlendirir",
+"Emme sırasında sütün dışarı fışkırmasını sağlar"
+],
+0,
+{
+"y": "23-24",
+"e": "Östrojen oksitosin reseptörünü artırır, yani etkisini güçlendirir; zıt etkili değildir. Uterusu gevşeten progesterondur. Diğer şıklar doğrudur."
+}
+],
+[
+"Ovulasyondan sonra uterus isthmusunu gevşeterek ovumun uterusa geçişinde rol alan hormon hangisidir?",
+[
+"Östrojen",
+"Oksitosin",
+"Progesteron",
+"Prolaktin",
+"FSH"
+],
+2,
+{
+"y": "24-25",
+"e": "Progesteron isthmustaki düz kası gevşetir ve embriyo uterusa geçer. Östrojen ve oksitosin kasılmayı artırır. Prolaktin ve FSH'nin bu etkisi yoktur.",
+"k": "A, B, D, E"
+}
+],
+[
+"Blastositin rahim içine implantasyonu sonrasında beslenmesi hangi yapıdan sağlanır?",
+[
+"Plasenta",
+"Desidua (endometrium) salgılarından",
+"Glomerülozis hücreleri",
+"Korpus luteum",
+"Umbilikal kord"
+],
+1,
+{
+"y": "25-26",
+"e": "İmplantasyondan sonraki ilk haftalarda embriyo desidua hücrelerindeki besinle yaşar. Plasenta bu görevi sonra devralır. Korpus luteum hormon salgılar, beslemez."
+}
+],
+[
+"Gebelikte görülen yüksek östradiol düzeylerinin öncüsü olan dehidroepiandrosteron (DHEA) hangi dokuda üretilir?",
+[
+"Plasenta",
+"Anne overi",
+"Anne adrenal korteksi",
+"Fetal adrenal korteks",
+"Fetal karaciğer"
+],
+3,
+{
+"y": "25-26",
+"e": "Plasenta androjen yapamaz; DHEA-S'i başlıca fetal adrenal korteksten alıp östrojene çevirir. Anne adrenali daha az katkı verir. Fetal karaciğer DHEA'yı 16-hidroksiler, yapmaz."
+}
+]
+]
+},
+{
+"t": "Vücut Sıvıları",
+"q": [
+[
+"Plazma osmolaritesini belirlemede en fazla etkili olan hangisidir?",
+[
+"Na+",
+"K",
+"Bikarbonat",
+"Plazma proteinleri",
+"Glikoz"
+],
+0,
+{
+"y": "23-24",
+"e": "Na+ ve ona eşlik eden iyonlar plazma osmolaritesinin %90'ından fazlasını sağlar. K ve bikarbonat daha azdır. Proteinlerin sayısı az, glikoz ise normalde yalnız 5 mOsm kadardır.",
+"i": 1
+}
+],
+[
+"Vücut su dengesinin bozulması ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+[
+"ADH eksikliğinde idrar daha yoğun hale gelir.",
+"Dehidratasyonda plazma osmolaritesi azalır.",
+"Renin-anjiyotensin-aldosteron sistemi (RAAS) hipovolemi (kan hacmi azalması) durumunda aktif hale gelir ve vücutta su tutulumunu artırır.",
+"Aşırı su alımında hücreler su kaybederek büzüşür.",
+"Susama hissi plazma osmolaritesinin azalmasıyla uyarılır."
+],
+2,
+{
+"y": "24-25",
+"e": "E) Kan hacmi azalınca renin artar, anjiyotensin II ve aldosteron su ile tuzu tutar. ADH eksikliğinde idrar seyrelir. Dehidratasyonda osmolarite artar, aşırı suda hücre şişer, susamayı osmolarite artışı uyarır."
+}
+],
+[
+"Aşağıdakilerden hangisi hücre dışı ödem oluşumuna yol açan temel fizyolojik mekanizmalardan biri değildir?",
+[
+"Kapiller hidrostatik basıncın artması",
+"Plazma protein konsantrasyonunun (kolloid ozmotik basınç) artması",
+"Kapiller geçirgenliğin artması",
+"Lenfatik tıkanıklık",
+"Sodyum ve su tutulumu"
+],
+1,
+{
+"y": "25-26",
+"e": "Plazma proteini damarda sıvı tutar; artarsa ödem değil tersi olur. Ödemi protein azalması yapar. Hidrostatik basınç artışı, geçirgenlik artışı, lenf tıkanıklığı ve tuz tutulumu ödem yapar."
+}
+]
+]
+},
+{
+"t": "Glomerüler Filtrasyon, Böbrek Kan Akımı ve Kontrolü",
+"q": [
+[
+"Hangisi renin salgısına neden olur?",
+[
+"Aldosteron artışı",
+"Makula densaya gelen NaCl'nin azalması",
+"Anjiotensin2 artışı",
+"Hipertansiyon",
+"Hipervolemi"
+],
+1,
+{
+"y": "22-23",
+"e": "Makula densaya az NaCl gelmesi renini uyarır. Aldosteron ve anjiyotensin II artışı, hipertansiyon ve hipervolemi renini azaltır."
+}
+],
+[
+"Vasa recta, jukstamedüller nefronların Henle halkalarını çevreleyen özel peritübüler kılcal damarlardır; peritübüler kılcal damarlar ise efferent arteriyolden kaynaklanan kılcal damar ağıdır.",
+[
+"Doğru",
+"Yanlış"
+],
+0,
+{
+"y": "22-23",
+"e": "İfade doğrudur. Efferent arteriyol peritübüler kapillerlere ayrılır; jukstamedüller nefronlarda bunlar Henle boyunca uzanır ve vasa recta adını alır."
+}
+],
+[
+"Aşağıdakilerden hangisi yanlıştır?",
+[
+"Glomerüler ultrafiltrat proteinler dahil plazma ile aynı içeriğe sahiptir.",
+"Böbrekte birbirine seri bağlı glomerül yumağı ve peritubuler kılcal dal denen 2 ayrı kapiller yatak bulunur.",
+"Glomerüldeki yüksek hidrostatik basınç 60mmHg filtrasyonu kolaylaştırır.",
+"Nefron, glomerül ve tübül kısımlarından oluşmuştur.",
+"Kortikal ve jukstamedullar olmak üzere iki çeşit nefron vardır."
+],
+0,
+{
+"y": "22-23",
+"e": "Glomerül proteinleri geçirmez, filtrat proteinsiz plazmaya benzer. İki ayrı kapiller yatak, 60 mmHg hidrostatik basınç ve iki tip nefron bilgileri doğrudur."
+}
+],
+[
+"İdrarın geçiş sırası nasıldır?",
+[
+"Nefron - calyx minor - toplayıcı tübül - calyx major - pelvis - üreter",
+"Nefron - toplayıcı tübül - calyx major - calyx minor - pelvis - üreter",
+"Nefron - toplayıcı tübül - calyx minor - calyx major - pelvis - üreter",
+"Toplayıcı tübül - nefron - calyx minor - calyx major - pelvis - üreter",
+"Nefron - toplayıcı tübül - pelvis - calyx major - calyx minor - üreter"
+],
+2,
+{
+"y": "22-23",
+"e": "İdrar nefrondan toplayıcı tübüle, oradan sırayla calyx minor, calyx major, pelvis ve üretere akar. Diğer şıklarda bu sıra bozulmuştur.",
+"k": "A, B, C, D, E"
+}
+],
+[
+"Hangisi renin salgısını azaltır?",
+[
+"Plazma hacim azalması",
+"Distal tübül filtrat plazma ozmotik basınç azalması",
+"Justoglomerüler aparat kan basıncı düşmesi",
+"Böbrek dolaşımındaki K+ azalması",
+"Böbrek dolaşımındaki Na+ azalması"
+],
+3,
+{
+"y": "23-24",
+"e": "Renini artıran üç temel uyarı düşük basınç, makula densaya az NaCl gelmesi ve sempatik uyarıdır. A, B, C ve E bunlardan birine uyar.",
+"n": "A, B, C ve E renini artırır; D eleme ile kalıyor. Ama klasik bilgide düşük K da renini artırır. Soru eksik veya hatalı aktarılmış olabilir."
+}
+],
+[
+"Glomerüler filtrasyon hızı (GFR) ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+[
+"Arteryel basınç artışı glomerüler hidrostatik basınçta yükselmeye yol açarak GFR’ yi artırır.",
+"Afferent arteriolde direnç azalması glomerüler hidrostatik basıncı ve GFR’ yi azaltır.",
+"Efferent arteriyolun orta derecede daralması GFR’ yi artırır.",
+"Efferent arteriolün ileri derecede daralması GFR’ yi azaltır.",
+"Glomerüler kapiller sabitesinin (Kf) artması GFR’ yi artırır"
+],
+1,
+{
+"y": "23-24",
+"e": "Afferent direnç azalınca glomerüle daha çok kan gelir, basınç ve GFR artar. Efferentin hafif daralması GFR'yi artırır, aşırı daralması kan akımını düşürüp azaltır. Kf artışı GFR'yi artırır.",
+"i": 1
+}
+],
+[
+"GFR ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+[
+"Prostaglandin sentezinin inhibisyonu GFR yi artırır.",
+"Endotelin salgısında artış GFR yi azaltır",
+"Afferent arteriyolün daralması GFR yi azaltır",
+"Nitrik oksit GFR yi artırır",
+"Bowman kapsülü hidrostatik basıncının artması GFR yi azaltır"
+],
+0,
+{
+"y": "23-24",
+"e": "Prostaglandinler afferent arteriyolü açık tutar; inhibe edilince GFR düşer. Endotelin ve afferent daralma azaltır, nitrik oksit artırır, Bowman basıncı azaltır.",
+"k": "C, D, E"
+}
+],
+[
+"Böbrek plazma akımının hesaplanmasında aşağıdakilerin hangisinin titresi kullanılır?",
+[
+"Paraaminohippürik asit (PAH)",
+"Üre",
+"Kreatinin",
+"İnülin",
+"Glikoz"
+],
+0,
+{
+"y": "23-24",
+"e": "şık: C, D, E) PAH böbrekten tek geçişte neredeyse tamamen temizlenir, bu yüzden plazma akımını gösterir. İnülin ve kreatinin GFR için kullanılır. Üre kısmen geri emilir, glikozun normalde klirensi sıfırdır.",
+"i": 1
+}
+],
+[
+"Glomerüler kapiller onkotik basıncın hangi değerinde glomerüler filtrasyon durur?",
+[
+"20 mmHg",
+"28 mmHg",
+"37mmHg",
+"50 mmHg",
+"60 mmHg"
+],
+2,
+{
+"y": "24-25",
+"e": "Glomerüldeki onkotik basınç yükselip net filtrasyon basıncını sıfırladığında filtrasyon durur. Daha düşük değerlerde filtrasyon sürer.",
+"n": "Guyton değerleriyle (60 - 18) filtrasyon 42 mmHg'de durur. Sınavda 37 kabul edilmiş; slayttaki değerlere bak.",
+"k": "A, B, D, E"
+}
+],
+[
+"Aşağıdakilerden hangisi glomerüler filtrasyon hızında artışa neden olur?",
+[
+"Hiperproteinemi",
+"Afferent arteriyol direncinin artması",
+"Bowman kapsülü hidrostatik basıncının artması",
+"Filtrasyon katsayısının (Kf) azalması",
+"Plazma onkotik basıncının azalması"
+],
+4,
+{
+"y": "24-25",
+"e": "Onkotik basınç azalırsa sıvı daha kolay süzülür ve GFR artar. Afferent direnç artışı, Bowman basıncı artışı ve Kf azalması GFR'yi düşürür.",
+"n": "Kaynakta A işaretli ama hiperproteinemi plazma onkotik basıncını yükseltir ve GFR'yi AZALTIR. Sınavdaki diğer şıklar bilinmiyor; E şıkkı, soru doğru çözülebilsin diye eklendi.",
+"k": "B, C, D, E"
+}
+],
+[
+"Miksiyon (işeme) refleksi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+[
+"Hipogastrik sempatik liflerin aktivasyonu detrusor kasında kasılmaya yol açar.",
+"Parasempatik lifler iç sfinkteri kasar ve idrarın tutulmasını sağlar.",
+"Miksiyon refleksi gerilme reseptörlerinin uyarılmasıyla başlar ve parasempatik etki ile sürdürülür.",
+"Pudendal sinir aktivasyonu dış sfinkterin kasılmasına neden olur.",
+"Sempatik sinir sistemi idrarın boşaltılmasında ana role sahiptir."
+],
+2,
+{
+"y": "25-26",
+"e": "Mesane dolunca gerilme reseptörleri refleksi başlatır, parasempatik lifler detrusoru kasar. Sempatik lifler detrusoru gevşetip idrarı tutar, boşaltmada ana rol almaz. Parasempatik iç sfinkteri kasmaz.",
+"n": "D de doğru bir ifadedir (pudendal sinir dış sfinkteri kasar). Sınavda C kabul edilmiş."
+}
+],
+[
+"Hangisi veya hangileri glomerüler filtrasyon hızını (GFH) azaltır? I. Bowman kapsülü hidrostatik basınçta artış II. Nitrik oksit III. Aspirin IV. Prostaglandin E2 V. Glomerüler kapiller membran kalınlığında artış",
+[
+"I, III ve V",
+"II ve IV",
+"Yalnız I",
+"II, III ve IV",
+"Hepsi"
+],
+0,
+{
+"y": "25-26",
+"e": "Bowman basıncı artışı süzülmeye karşı koyar, aspirin prostaglandini azaltıp afferenti daraltır, kalın membran Kf'yi düşürür. Nitrik oksit ve PGE2 damarı genişletip GFR'yi artırır."
+}
+]
+]
+},
+{
+"t": "Tübüllerde Geri Emilim ve Sekresyon",
+"q": [
+[
+"Böbrekte Ca'un tübüllerden en çok emildiği kısım?",
+[
+"Proksimal tübül",
+"Henle çıkan kalın kol",
+"Henle çıkan ince kol",
+"Henle inen kol",
+"Distal tubul"
+],
+0,
+{
+"y": "22-23",
+"e": "Filtre olan Ca'nın yaklaşık %65'i proksimal tübülde emilir. Çıkan kalın kol %25-30, distal tübül %4-9 kadarını alır. İnce kolların payı yok denecek kadar azdır."
+}
+],
+[
+"Na-2Cl-K pompası böbreğin hangi kısmında bulunur?",
+[
+"Henle kulbu kalın çıkan kolu",
+"Distal tubul",
+"Proksimal tubul",
+"Henle inen kolu",
+"Toplayıcı kanal"
+],
+0,
+{
+"y": "22-23, 25-26",
+"e": "Na-K-2Cl taşıyıcısı çıkan kalın koldadır, furosemid bunu durdurur. Distal tübülde Na-Cl taşıyıcısı vardır. Proksimalde Na-H değişimi, toplayıcı kanalda Na kanalları çalışır."
+}
+],
+[
+"Böbrekte Ca2+ geri emilimi ile ilgili aşağıdakilerden hangisi yanlıştır? (soru hatırlandığı kadarıyla)",
+[
+"Henle kulpunun ince segmentinde Ca2+ emiliminin yaklaşık olarak %10’u gerçekleşir.",
+"Filtre olan Ca2+'un yaklaşık %65'i proksimal tübülde geri emilir.",
+"Henle kulpunda Ca2+ emilimi başlıca çıkan kalın kolda olur.",
+"PTH distal tübülde Ca2+ geri emilimini artırır.",
+"Filtre olan Ca2+'un yalnızca küçük bir kısmı idrarla atılır."
+],
+0,
+{
+"y": "23-24",
+"e": "B, C, D, E) Henlede Ca esas olarak çıkan kalın kolda emilir, ince segmentin katkısı önemsizdir. Proksimal tübül %65, PTH'nin distal etkisi ve az miktarda atılım bilgileri doğrudur.",
+"i": 1
+}
+],
+[
+"Aşağıdakilerden hangisi tübüllerden zıt yönlü sekonder aktif transport taşımaya örnektir?",
+[
+"H+ iyonlarının hücre içinden tübüllere geçişi",
+"Glikozun SGLT ile hücre içine alınması",
+"Amino asitlerin Na+ ile birlikte hücre içine alınması",
+"Suyun aquaporinlerden geçişi",
+"Na+/K+ ATPaz ile Na+'un hücre dışına atılması"
+],
+0,
+{
+"y": "23-24",
+"e": "Na+ hücreye girerken H+ dışarı çıkar; iki iyon zıt yönde gider ve enerji Na farkından gelir. Glikoz ve amino asit Na ile aynı yönde taşınır. Aquaporin pasif, Na/K ATPaz primer aktif taşımadır.",
+"k": "B, C, D, E"
+}
+],
+[
+"Filtre olan glikozun proksimal tübül apikal membranından geri emilimi hangi taşıyıcı ile gerçekleşir?",
+[
+"GLUT-2",
+"SGLT",
+"GLUT-4",
+"NKCC2",
+"NHE3"
+],
+1,
+{
+"y": "24-25",
+"e": "Glikoz lümenden hücreye Na+ ile birlikte SGLT ile girer. GLUT-2 glikozu hücreden kana geçirir. GLUT-4 kas ve yağda, NKCC2 Henlede bulunur. NHE3 Na-H değiştirir.",
+"k": "A, C, D, E"
+}
+],
+[
+"I. Glikoz II. Amino asitler III. Sodyum Yukarıdakilerden hangilerinin tübüler konsantrasyonu, böbrekte geri emilim nedeniyle tübüler sıvıdaki toplam miktarları azalmakla birlikte proksimal tübül boyunca değişmez?",
+[
+"Yalnız I",
+"Yalnız II",
+"Yalnız III",
+"I ve II",
+"II ve III"
+],
+2,
+{
+"y": "24-25",
+"e": "Proksimal tübülde Na ile su aynı oranda emilir, bu yüzden miktar azalsa da konsantrasyon sabit kalır. Glikoz ve amino asitler sudan daha hızlı emilir, konsantrasyonları düşer.",
+"n": "I ve II. öncüller kaynakta yoktu, sonradan eklendi.",
+"k": "A, B, D, E"
+}
+],
+[
+"Tamm Horsfall Proteini ile aşağıda verilen bilgilerden hangisi yanlıştır?",
+[
+"Henle kulpunun çıkan kalın kolunda sentezlenir.",
+"İdrar silendirlerinin ana maddesidir.",
+"Üromodulin olarak da adlandırılır.",
+"İdrarla atılmaz.",
+"İdrar yolu enfeksiyonlarına karşı koruyucudur."
+],
+3,
+{
+"y": "24-25",
+"e": "Tamm-Horsfall (üromodulin) normal idrarda en bol bulunan proteindir, yani idrarla atılır. Çıkan kalın kolda yapılır, silendirlerin iskeletidir ve enfeksiyondan korur.",
+"k": "A, B, C, E"
+}
+]
+]
+},
+{
+"t": "Ekstraselüler Sıvının ve Elektrolitlerin Böbreklerce Düzenlenmesi",
+"q": [
+[
+"Aşağıdakilerden hangisi yanlıştır?",
+[
+"Akut asidoz K+ salgılanmasını artırır",
+"İnsülin yemekten sonra hücre K+ alımını artırmak için önemlidir",
+"Plazma K+ konsantrasyonundaki artış aldosteron salgılanmasını artırır",
+"Aldosteron K+ için lümen zarının geçirgenliğini artırır",
+"Kan aldosteronundaki artış böbrekler K+ atılımında belirgin bir artışa neden olur"
+],
+0,
+{
+"y": "23-24",
+"e": "Akut asidoz, K salgısını azaltarak K tutulmasına yol açar. İnsülin K'yı hücreye sokar. K artışı aldosteronu, aldosteron da K atılımını artırır; diğer şıklar doğrudur."
+}
+],
+[
+"Aşağıdakilerden hangisi potasyumun homeostazisinin korunmasında potasyumun hücre içine geçişini kolaylaştıran faktörlerden değildir?",
+[
+"İnsülin",
+"Aldosteron",
+"Beta-adrenerjik uyarı",
+"Hücredışı sıvı osmolaritesi artışı",
+"Alkaloz"
+],
+3,
+{
+"y": "24-25",
+"e": "E) Hücre dışı osmolarite artınca su hücreden çıkar, K da peşinden sürüklenir. İnsülin, aldosteron, beta-adrenerjik uyarı ve alkaloz K'yı hücreye sokar."
+}
+]
+]
+},
+{
+"t": "Ekstraselüler Sıvı Osmolaritesi ve Sodyum Konsantrasyonu",
+"q": [
+[
+"AQP'lerin hangisi asit salgılayan interkalasyonlu hücre içi veziküllerinde bulunur?",
+[
+"AQP-1",
+"AQP-2",
+"AQP-3",
+"AQP-4",
+"AQP-6"
+],
+4,
+{
+"y": "22-23, 23-24",
+"e": "AQP-6 asit salgılayan interkale hücrelerin veziküllerindedir. AQP-1 proksimal tübül ve inen ince koldadır. AQP-2 esas hücrenin lümen tarafında, AQP-3 ve 4 bazolateral tarafındadır.",
+"n": "Kaynakta B (AQP-2) işaretli. AQP-2 esas hücrelerde ADH ile çalışır; interkale hücre veziküllerindeki AQP-6'dır."
+}
+],
+[
+"Tübüler sıvı iç medüller toplama kanalına akarken, sıvıda daha da yüksek üre konsantrasyonuyla sonuçlanan daha fazla su yeniden emilimi gerçekleşir. İç medüller toplayıcı kanalın tübüler sıvıdaki bu yüksek üre konsantrasyonu, ürenin tübülden renal intertisyel sıvıya difüze olmasına neden olur. Aşağıdaki spesifik üre taşıyıcılarından hangisi tarafından bu difüzyon büyük ölçüde kolaylaştırılır?",
+[
+"UT-A1",
+"UT-A5",
+"UT-A7",
+"UT-A9",
+"UT-A11"
+],
+0,
+{
+"y": "22-23",
+"e": "İç medüller toplayıcı kanalda üreyi UT-A1 ve UT-A3 taşır, bu taşıma ADH ile artar. Şıklarda bunlardan yalnız UT-A1 vardır."
+}
+],
+[
+"Hangisi ürenin böbrek tübüllerinde geriemilim ve sekresyonunda görev alan taşıyıcı proteinlerin görevidir?",
+[
+"UT-A1 ve UT-A3 taşıyıcıları ile üre medulla toplayıcı kanallarından medulla intertisyumuna geçer.",
+"UT-A2 proksimal tübülde glikozu geri emer.",
+"UT-B toplayıcı kanalda suyu aktif olarak taşır.",
+"UT-A1 ürenin glomerülden filtre olmasını sağlar.",
+"UT-A3 distal tübülde sodyumu lümene salgılar."
+],
+0,
+{
+"y": "24-25",
+"e": "B, C, D, E) UT-A1 ve UT-A3 üreyi toplayıcı kanaldan medullaya geçirir ve medullanın yoğunluğunu artırır. UT-A2 ince inen koldadır. Bu taşıyıcılar glikoz, su veya sodyum taşımaz, filtrasyon yapmaz."
+}
+],
+[
+"Aşağıdaki durumlardan hangisi ADH salgısını artırır?",
+[
+"Alkol alımı",
+"Plazma osmolaritesinin azalması",
+"Kan hacminin artması",
+"Mide bulantısı ve kusma",
+"Kan basıncının yükselmesi"
+],
+3,
+{
+"y": "24-25",
+"e": "Bulantı ADH'nin en güçlü uyaranlarındandır. Alkol, osmolarite azalması, kan hacminin ve basıncının artması ADH'yi azaltır.",
+"k": "A, B, C, E"
+}
+],
+[
+"Aşağıdakilerden hangisi vazopressine (ADH) duyarlı üre kanalıdır?",
+[
+"UT-A1",
+"UT-A3",
+"UT-B",
+"Aquaporin-2",
+"UT-A2"
+],
+1,
+{
+"y": "25-26",
+"e": "UT-B vasa recta'dadır. Aquaporin-2 ADH'ye duyarlıdır ama su kanalıdır, üre taşımaz. UT-A2 ince inen koldadır.",
+"n": "Soru iptal edilmiş: UT-A1 de UT-A3 de ADH'ye duyarlıdır."
+}
+],
+[
+"Normal çalışan bir böbrekte, antidiürez (ADH'nın yüksek olduğu durum) sırasında tübülün suya karşı en düşük geçirgenliğe sahip olan bölümü hangisidir?",
+[
+"Henle'nin inen ince kolu",
+"Henle'nin çıkan kalın kolu",
+"Proksimal tübül",
+"Kortikal toplayıcı kanal",
+"Medüller toplayıcı kanal"
+],
+1,
+{
+"y": "25-26",
+"e": "Çıkan kalın kol, ADH olsa da suyu geçirmez; tuz çıkar, su kalır. Proksimal tübül ve inen ince kol hep geçirgendir. Toplayıcı kanallar ADH ile geçirgen olur."
+}
+]
+]
+},
+{
+"t": "Asit Baz Dengesinin Düzenlenmesi",
+"q": [
+[
+"Aşağıdakilerden hangisi yanlıştır?",
+[
+"Distal tübüllerin sonu ve toplayıcı tübüllerde H iyonu difüzyon ile lümene salınır.",
+"Distal tübüllerin sonu ve toplayıcı tübüllerde H iyonu aktif taşıma ile lümene salınır.",
+"HCO₃- konsantrasyonundaki birincil düşüşün neden olduğu asidoz, metabolik asidozdur.",
+"PCO₂ azalmasından kaynaklanan alkaloz ise solunumsal alkalozdur.",
+"Sabit asitlerin aşırı üretimi veya yutulması, metabolik asidozda neden olur."
+],
+0,
+{
+"y": "22-23",
+"e": "Distal tübülün sonu ve toplayıcı tübülde H+, H-ATPaz ile aktif salgılanır; difüzyon ifadesi yanlıştır. B bunun doğrusudur, C, D ve E de doğru tanımlardır."
+}
+],
+[
+"Asit-baz dengesi ile ilgili aşağıdakilerden hangisi yanlıştır? (soru hatırlandığı kadarıyla)",
+[
+"Alkalozda idrarda bikarbonat iyonları H+ iyonlarından daha az bulunur",
+"Metabolik asidozda plazma bikarbonatı azalır",
+"Solunumsal alkalozda PCO₂ düşer",
+"Kronik asidozda böbreklerden amonyum atılımı artar",
+"Metabolik alkalozda plazma bikarbonatı artar"
+],
+0,
+{
+"y": "23-24",
+"e": "D, E) Alkalozda fazla bikarbonat idrarla atılır, yani idrarda H+'dan çok bikarbonat olur. B, C, D ve E asit-baz dengesinin doğru bilgileridir.",
+"i": 1
+}
+],
+[
+"Asit-Baz dengesinin kontrolünde böbreklerde ekstraselüler sıvı H+ konsantrasyonunun düzenlenmesi ile ilgili aşağıdakilerden hangisi yanlıştır?",
+[
+"Proksimal tübülde H+ salgısı Na+/H+ değişimi ile olur.",
+"Bikarbonatın geri emilimi H+ salgılanmasına bağlıdır.",
+"Tübüllerden fazla H+ hidrojen fosfata (HPO₄-) bağlanarak H₂PO4 olarak atılır.",
+"Amonyak tampon sistemi ile H+, NH4+ şeklinde atılır.",
+"Alkalozda böbrekten bikarbonat atılımı artar."
+],
+2,
+{
+"y": "24-25",
+"e": "E) Kaynakta yanlış kabul edilen C'dir. A, B, D ve E doğrudur: H+ proksimalde Na ile değişir, bikarbonat H+ sayesinde geri emilir, amonyum ile asit atılır.",
+"n": "İfade özünde doğru görünüyor; hata yükte: HPO₄ iki eksi yüklüdür. Sınav cevabı bırakıldı."
+}
+],
+[
+"Asidoz ile ilgili aşağıdakilerden hangisi yanlıştır?",
+[
+"Solunumsal asidozda PCO₂ artar.",
+"Metabolik asidozda plazma bikarbonatı azalır.",
+"Asidozda böbreklerden H+ atılımı artar.",
+"Metabolik asidozda akciğer ventilasyonu azalır.",
+"Şiddetli ishal metabolik asidoza neden olabilir."
+],
+3,
+{
+"y": "24-25",
+"e": "Metabolik asidozda vücut CO₂ atmak için solunumu artırır, azaltmaz. Solunumsal asidozda PCO₂ artar, ishalde bikarbonat kaybedilir; diğer şıklar doğrudur.",
+"k": "A, B, C, E"
+}
+],
+[
+"Ekstraselüler sıvıda bikarbonat tampon sistemi ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+[
+"Bikarbonat tampon sistemi yalnızca böbreklerde etkilidir.",
+"Tampon sistemleri H+ iyonlarını vücuttan uzaklaştırarak pH'ı düzeltir.",
+"Henderson-Hasselbalch eşitliğine göre Ph, HCO₃-/ PCO₂ oranına bağlıdır.",
+"pH değişimlerine en hızlı yanıtı böbrekler verir.",
+"Protein tampon sistemi ekstraselüler sıvıda bikarbonattan daha güçlüdür."
+],
+2,
+{
+"y": "25-26",
+"e": "Henderson-Hasselbalch'e göre pH, bikarbonatın PCO₂'ye oranına bağlıdır. Tamponlar H+'yı atmaz, bağlar. En hızlı yanıt tamponlardan gelir, böbrek en yavaşıdır. Protein tamponu daha çok hücre içinde güçlüdür."
+}
+],
+[
+"Aşağıdaki durumlardan hangisinde metabolik asidoz meydana gelir?",
+[
+"Artmış alveoler ventilasyona bağlı pCO2 düşüşü ve pH artışı.",
+"pCO2 artışına bağlı pH düşüşü.",
+"HCO₃- azalmasına bağlı pH düşüşü.",
+"HCO₃- artışına bağlı pH artışı.",
+"Potasyum kaybına bağlı pH artışı."
+],
+2,
+{
+"y": "25-26",
+"e": "Metabolik asidozda ilk bozulan bikarbonattır ve azalır. A solunumsal alkaloz, B solunumsal asidoz, D ve E metabolik alkalozdur."
+}
+]
+]
+},
+{
+"t": "Böbrek Hastalıkları ve Diüretikler",
+"q": [
+[
+"Aşağıdakilerden hangisi böbrek lezyonlarında hipertansiyonun gelişim sebeplerinden değildir?",
+[
+"Renal vasküler direnç artışı",
+"Kapiller filtrasyonun bozulması",
+"Tübüllerde aşırı Na emilimi",
+"D vitamini sentezinin bozulması",
+"Aşırı aldosteron salınımı"
+],
+3,
+{
+"y": "22-23, 23-24, 25-26",
+"e": "D vitamini eksikliği kemik ve kalsiyum sorunu yapar, tansiyonu yükselten mekanizma bu değildir. Damar direnci artışı, süzülmenin bozulması, Na tutulumu ve aldosteron fazlalığı hipertansiyon yapar."
+}
+],
+[
+"Aşağıdakilerden hangisi böbrek lezyonlarında hipertansiyonun gelişim sebeplerinden değildir?",
+[
+"Renal vasküler direnç artışı",
+"Kapiller filtrasyonun bozulması",
+"Tübüllerde aşırı Na atılımı",
+"Aşırı aldosteron salınımı",
+"Aşırı renin salgılanması"
+],
+2,
+{
+"y": "24-25",
+"e": "Sodyum atılırsa hacim ve basınç düşer; hipertansiyonu aşırı Na tutulumu yapar. Diğer şıklar tuz-su tutulumu veya damar daralmasıyla basıncı artırır.",
+"k": "A, B, D, E"
+}
+],
+[
+"Spironolakton, aldosteronun distal tübüldeki etkisini ortadan kaldırarak diüretik etki gösterir.",
+[
+"Doğru",
+"Yanlış"
+],
+0,
+{
+"y": "22-23",
+"e": "İfade doğrudur. Spironolakton aldosteron reseptörünü kapatır; Na ve su atılır, K tutulur. Bu yüzden potasyum tutucu diüretiktir."
+}
+],
+[
+"Hangisi prerenal böbrek yetmezliği sebebi?",
+[
+"Mesane tümörü",
+"Akut tübüler nekrozis",
+"Akut glomerülonefrit",
+"Miyokart infarktüsü",
+"Üreterde taş"
+],
+3,
+{
+"y": "23-24",
+"e": "Miyokart infarktüsü kalp debisini düşürür, böbreğe az kan gider (prerenal). Mesane tümörü ve üreter taşı postrenal, tübüler nekroz ve glomerülonefrit renal sebeplerdir."
+}
+],
+[
+"Aşağıdakilerden hangisi prerenal böbrek yetmezliğinde meydana gelen durumlardan / yanıtlardan değildir?",
+[
+"Böbrek kan akımı azalır.",
+"Glomerüler filtrasyon hızı azalır.",
+"Renin-anjiyotensin sistemi aktive olur.",
+"HIF-1 sentezi azalır.",
+"ADH salgısı artar."
+],
+3,
+{
+"y": "24-25",
+"e": "Kan akımı azalınca doku oksijensiz kalır ve HIF-1 artar, azalmaz. Kan akımı ve GFR düşer, renin ve ADH su tutmak için artar.",
+"k": "A, B, C, E"
+}
+],
+[
+"Üreaz üreten organizmalarla enfeksiyon sonucu meydana gelen böbrek taşları hangisidir?",
+[
+"Kalsiyum oksalat",
+"Ürik asit",
+"Sistin",
+"Ksantin",
+"Struvit"
+],
+4,
+{
+"y": "24-25",
+"e": "Üreaz amonyak oluşturup idrarı alkali yapar, magnezyum amonyum fosfat (struvit) çöker. Ürik asit ve sistin taşı asit idrarda oluşur. Kalsiyum oksalat en sık taştır ama üreazla ilgili değildir.",
+"k": "A, B, C, D"
+}
+],
+[
+"Aşağıdakilerden hangisi böbrek strüvit taşları ile ilgili doğru ifadedir?",
+[
+"Dehidratasyon ve asidik idrar ana risk faktörüdür.",
+"Hipositratüri bu taş oluşumu için temel risk faktörüdür.",
+"Üreaz üreten mikroorganizmalarla enfeksiyon sonucu meydana gelir.",
+"Koyu çay ve ıspanak tüketimiyle ilişkilidir.",
+"Ürik asit metabolizması bozukluğuna bağlıdır."
+],
+2,
+{
+"y": "25-26",
+"e": "Struvit taşı Proteus gibi üreaz üreten bakterilerle oluşur ve idrar alkalidir. Hipositratüri ile çay ve ıspanak kalsiyum oksalat taşıyla, asidik idrar ürik asit taşıyla ilgilidir."
+}
+],
+[
+"Aşağıdakilerden hangisi postrenal böbrek yetmezliği sebebidir?",
+[
+"Böbrek Taşı",
+"İshal",
+"Kalp Yetmezliği",
+"Hipotansiyon",
+"Hemoraji"
+],
+0,
+{
+"y": "25-26",
+"e": "Taş idrar yolunu tıkar, bu postrenal sebeptir. İshal, kalp yetmezliği, hipotansiyon ve kanama böbreğe giden kanı azaltır, yani prerenaldir."
+}
+]
+]
+}
+]
+},
+{
+"id": "ck-bio",
+"d": "Biyokimya",
+"g": [
+{
+"t": "Hormonların Genel Yapıları ve Özellikleri",
+"q": [
+[
+"‘’Endokrin hücrede sentezlenen ve hücreler arasına salgılanan hormon, komşu hedef dokuyu etkilemektedir’’ ifadesi hormonların hangi etki şeklini tanımlar?",
+[
+"Parakrin",
+"Jukstakrin",
+"Nörokrin",
+"Otokrin",
+"Eksokrin"
+],
+0,
+{
+"y": "22-23",
+"e": "Komşu hücreyi etkileyen salgı parakrindir. Otokrinde hücre kendini etkiler, jukstakrinde temas gerekir. Nörokrinde salgıyı sinir hücresi yapar, ekzokrinde salgı kanala dökülür."
+}
+],
+[
+"Aynı dokudaki hücrelere etki eden hücre dışı kimyasal salgıların mekanizması nedir?",
+[
+"Sinirsel",
+"Endokrin",
+"Norendokrin",
+"Parakrin",
+"Otokrin"
+],
+3,
+{
+"y": "23-24",
+"e": "Aynı dokudaki komşu hücrelere etki parakrindir. Otokrin hücrenin kendisine, endokrin kan yoluyla uzağa etkidir. Sinirsel ve nöroendokrin yollarda sinir hücresi rol alır.",
+"i": 1
+}
+],
+[
+"Hormonların genel yapı ve özellikleri ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+[
+"Steroid hormonlar suda kolay çözünür ve kanda serbest taşınır.",
+"Peptit yapılı hormonların reseptörleri hücre çekirdeğindedir.",
+"Kanda kendisine özgü proteine bağlı olarak taşınan hormonlar, bağlı ve serbest halde bulunurlar. Serbest fraksiyon biyolojik etki gösterir.",
+"Tüm hormonların plazma yarı ömürleri birbirine eşittir.",
+"Hormonların proteine bağlı fraksiyonu doğrudan biyolojik etki gösterir."
+],
+2,
+{
+"y": "24-25",
+"e": "Yalnız serbest hormon hücreye ulaşıp etki eder, bağlı olan depo gibidir. Steroidler suda az çözünür ve bağlı taşınır. Peptit reseptörü zardadır. Yarı ömürler farklıdır.",
+"k": "A, B, D, E"
+}
+]
+]
+},
+{
+"t": "Hormonların Etki Mekanizması",
+"q": [
+[
+"İkinci haberci olarak kalsiyum ve/veya fosfatidil inozitolleri kullanan hormonların reseptörlerine bağlanmasından sonra hücre içerisinde diaçilgliserol ve inozitol 1,4,5 trifosfatın açığa çıkarılmasını sağlayan enzim hangisidir?",
+[
+"Tirozinkinaz",
+"Fosfodiesteraz",
+"Guanilat siklaz",
+"Adenilat siklaz",
+"Fosfolipaz C"
+],
+4,
+{
+"y": "22-23, 23-24",
+"e": "Fosfolipaz C, PIP2'yi DAG ve IP3'e böler; IP3 hücrede kalsiyumu artırır. Adenilat siklaz cAMP, guanilat siklaz cGMP yapar. Fosfodiesteraz bunları yıkar, tirozin kinaz protein fosforiller."
+}
+],
+[
+"PIP2 den DAG ve inozitoltrifosfat oluşturan enzim?",
+[
+"Fosfolipaz C",
+"Protein A",
+"Tirozin kinaz",
+"Adenilat siklaz",
+"Guanilat siklaz"
+],
+0,
+{
+"y": "23-24",
+"e": "PIP2'yi DAG ve IP3'e ayıran enzim fosfolipaz C'dir. Siklazlar cAMP veya cGMP üretir, tirozin kinaz fosfat ekler.",
+"i": 1
+}
+],
+[
+"Hücre içi reseptörlere bağlanan hormonların etki mekanizmaları ile ilgili olarak aşağıdakilerden hangisi doğrudur?",
+[
+"Tiroit hormonlarının reseptörleri hücre çekirdeğinde bulunur ve reseptör TRE’ye bağlı olduğunda hormon reseptöre bağlanmış ise korepresör ayrılarak koaktivatör reseptöre bağlanır.",
+"Glukokortikoitlerin reseptörleri sitoplazmada bulunur ve reseptör glukokortikoit bağlanmadan önce bir hsp ile bağlı olarak aktif haldedir.",
+"HRE (hormon yanıt elemanı) her hormon ya da molekül için aynıdır.",
+"Reseptörlerin iki Zn+2 iyonu bağlayan ve sekiz sistein amino asidi içeren bölgesi, hormon bağlanma bölgesidir ve çinko parmak (zinc finger) olarak tanımlanır.",
+"Reseptörlerin bir hormon bağlama bölgesi bir de DNA bağlama bölgesi olmak üzere iki bölgesi bulunmaktadır."
+],
+0,
+{
+"y": "22-23",
+"e": "Tiroid hormonu bağlanınca korepresör ayrılır, koaktivatör gelir. Hsp'ye bağlı glukokortikoid reseptörü aktif değil inaktiftir. HRE hormona göre değişir. Çinko parmak DNA bağlama bölgesidir. Reseptörde ikiden fazla bölge vardır."
+}
+],
+[
+"G proteinini inaktif hale dönüştüren GTPaz aktivitesi spesifik olarak G proteininin hangi alt biriminde vardır?",
+[
+"Gi proteini",
+"Gs proteini",
+"G proteinlerinin alfa alt birimi",
+"G proteinlerinin beta alt birimi",
+"G proteinlerinin gama alt birimi"
+],
+2,
+{
+"y": "22-23",
+"e": "GTP'yi GDP'ye çevirip sinyali kapatan GTPaz alfa alt birimindedir. Beta ve gama birlikte çalışır ama GTPaz içermez. Gs ve Gi alt birim değil, G proteini tipidir."
+}
+],
+[
+"Aşağıdaki hormonlardan hangisinin reseptörü öncelikle sitoplazmada bulunur ve hormon bağlandıktan sonra çekirdeğe geçerek hormon yanıt elemanı (HRE) ile etkileşip DNA’yı etkiler?",
+[
+"İnsülin",
+"Tiroid hormonları",
+"Glukagon",
+"Glukokortikoitler",
+"Epinefrin"
+],
+3,
+{
+"y": "24-25",
+"e": "Glukokortikoid reseptörü sitoplazmada bekler, hormonla birlikte çekirdeğe geçer. Tiroid hormonu reseptörü zaten çekirdektedir. İnsülin, glukagon ve epinefrin reseptörleri hücre zarındadır.",
+"k": "A, B, C, E"
+}
+],
+[
+"cAMP molekülü protein kinaz A (PKA)’ya bağlandığı zaman ne olur?",
+[
+"PKA’nın regülatör alt birimleri ayrışarak katalitik alt birimleri ortaya çıkar (aktive olur).",
+"PKA'nın katalitik alt birimleri yıkılır ve enzim kalıcı olarak inaktif olur.",
+"Regülatör ve katalitik alt birimler daha sıkı bağlanır.",
+"PKA, G proteininin alfa alt birimine dönüşür.",
+"PKA, cAMP'yi AMP'ye parçalar."
+],
+0,
+{
+"y": "24-25",
+"e": "cAMP regülatör alt birimlere bağlanır, katalitik birimler serbest kalır ve aktif olur. Enzim yıkılmaz veya sıkılaşmaz. cAMP'yi parçalayan PKA değil fosfodiesterazdır.",
+"k": "B, C, D, E"
+}
+],
+[
+"Aşağıdaki hormonlardan hangisinin reseptörü hücre çekirdeğindedir?",
+[
+"İnsülin",
+"Glukagon",
+"Tiroid hormonu (T3/T4)",
+"Somatostatin",
+"Epinefrin"
+],
+2,
+{
+"y": "25-26",
+"e": "Tiroid hormonu reseptörü çekirdekte DNA'ya bağlı durur. İnsülin, glukagon, somatostatin ve epinefrin zardaki reseptöre bağlanır."
+}
+],
+[
+"Aşağıdaki zar fosfolipidlerinden hangisi uygun hormon uygulandığında fosfolipaz C ile hidrolize edilerek hücre içinde ikincil haberci oluşumunda görev alır?",
+[
+"Fosfatidilkolin",
+"Fosfatidiletanolamin",
+"Difosfatidilgliserol",
+"Fosfatidilinositol-4,5-bifosfat",
+"İnositol 1,4,5-trifosfat"
+],
+3,
+{
+"y": "25-26",
+"e": "Fosfolipaz C'nin hedefi PIP2'dir (fosfatidilinositol-4,5-bifosfat). IP3 bunun ürünüdür, zar lipidi değildir. Diğer fosfolipidler bu sinyal yolunun ana kaynağı değildir."
+}
+]
+]
+},
+{
+"t": "Hipofiz - Hipotalamus, Pineal Bez ve Timus",
+"q": [
+[
+"Aşağıdakilerden hangisi doğrudur?",
+[
+"Melatonin salgısı beynin ışığı algılaması ile artar",
+"LH ve FSH GnRH aracılığı ile hipofizden pulsatil olarak sentezlenir",
+"Adrenal kortekste salgılanan aldosteron hormonunun salgılanma kontrolü hipotalamik hipofizer aks ile olur",
+"Hormon sentez hızının 24 saatlik periyotta sürekli olmasına sirkadiyen ritm denir",
+"Tiroit hormon sentezinin kontrolü hipotalamik hipofizer aksın arka hipofiz uyarması ile gerçekleşir"
+],
+1,
+{
+"y": "22-23",
+"e": "GnRH aralıklı salındığı için LH ve FSH de pulsatildir. Melatonin ışıkla azalır. Aldosteronu başlıca anjiyotensin II ve K kontrol eder. Sirkadiyen ritim gün içinde değişimdir. Tiroidi ön hipofiz uyarır."
+}
+],
+[
+"Aşağıdakilerden hangisi/hangileri doğrudur? I- Hipotalamustan hipofizi uyaran hormonlar salınır. II- Hipotalamus hormonları ikincil haberciler kullanır. III- Arka hipofiz hormonlarından Tiroit uyarıcı hormon glikopeptid yapıdadır. IV- Glikoprotein yapılı hipofiz hormonların β alt ünitleri immünolojik özellik ile ilişkilidir. V- Hipotalmus-hipofiz hormonları sürekli salınır.",
+[
+"I-III",
+"I-V",
+"I-II-III",
+"I-II-IV",
+"I-II-III-IV-V"
+],
+3,
+{
+"y": "22-23, 24-25",
+"e": "I, II ve IV doğrudur. TSH ön hipofizden çıkar, III bu yüzden yanlıştır. Hormonlar sürekli değil pulsatil salınır, V de yanlıştır."
+}
+],
+[
+"Hangisi GH salınımını arttırır?",
+[
+"Hipoglisemi",
+"İnsülin growth factor (IGF1)",
+"Yaşlılık",
+"Somatostatin",
+"Eksojen GH baskısı (soruyu yazan emin değil)"
+],
+0,
+{
+"y": "23-24",
+"e": "Kan şekeri düşünce GH artar. IGF-1 ve somatostatin GH'yi baskılar, yaşla GH azalır. Dışarıdan GH almak da kendi salgını azaltır.",
+"i": 1
+}
+],
+[
+"Aşağıdakilerden hangisini hipotalamus hem salgılar hem depolar?",
+[
+"ADH",
+"Somatostatin",
+"Somatomedin",
+"TSH",
+"LH"
+],
+0,
+{
+"y": "23-24",
+"e": "TSH ve LH ön hipofizde, somatomedin (IGF-1) başlıca karaciğerde yapılır. Somatostatin hipotalamustan portal dolaşıma verilir.",
+"n": "ADH hipotalamusta yapılır, aslında arka hipofizde depolanır. Şıklar içinde en uygunu ADH.",
+"i": 1
+}
+],
+[
+"Hangisi oksitosin sekresyonuna neden olamaz?",
+[
+"Serviksin dilatasyonu",
+"Emme",
+"Orgazm",
+"Osmolarite artışı",
+"Bebeği görmek veya koklamak"
+],
+3,
+{
+"y": "23-24",
+"e": "Osmolarite artışı oksitosini değil ADH'yi uyarır. Serviksin açılması, emme, orgazm ve bebeği görme oksitosini artırır.",
+"i": 1
+}
+],
+[
+"Aşağıdakilerden hangisi ön hipofizden salgılanan tropik hormonlardan biri değildir?",
+[
+"TSH",
+"ACTH",
+"FSH",
+"MSH",
+"LH"
+],
+3,
+{
+"y": "24-25",
+"e": "Tropik hormon başka bir endokrin bezi uyarır. MSH melanositlere etki eder, tropik değildir. TSH tiroidi, ACTH adrenali, FSH ve LH gonadları uyarır.",
+"k": "A, B, C, E"
+}
+],
+[
+"IGF-I düzeyi artmış bir bireyde büyüme hormonunun (GH) zamanla azalması aşağıdaki mekanizmalardan hangisi ile olur?",
+[
+"GH reseptörlerinin yıkımı",
+"GH sentez geninin mutasyonu",
+"GH'ın böbrekten atılımının artması",
+"Hipotalamusta somatostatin salgısının artması",
+"Hipofizde kalsiyum kanallarının kapanması"
+],
+3,
+{
+"y": "25-26",
+"e": "IGF-1 yükselince hipotalamus somatostatini artırır ve GH baskılanır. Bu normal bir geri bildirimdir; reseptör yıkımı, mutasyon veya böbrekten atılımla olmaz."
+}
+],
+[
+"GnRH'ın pulsatil verilmesi LH ve FSH'ı artırırken, sürekli verilmesi baskılanmasına yol açar. Bu durum aşağıdakilerden hangisiyle açıklanır?",
+[
+"GnRH'ın steroid yapıda olması",
+"Hipofizde ikinci haberci kullanılmaması",
+"Reseptör duyarlılığının ritmik uyarıya bağımlı olması",
+"GnRH'ın yalnızca arka hipofize etki etmesi",
+"GnRH'ın negatif feedback ile inhibe edilmemesi"
+],
+2,
+{
+"y": "25-26",
+"e": "Sürekli GnRH hipofizdeki reseptörleri duyarsızlaştırır, LH ve FSH düşer. GnRH steroid değil peptittir, ikinci haberci kullanır ve ön hipofize etki eder."
+}
+]
+]
+},
+{
+"t": "Tiroit Hormonları",
+"q": [
+[
+"Tiroperoksidaz enzimi tiroid hormonu sentezinde hangi basamakta görev almaz?",
+[
+"Organifikasyon",
+"İyodinasyon",
+"İyodür iyonun tiroidde konsantre edilmesi",
+"Oksidasyon",
+"İyotlu tirozil moleküllerinin birleşmesi ( coupling )"
+],
+2,
+{
+"y": "22-23",
+"e": "Tiroperoksidaz oksidasyon, iyotlama (organifikasyon) ve birleşmeyi yapar. İyodürün hücreye alınmasını ise NIS pompası sağlar."
+}
+],
+[
+"Aşağıdakilerden hangisi tiroid hormon sentezinde ilk basamaktır?",
+[
+"İyodürün kandan bez hücresi ve foliküle taşınması",
+"Tiroglobulin sentezi",
+"Tirozin aminoasidinin foliküle salınması",
+"İyodun oksidasyonu",
+"Organifikasyon"
+],
+0,
+{
+"y": "22-23",
+"e": "Önce iyodür kandan hücreye alınır. Sonra oksidasyon, organifikasyon ve birleşme gelir. Bu basamaklar iyodür olmadan başlayamaz."
+}
+],
+[
+"Sekonder hipotiroidizmde aşağıdaki öncüllerden hangileri gözlenir? 1. Kan T4 düzeyi yüksektir. 2. Kan T4 düzeyi düşüktür. 3. Kan TSH düzeyi yüksektir. 4. Kan TSH düzeyi düşüktür. 5. Tropik hormon infüzyonuna yanıt alınmaktadır.",
+[
+"1 ve 3",
+"2 ve 3",
+"2, 4 ve 5",
+"1, 4 ve 5",
+"2, 3 ve 5"
+],
+2,
+{
+"y": "23-24",
+"e": "Sorun hipofizdedir: TSH düşük, buna bağlı T4 düşüktür. Tiroid sağlam olduğu için TSH verilince yanıt alınır. Yüksek T4 ve yüksek TSH bu tabloya uymaz.",
+"k": "A, B, C, D, E"
+}
+],
+[
+"Primer hipotiroidide; TSH ve serbest T4 değerleri için aşağıdakilerden hangisi doğrudur?",
+[
+"fT4; Artmış, TSH; Düşük",
+"fT4; Düşük, TSH; Artmış",
+"fT4; Düşük, TSH; Düşük",
+"fT4; Normal, TSH; Düşük",
+"fT4; Artmış, TSH; Artmış"
+],
+1,
+{
+"y": "24-25",
+"e": "Tiroid az hormon yapar, fT4 düşer; hipofiz bunu telafi için TSH'yi artırır. A hipertiroidi, C sekonder hipotiroidi, D subklinik hipertiroidi, E hipofiz kaynaklı TSH fazlalığını düşündürür.",
+"k": "A, C, D, E"
+}
+],
+[
+"Tiroid hormonlarının etkileri için hangisi yanlıştır?",
+[
+"Tiroid hormonları normal dozlarda protein sentezini yavaşlatır",
+"Kalorijenik etkilidirler",
+"Hipotiroidide hipoglisemi görülebilir",
+"Hipertiroidide kan kolesterolü düşer",
+"Bazal metabolizma hızını artırırlar"
+],
+0,
+{
+"y": "25-26",
+"e": "Normal dozda tiroid hormonu protein sentezini artırır, yavaşlatmaz. Çok yüksek dozda yıkım öne geçer. Isı üretimi, bazal metabolizma ve kolesterolle ilgili şıklar doğrudur."
+}
+]
+]
+},
+{
+"t": "Adrenal Korteks Hormonları",
+"q": [
+[
+"Aşağıdakilerden hangisi/hangileri doğrudur? I- Steroid hormonlar mitokondri ve endoplazmik retikulum’da pregnenolondan sentezlenir. II- Adrenal korteks östrojenik steroidler ve androjenlerin primer salgı merkezidir. III- Kortizol salınımı, Kortikotropin Salıcı Hormon (CRH) tarafından düzenlenir ve ACTH’a bağımlıdır. IV- Aldosteronun plazmadaki primer taşıyıcısı (CBG)kortizol bağlayıcı proteindir. V- 21 alfa hidroksilaz progesterondan hem aldosteron hem de kortizol sentezi için gereklidir.",
+[
+"I-II",
+"II-III",
+"III-IV-V",
+"I-II-V",
+"I-III-V"
+],
+4,
+{
+"y": "22-23, 24-25",
+"e": "I, III ve V doğrudur. Östrojenin ana kaynağı adrenal değil gonadlardır, II yanlıştır. CBG kortizolün taşıyıcısıdır, aldosteron çoğunlukla albümine gevşek bağlanır; IV yanlıştır."
+}
+],
+[
+"( Fazla aldosteron) Conn sendromunda hangisi olmaz?",
+[
+"Hiperkalemi",
+"Hipertansiyon",
+"Metabolik alkaloz",
+"Plazma renin düzeyinde düşüklük",
+"Kas güçsüzlüğü"
+],
+0,
+{
+"y": "23-24",
+"e": "Fazla aldosteron potasyumu attırır, yani hipokalemi olur. Hipertansiyon, metabolik alkaloz, düşük renin ve kas güçsüzlüğü Conn sendromunda görülür.",
+"k": "B, C, D, E",
+"i": 1
+}
+]
+]
+},
+{
+"t": "Adrenal Medulla Hormonları",
+"q": [
+[
+"Katekolamin sentezinin hız kısıtlayıcı basamağı nedir?",
+[
+"Halka yapısının karboksilasyonu",
+"Halka yapısının dekarboksilasyonu",
+"Halka yapısının hidroksillenmesi",
+"Halka yapısının moleküler oksijen ile indirgenmesi",
+"Halka yapısını metil vericilerle reaksiyona girmesi"
+],
+2,
+{
+"y": "22-23, 24-25",
+"e": "Tirozin hidroksilaz tirozini DOPA'ya çevirir, yani halkaya OH ekler; en yavaş basamak budur. Dekarboksilasyon DOPA'dan dopamin yapar, metil ekleme adrenalin yapar, ikisi de hız kısıtlamaz."
+}
+],
+[
+"Feokromasitoma tanısında idrarda VMA ve metanefrin ölçülmesi, plazma katekolaminlerine göre neden daha değerlidir?",
+[
+"Katekolaminler suda çözünmez",
+"Katekolaminler albüminle sıkı bağlanır",
+"Katekolaminler böbrekte filtre edilemez",
+"Katekolaminlerin plazma yarı ömrü çok kısa, metabolitleri ise stabildir",
+"İdrar toplamak daha kolaydır"
+],
+3,
+{
+"y": "25-26",
+"e": "Katekolaminler dakikalar içinde yok olur ve düzeyleri dalgalanır. VMA ve metanefrin kararlı olduğu için tümörü daha iyi gösterir. Katekolaminler suda çözünür, filtre olur ve albümine gevşek bağlanır."
+}
+],
+[
+"\"Fight or flight\" yanıtında kalp hızını artıran, bronşları gevşeten ve kan şekerini yükselten hormon hangisidir?",
+[
+"Kortizol",
+"Aldosteron",
+"Norepinefrin",
+"Dopamin",
+"Epinefrin"
+],
+4,
+{
+"y": "25-26",
+"e": "Epinefrin beta reseptörlerle kalbi hızlandırır, bronşu açar ve şekeri yükseltir. Norepinefrinin bronşa (beta-2) etkisi zayıftır. Kortizol yavaş etki eder, aldosteron tuzu düzenler."
+}
+]
+]
+},
+{
+"t": "Kalsiyum Fosfat Metabolizmasını Düzenleyen Hormonlar",
+"q": [
+[
+"Aşağıdakilerden hangisi doğrudur?",
+[
+"Kan PH’sı artışı iyonize Ca miktarını artırır",
+"Kan PH’sı azalışı iyonize Ca miktarını azaltır",
+"PTH düzeyi kan Ca düzeyi ile ters ilişkidir",
+"PTH düzeyi kan Ca düzeyi ile doğrusel ilişkidir",
+"PTH kemiklerden Ca salınımını azaltır"
+],
+2,
+{
+"y": "22-23",
+"e": "Kalsiyum düşünce PTH artar, yani ilişki terstir. pH artınca iyonize Ca azalır, pH düşünce artar. PTH kemikten Ca çıkarır."
+}
+],
+[
+"Vit. D metabolizması ile ilgili hangisi yanlış verilmiştir?",
+[
+"Karaciğerde 1 alfa hidroksilaz enzimi ile hidroksillenir",
+"Vit D diyetle alınır",
+"Vit. D UV ışınları ile ciltte sentez edilir",
+"Bağlayıcı protein ile bağlanarak plazmada taşınır",
+"Aktif formu 1,25-dihidroksikolekalsiferoldür"
+],
+0,
+{
+"y": "23-24",
+"e": "Karaciğerde 25-hidroksilaz çalışır; 1-alfa hidroksilaz böbrektedir. D vitamini hem diyetle alınır hem güneşle yapılır, proteine bağlı taşınır, aktif formu 1,25 şeklidir.",
+"k": "E"
+}
+],
+[
+"Aşağıda kalsiyum ile ilgili verilen bilgilerden hangileri doğrudur? I. Vücuttaki kalsiyumun yaklaşık %99'u kemik ve dişlerde bulunur. II. Plazmada biyolojik olarak aktif form iyonize kalsiyumdur. III. Asidozda iyonize kalsiyum azalır. IV. Kalsitonin plazma kalsiyumunu yükseltir. V. Plazma kalsiyumunun bir kısmı albümine bağlı taşınır.",
+[
+"I - II",
+"II - III",
+"I - II- V",
+"III - IV",
+"I - III - V"
+],
+2,
+{
+"y": "24-25",
+"e": "Kalsiyumun çoğu kemiktedir, aktif olanı iyonize formdur, bir kısmı albümine bağlıdır. Asidozda iyonize Ca artar (III yanlış). Kalsitonin Ca'yı düşürür (IV yanlış).",
+"n": "Öncüller kaynakta yoktu, hepsi sonradan eklendi.",
+"k": "A, B, D, E"
+}
+],
+[
+"Aşağıdakilerden hangisi parathormon için söylenemez?",
+[
+"84 amino asitli, polipeptit yapılı bir hormondur.",
+"Paratiroid bezinin esas hücrelerinden salgılanır.",
+"Kemikten kalsiyum mobilizasyonunu artırır.",
+"Böbrekten fosfat atılımını artırır.",
+"Preproparathormon, proparathormon ve parathormon eş zamanlı olarak dolaşımdaki konsantrasyonlarını arttırırak etkinliklerini gösterir."
+],
+4,
+{
+"y": "24-25",
+"e": "Preproparathormon ve proparathormon hücre içinde kesilir, dolaşıma aktif PTH çıkar. 84 amino asit, esas hücre, kemikten Ca ve fosfat atılımı bilgileri doğrudur.",
+"k": "A, B, C, D"
+}
+],
+[
+"Ağır hipoalbüminemisi olan bir hastada total kalsiyum düşük ölçülmesine rağmen iyonize kalsiyumun normal bulunması aşağıdakilerden hangisiyle en iyi açıklanır?",
+[
+"PTH fazlalığı",
+"Vitamin D eksikliği",
+"Böbrekten kalsiyum kaybı",
+"Total kalsiyumun protein bağlı fraksiyondan etkilenmesi",
+"FGF23 artışı"
+],
+3,
+{
+"y": "25-26",
+"e": "Kalsiyumun yaklaşık %40'ı albümine bağlıdır. Albümin düşünce total Ca düşer, iyonize Ca değişmez. Diğer şıklar iyonize Ca'yı da değiştirir."
+}
+],
+[
+"Paratiroid hormonu (hiperparatiroidi) etkisi altındaki bir hastada aşağıdaki laboratuvar değişikliklerinden hangisi en olasıdır?",
+[
+"Serum Ca düşer/ serum P düşer",
+"Serum Ca yükselir / serum P yükselir",
+"Serum Ca yükselir / serum P düşer",
+"Serum Ca normal / serum P düşer",
+"Serum Ca düşer / serum P yükselir"
+],
+2,
+{
+"y": "25-26",
+"e": "PTH kemik ve böbrek üzerinden kalsiyumu yükseltir, fosfatı idrarla attırır. Ca düşük ve P yüksek tablo hipoparatiroidiye uyar."
+}
+]
+]
+},
+{
+"t": "Böbrek Fonksiyon Testleri ve İdrar Biyokimyası",
+"q": [
+[
+"GFR, böbrek fonksiyonel kapasitesinin ve nefron sayısının en spesifik ölçüsüdür. Aşağıdakilerden hangisi GFR ölçümünde kullanılan endojen maddelerden değildir?",
+[
+"İnulin",
+"Sistatin C",
+"Üre",
+"Kreatinin",
+"Retinol bağlayıcı protein"
+],
+0,
+{
+"y": "22-23",
+"e": "İnülin vücutta yapılmaz, damardan verilir. Sistatin C, üre, kreatinin ve retinol bağlayıcı protein vücutta bulunan maddelerdir."
+}
+],
+[
+"Günümüzde GFR hesaplanmasında kullanılan en yaygın klirens testi aşağıdakilerden hangisidir?",
+[
+"İnulin",
+"Sistatin C",
+"Üre",
+"Kreatinin",
+"Retinol bağlayıcı protein"
+],
+3,
+{
+"y": "22-23, 23-24",
+"e": "Kreatinin vücutta sabit üretildiği ve ölçümü kolay olduğu için en yaygın kullanılandır. İnülin en doğru ölçümdür ama damardan verilmesi gerekir, pratik değildir. Üre beslenmeden etkilenir."
+}
+],
+[
+"Klirens testi formül Us açılımı?",
+[
+"İdrar konsantrasyonu",
+"İdrar akim hızı",
+"Plazma konsantrasyonu",
+"Glomerüler filtrasyon hızı",
+"İdrar dansitesi"
+],
+0,
+{
+"y": "23-24",
+"e": "Formülde Us maddenin idrardaki konsantrasyonudur. İdrar akım hızı V, plazma konsantrasyonu P ile gösterilir. Hesap sonucunda klirens bulunur.",
+"k": "D, E",
+"i": 1
+}
+],
+[
+"Böbreklerin osmotik işlevini yapıp yapmadığının araştırılmasında konsantrasyon testleri kullanılır. Testi yapmadan önce sabah ilk idrar dansitesine bakılmalıdır. Dansite hangi değerin altındaysa bu test yapılır?",
+[
+"1020",
+"1030",
+"1010",
+"1009",
+"1005"
+],
+0,
+{
+"y": "23-24",
+"e": "Sabah ilk idrarın dansitesi zaten yüksekse böbrek idrarı yoğunlaştırabiliyor demektir, teste gerek kalmaz. Düşükse test yapılır.",
+"n": "Kaynakta cevap yok ve değer kaynaktan kaynağa değişiyor. En olası cevap 1020, slayttan doğrula.",
+"i": 1
+}
+],
+[
+"Böbrek glomerüllerinde albüminin filtrasyonu başlıca nasıl önlenir?",
+[
+"Makula densa hücreleri",
+"Peritübüler kapillerler",
+"Toplayıcı kanallar",
+"Porlar",
+"Vasa recta"
+],
+3,
+{
+"y": "24-25",
+"e": "Glomerül zarındaki porların boyutu büyük proteinlerin geçmesini sınırlar. Makula densa, toplayıcı kanal ve peritübüler damarlar filtrasyon bariyerinde yer almaz.",
+"n": "Albümini asıl tutan şey olarak çoğu kitap bazal membranın negatif yükünü söyler. Sınav cevabı bırakıldı.",
+"k": "A, B, C, E"
+}
+],
+[
+"Aşağıdakilerden hangisi densitesi 1005 olan idrarı tanımlar?",
+[
+"İzostenüri",
+"Hipostenüri",
+"Hiperstenüri",
+"Hematüri",
+"Oligüri"
+],
+1,
+{
+"y": "24-25",
+"e": "Düşük dansiteli (1010'un altı) idrar hipostenüridir. İzostenüri sabit 1010 civarı, hiperstenüri yüksek dansitedir. Oligüri miktar azlığı, hematüri idrarda kandır.",
+"k": "A, C, D, E"
+}
+],
+[
+"Kreatininden daha sensitif ve spesifik olan, GFR ölçümünde kullanılan madde hangisidir?",
+[
+"Fenolsülfofitaleyn",
+"Hippuran",
+"Sistatin C",
+"İnsülin",
+"Üre"
+],
+2,
+{
+"y": "25-26",
+"e": "Sistatin C kas kütlesinden az etkilenir, hafif GFR düşüşünü kreatininden erken gösterir. Üre beslenmeden etkilenir. Hippuran plazma akımı, fenolsülfonftalein tübül salgısı için kullanılır.",
+"n": "D şıkkındaki \"İnsülin\" büyük ihtimalle \"İnülin\" olacak."
+}
+],
+[
+"Hangisi böbrek bütünlüğünü ve hasarını gösteren testlerden biri değildir?",
+[
+"Proteinüri",
+"Mikroalbüminüri",
+"Hematüri",
+"Sitolojik idrar analizi",
+"Kardiyak output"
+],
+4,
+{
+"y": "25-26",
+"e": "Kardiyak output kalbin pompaladığı kan miktarıdır, böbrek hasar testi değildir. Proteinüri, mikroalbüminüri, hematüri ve idrar sitolojisi böbrek hakkında bilgi verir."
+}
+]
+]
+},
+{
+"t": "Gonadal Hormonlar ve Bozuklukları",
+"q": [
+[
+"Aşağıdaki hormonlardan hangisi ovulasyon için gerekli LH pikini tetikler?",
+[
+"Östron",
+"Östriol",
+"17 alfa östron",
+"Östradiol",
+"Epiestriol"
+],
+3,
+{
+"y": "22-23, 23-24",
+"e": "Yükselen östradiol bir süre sonra pozitif geri bildirim yapar ve LH pikini başlatır. Östron ve östriol daha zayıf östrojenlerdir, bu piki oluşturmaz."
+}
+],
+[
+"Aşağıdaki enzimlerden hangisi testosterondan dihidrotestosteron dönüşümünü katalizler?",
+[
+"Testosteron redüktaz",
+"Testosteron 5alfa redüktaz",
+"Dihidrotestosteron redüktaz",
+"Dihidrotestosteron alfa redüktaz",
+"Testosteron hidroksilaz"
+],
+1,
+{
+"y": "22-23, 23-24, 24-25",
+"e": "Testosteronu DHT'ye 5-alfa redüktaz çevirir. Finasterid bu enzimi durdurur. Diğer şıklar bu dönüşümün enzimi değildir."
+}
+],
+[
+"Androjenlerin idrarda atılım formu hangisidir?",
+[
+"17-OH testosteron",
+"DHEA sülfat",
+"17-OH pregnolon",
+"17-aldo testosteron",
+"17-keto steroid"
+],
+4,
+{
+"y": "23-24",
+"e": "Androjenler karaciğerde 17-ketosteroidlere çevrilip idrarla atılır. Diğer şıklar ölçülen ana idrar formu değildir.",
+"i": 1
+}
+],
+[
+"Testosteron sentezinde kolesterolün StAR (steroidojenik akut düzenleyici protein) ile mitokondri iç zarına taşınma hızını aşağıdaki hormonlardan hangisi artırır?",
+[
+"Folikül stimüle edici hormon",
+"Prolaktin",
+"Luteinize edici hormon",
+"İnhibin",
+"Oksitosin"
+],
+2,
+{
+"y": "24-25",
+"e": "LH, Leydig hücresinde StAR'ı artırır ve kolesterol mitokondriye girer. FSH Sertoli hücresini etkiler, inhibin FSH'yi baskılar. Prolaktin ve oksitosin bu basamağı uyarmaz.",
+"k": "A, B, D, E"
+}
+],
+[
+"LH'ın Leydig hücrelerinde testosteron sentezini artırmasının temel hücresel mekanizması hangisidir?",
+[
+"Aromataz aktivitesinin artması",
+"5 alpha-redüktaz aktivasyonu",
+"Progesteron reseptörlerinin indüklenmesi",
+"StAR proteini aracılığıyla kolesterolün mitokondri iç zarına taşınması",
+"SHBG sentezinin artması"
+],
+3,
+{
+"y": "25-26",
+"e": "LH cAMP üzerinden StAR'ı artırır; hız kısıtlayan adım kolesterolün mitokondriye girmesidir. Aromataz testosteronu östrojene, 5-alfa redüktaz DHT'ye çevirir, sentezi artırmaz. SHBG taşıyıcıdır."
+}
+],
+[
+"Overde \"iki hücre-iki gonadotropin\" modeli düşünüldüğünde, aşağıdaki eşleşmelerden hangisi doğrudur?",
+[
+"Teka hücresi - FSH - aromataz",
+"Granüloza hücresi - LH - androjen sentezi",
+"Teka hücresi - LH - androjen sentezi",
+"Granüloza hücresi - LH - progesteron sentezi",
+"Teka hücresi - FSH - östrojen sentezi"
+],
+2,
+{
+"y": "25-26",
+"e": "LH teka hücresinde androjen yaptırır, FSH granülozada aromatazla östrojene çevirtir. FSH ile aromataz tekada değil granülozadadır. Granüloza androjen yapmaz. D luteal dönemde olabilir ama bu modelin eşleşmesi değildir."
+}
+]
+]
+},
+{
+"t": "Gebelik Biyokimyası",
+"q": [
+[
+"Yapısal olarak büyüme hormonu ve prolaktine benzeyen, doğumdan sonra kaybolan hormon hangisidir?",
+[
+"Estradiol",
+"Oksitosin",
+"HPL",
+"AFP",
+"Progesteron"
+],
+2,
+{
+"y": "22-23",
+"e": "HPL plasentadan salgılanır, yapısı GH ve prolaktine benzer, doğumdan sonra kaybolur. Östradiol ve progesteron steroiddir, oksitosin küçük peptittir, AFP fetal proteindir."
+}
+],
+[
+"Aşağıdaki plasenta hormonlarından hangisi steroid yapılı değildir?",
+[
+"HCG",
+"Progesteron",
+"Östradiol",
+"Östrojen",
+"Östron"
+],
+0,
+{
+"y": "23-24",
+"e": "HCG glikoprotein yapılıdır. Progesteron ve östrojenler (östradiol, östron) kolesterolden gelen steroidlerdir.",
+"i": 1
+}
+],
+[
+"Aşağıdakilerden hangisi gebelik diyabeti için yanlıştır?",
+[
+"Gebelikte artan insülin direnci ile ilişkilidir.",
+"Bebekte makrozomi riskini artırır.",
+"Tarama genellikle 24-28. gebelik haftalarında yapılır.",
+"Gebeliğe özgü geçici bir durumdur, ileride annede tip 2 diyabet gelişme riski yaratmaz.",
+"Doğumdan sonra kan şekeri çoğunlukla normale döner."
+],
+3,
+{
+"y": "24-25",
+"e": "Gebelik diyabeti geçiren annede ileride tip 2 diyabet riski belirgin artar. İnsülin direnci, makrozomi, 24-28. hafta taraması ve doğumdan sonra düzelme bilgileri doğrudur.",
+"k": "A, B, C, E"
+}
+],
+[
+"Prenatal tarama testleri ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+[
+"Üçlü testte anne kanında B-hCG, AFP ve serbest E3 düzeyleri değerlendirilir.",
+"Dörtlü test, üçlü teste ek olarak inhibin A ölçümünü içerir.",
+"İkili testte ultrasonografik NT ve CRL ölçülür, anne kanında ise free beta-hCG ve Progesteron düzeyi değerlendirilir.",
+"İkili test tüm gebelerde 11-14. gebelik haftaları arasında uygulanır; bu testler trizomi 21 ve 18 riskini saptamaya yöneliktir ve nöral tüp defektinin belirlenmesinde kullanılmaz.",
+"Üçlü test 14-22. gebelik haftaları arasında uygulanır ve ultrasonografide BPD (Biparietal Çap) ölçümü yapılır."
+],
+2,
+{
+"y": "25-26",
+"e": "İkili testte serbest beta-hCG ile PAPP-A ölçülür, progesteron ölçülmez. Üçlü test hCG, AFP ve E3'tür; dörtlüde inhibin A eklenir. Diğer şıklar doğrudur."
+}
+],
+[
+"Gebelik takip sürecinde yapılan gestasyonel diyabetus mellitus (GDM) taraması ile ilgili aşağıdakilerden hangisi doğrudur?",
+[
+"Tek aşamalı stratejide 100 gram glukoz ile OGTT uygulanır.",
+"75 gram OGTT'de açlık plazma glukozunun 70 mg/dL üzerinde olması GDM tanısı için yeterlidir.",
+"İki aşamalı stratejide önce 50 gram oral glukoz tarama testi (OGTT) yapılır; 1. saat plazma glukozu 140 mg/dL ve üzerinde ise 100 gram OGTT'ye geçilir.",
+"Sadece riskli gebelere tarama testi önerilir.",
+"OGTT testi gebeliğin ilk 8 haftasında yapılır."
+],
+2,
+{
+"y": "25-26",
+"e": "İki aşamalıda önce 50 g, 140 ve üstünde 100 g yapılır. Tek aşamalı test 75 g'dır. Açlık eşiği 70 değil 92 mg/dL'dir. Tarama tüm gebelere 24-28. haftada önerilir."
+}
+]
+]
+},
+{
+"t": "Pankreas ve GİS Hormonları",
+"q": [
+[
+"Aşağıdakilerden hangisi doğrudur?",
+[
+"Somatostatin mide boşalma süresini kısaltır",
+"Gastrin mide motilitesini inhibe eder.",
+"Kolesistokinin pankreastan amilaz salgısını arttırır",
+"Safra kesesinden su ve bikarbonat salınımını azaltır.",
+"Enkefalinler barsak motillitesini arttırır"
+],
+2,
+{
+"y": "22-23, 23-24",
+"e": "Kolesistokinin pankreas enzimlerini artırır ve safra kesesini kasar. Somatostatin sindirimi yavaşlatır, gastrin mide hareketini artırır. Enkefalinler bağırsak hareketini azaltır."
+}
+],
+[
+"İnsülin için verilen bilgilerden hangisi doğrudur?",
+[
+"İnsülin hedef hücre yüzeyindeki özgül glikoprotein reseptörlerine bağlanarak etki gösterir.",
+"İnsülinin plazma yarı ömrü haftalarla ifade edilir.",
+"Kanda glukoz derişiminin artması insülin salınımını azaltır.",
+"İnsülin salınımı lipolizi güçlü bir şekilde uyarır.",
+"İnsülin glukoneogenezde cAMP düzeyini arttırır."
+],
+0,
+{
+"y": "22-23, 23-24",
+"e": "İnsülin zardaki glikoprotein yapılı reseptörüne bağlanır. Yarı ömrü dakikalardır. Glukoz artışı insülini artırır. İnsülin lipolizi, glukoneogenezi ve cAMP'yi azaltır."
+}
+],
+[
+"Aşağıdakilerden hangisi doğrudur?",
+[
+"İnsülin pankreasın alfa hücrelerinden salgılanır.",
+"İnsülin tek polipeptit zincirinden oluşur.",
+"C-peptid, Endojen olarak salgılanan insülin ile eksojen insülin arasındaki ayrımda kullanılır.",
+"Glukagon karaciğerde glikojen sentezini artırır.",
+"C-peptid, kan glukozunu düşüren başlıca hormondur."
+],
+2,
+{
+"y": "24-25",
+"e": "B, D, E) C-peptid yalnız vücudun kendi insülininden oluşur, iğneyle alınan insülinde yoktur. İnsülin beta hücresinden çıkar ve iki zincirlidir. Glukagon glikojeni yıkar. C-peptid şekeri düşürmez."
+}
+],
+[
+"Aşağıdaki gastrointestinal sistem hormonlarından hangisi; mideden salınımını pH 5-7 arasında en üst seviyede ve mide asiditesi salınımını inhibe eden en önemli faktördür.",
+[
+"Gastrin",
+"Sekretin",
+"Kolesistokinin",
+"Motilin",
+"GIP"
+],
+0,
+{
+"y": "24-25",
+"e": "Mideden (antrum) salgılanan, şıklarda yalnız gastrindir; pH yükselince artar. Sekretin, kolesistokinin, motilin ve GIP ince bağırsaktan salgılanır.",
+"n": "Soru cümlesi hatalı: gastrin mide asidini ARTIRIR. Ortam asitleşince gastrin salınımı azalır.",
+"k": "B, C, D, E"
+}
+],
+[
+"Tip 1 diyabetli bir hastada C-peptid düzeyinin çok düşük bulunması aşağıdakilerden hangisini düşündürür?",
+[
+"İnsülin direnci varlığını",
+"Böbrekten insülin atılımının arttığını",
+"Ekzojen insülin kullanımını",
+"Glukagon salınımının arttığını",
+"Endojen insülin sentezinin azaldığını"
+],
+4,
+{
+"y": "25-26",
+"e": "C-peptid insülinle eşit miktarda çıkar; düşükse pankreas insülin yapamıyordur. İnsülin direncinde C-peptid yüksek olur. Dışarıdan insülin kullanımı da düşürür ama tip 1'de asıl neden yapım azlığıdır."
+}
+]
+]
+},
+{
+"t": "Eikozanoidler",
+"q": [
+[
+"Aşağıdakilerden hangisi doğrudur?",
+[
+"Eikozanoidler araşidonik asitten sentezlenir",
+"Siklooksijenaz yolağından lökotrienler sentezlenir",
+"Lipooksijenaz yolağından prostaglandinler sentezlenir",
+"Prostoglandinler özellikle trombositler üzerinde etkilidir",
+"Tromboksanlarda beşli eter halkası vardır"
+],
+0,
+{
+"y": "22-23, 24-25",
+"e": "Eikozanoidlerin kaynağı araşidonik asittir. Siklooksijenaz prostaglandin ve tromboksan, lipooksijenaz lökotrien yapar. Trombositlerde asıl etkili olan tromboksandır ve halkası altılıdır."
+}
+],
+[
+"Aşağıdaki şıklardan hangisinde araşidonik asit metabolitleri ve görevleri doğru olarak verilmiştir?",
+[
+"HETE ve lökotrienler inflamasyonda nötrofil ve eozinofil kemotaksisini sağlar.",
+"Tromboksan A2 damar düz kaslarındaki en potent vazodilatasyondur.",
+"PGF bronşiol düz kaslarda gevşemeye sebep olur.",
+"PGE bronşiol düz kaslarda kasılmaya sebep olur.",
+"PGF2α doğumda uterus kasılmasını durdurur."
+],
+0,
+{
+"y": "22-23, 23-24",
+"e": "HETE ve lökotrienler (özellikle LTB4) nötrofil ve eozinofil çeker. Tromboksan A2 damarı genişletmez, kasar. PGF bronşu kasar, PGE gevşetir. PGF2-alfa uterusu kasar."
+}
+],
+[
+"Aşağıdakilerden hangisi damar düz kasları üzerine en potent kasıcı etki gösteren eikozanoid türevidir?",
+[
+"Tromboksan A2",
+"Prostasiklin (PGI2)",
+"PGE2",
+"PGD2",
+"Lökotrien B4"
+],
+0,
+{
+"y": "24-25",
+"e": "Tromboksan A2 trombositten çıkar, damarı güçlü kasar ve pıhtıyı artırır. Prostasiklin, PGE2 ve PGD2 genelde damarı genişletir. Lökotrien B4 hücre çeker.",
+"k": "B, C, D, E"
+}
+],
+[
+"Eikozanoidlerin temel öncül molekülü aşağıdakilerden hangisidir?",
+[
+"Linoleik asit",
+"Palmitik asit",
+"Oleik asit",
+"Araşidonik asit",
+"Stearik asit"
+],
+3,
+{
+"y": "25-26",
+"e": "Eikozanoidler 20 karbonlu araşidonik asitten yapılır. Linoleik asit araşidonik asidin öncülüdür ama doğrudan öncül değildir. Palmitik, oleik ve stearik asitten eikozanoid yapılmaz."
+}
+]
+]
+}
+]
+},
+{
+"id": "ck-mik",
+"d": "Mikrobiyoloji",
+"g": [
+{
+"t": "Enterobacter, Serratia ve Diğer Enterik Bakteriler",
+"q": [
+[
+"Dışkı florasında bulunabilen, kanlı besiyerinde MUKOİD koloniler yapan, İndol (-), Sitrat (+) çoğunlukla hastane enfeksiyonu etkeni enterik kapsüllü basil aşağıdakilerden hangisidir?",
+[
+"Serratia marcescens",
+"Proteus mirabilis",
+"Salmonella paratyphi",
+"Vibrio parahaemolyticus",
+"Klebsiella pneumoniae"
+],
+4,
+{
+"y": "22-23, 23-24",
+"e": "Klebsiella kapsülü sayesinde mukoid koloni yapar, indol negatif ve sitrat pozitiftir. Serratia'nın belirgin kapsülü yoktur, bazen kırmızı pigmentlidir. Proteus yayılır. Vibrio ve Salmonella dışkı florası üyesi değildir.",
+"i": 1,
+"l": "m-ecoli"
+}
+],
+[
+"Serratia ile ilgili hangisi doğrudur?",
+[
+"Bu cinsin bazı üyeleri karakteristik prodigiosin içeren kırmızı pigment üretir.",
+"S. marcescens, insanlar dahil birçok hayvanın fırsatçı bir patojenidir.",
+"İnsanlarda intestinal florada bulunur.",
+"DNaz,lipaz,jelatinaz üretir.",
+"Enterobacteriaceae ailesinde bulunan,gram (-),basil,fakültatif anaerop"
+],
+2,
+{
+"y": "22-23",
+"e": "Serratia çevrede ve hastanede bulunur. Prodigiosin, DNaz, lipaz ve jelatinaz üretir, fırsatçı enfeksiyon yapar.",
+"n": "Soru \"hangisi doğrudur\" yazılmış ama A, B, D, E'nin hepsi doğru. Aslı \"yanlıştır\" olmalı: Serratia insan bağırsak florasının doğal üyesi değildir."
+}
+],
+[
+"Serratia marcescens ile ilgili hangisi yanlıştır?",
+[
+"GİS florasının doğal üyesidir.",
+"H₂S oluşturmaz ve laktozu geç fermente eder.",
+"Bazı üyeleri kırmızı pigment (prodigiosin) üretir.",
+"DNaz, lipaz ve jelatinaz üretir.",
+"Fırsatçı hastane enfeksiyonlarına neden olabilir."
+],
+0,
+{
+"y": "23-24",
+"e": "Serratia bağırsağın doğal üyesi değildir, çevre ve hastane kaynaklıdır. H₂S yapmaz, laktozu geç fermente eder, pigment ve enzim üretir; diğer şıklar doğrudur.",
+"k": "C, D, E"
+}
+],
+[
+"Aşağıdakilerden hangisi Klebsiella pneumoniae'nın patogenezinde en önemli rolü oynayan faktördür?",
+[
+"Kalın polisakkarit kapsül",
+"Endotoksin (LPS)",
+"Peritrik flagellalar",
+"Sporlu yapı",
+"Hemolizin üretimi"
+],
+0,
+{
+"y": "25-26",
+"e": "Kalın kapsül Klebsiella'yı fagositozdan korur, en önemli virülans faktörüdür. LPS bütün gram negatiflerde vardır. Klebsiella hareketsizdir, yani flagellası yoktur; spor yapmaz.",
+"l": "m-ecoli"
+}
+]
+],
+"les": "m-entero"
+},
+{
+"t": "Escherichia",
+"q": [
+[
+"Daha çok seyahat esnasında ya da egzotik mutfaklarla bulaşan, patogenezinde adezin ve enterotoksin gibi iki önemli virülans faktörü bulunan kontamine su ve gıda ile bulaşan hareketli, indol(+),gram(-) bakteri hangisidir?",
+[
+"Enteroinvaziv e.coli",
+"Enterotoksijenik e.coli",
+"Enterohemorajik e.coli",
+"Enteropatojenik e.coli",
+"Enteroagregatik e.coli"
+],
+1,
+{
+"y": "22-23",
+"e": "Turist ishalinin klasik etkeni ETEC'tir; tutunur ve ısıya dayanıklı ya da duyarlı toksin salgılar. EIEC mukozayı istila eder, EHEC Shiga toksin yapar. EPEC daha çok bebeklerde görülür."
+}
+],
+[
+"Dışkıda bulunan flora elemanı idrar yolu enfeksiyonu yapan indol pozitif sitrat negatif laktoz pozitif EMB’de metalik koloni veren bakteri?",
+[
+"Serratia",
+"E.coli",
+"Klebsiella",
+"Proteus",
+"Pseudomonas"
+],
+1,
+{
+"y": "23-24",
+"e": "İndol (+), sitrat (-), laktoz (+) ve EMB'de metalik parlaklık E. coli'yi gösterir. Klebsiella sitrat pozitiftir. Proteus ve Pseudomonas laktoz negatiftir.",
+"k": "E",
+"i": 1
+}
+],
+[
+"Dışkı florasında bulunabilen, kanlı besiyerinde mat, EMB’de metalik yansımalı koloniler yapan, İndol pozitif hareketli de olabilen enterik basil aşağıdakilerden hangisidir?",
+[
+"E.coli",
+"Proteus mirabilis",
+"Salmonella paratyphi",
+"Vibrio parahaemolyticus",
+"Serratia marcescens"
+],
+0,
+{
+"y": "23-24",
+"e": "EMB'de metalik yansıma ve indol pozitifliği E. coli'ye özgüdür. Proteus yayılır ve laktoz negatiftir, Salmonella laktoz negatiftir. Serratia metalik koloni yapmaz.",
+"i": 1
+}
+],
+[
+"Aşağıdakilerden hangisi invaziv ishal yapan Escherichia coli (EIEC) için doğrudur?",
+[
+"Shigella benzeri mekanizma ile kolon mukozasına invaze olur.",
+"Kolera toksinine benzer enterotoksin üretir.",
+"İnce bağırsakta villus atrofisine yol açar.",
+"Laktozu her zaman hızlı fermente eder.",
+"Isıya dayanıklı enterotoksin üretimi esastır."
+],
+0,
+{
+"y": "25-26",
+"e": "EIEC, Shigella gibi kalın bağırsak hücrelerine girer ve kanlı ishal yapar. Kolera benzeri ve ısıya dayanıklı toksin ETEC'e aittir. Villus hasarı EPEC'te olur. EIEC çoğunlukla laktozu geç fermente eder veya etmez."
+}
+]
+],
+"les": "m-ecoli"
+},
+{
+"t": "Enterik Bakterilerin Genel Özellikleri",
+"q": [
+[
+"Aşağıdaki bakterilerden hangisi laktoz (-) değildir?",
+[
+"Salmonella",
+"Klebsiella",
+"Proteus",
+"Shigella",
+"Yersinia"
+],
+1,
+{
+"y": "22-23",
+"e": "Klebsiella laktozu fermente eder. Salmonella, Proteus, Shigella ve Yersinia laktoz negatiftir (S. sonnei geç pozitif olabilir)."
+}
+],
+[
+"Laktozu fermente eden(laktoz +) bakteri hangisidir?",
+[
+"Salmonella",
+"Shigella",
+"Proteus",
+"Yersinia",
+"Enterobacter"
+],
+4,
+{
+"y": "23-24",
+"e": "Enterobacter laktozu fermente eder. Salmonella, Shigella, Proteus ve Yersinia laktoz negatiftir.",
+"i": 1
+}
+],
+[
+"Aşağıdaki ifadelerden hangisi Enterobacteriaceae ailesiyle ilgili olarak yanlıştır?",
+[
+"Gram negatif basillerdir.",
+"Fakültatif anaeropturlar.",
+"Genellikle oksidaz negatiftirler.",
+"Hepsi glukozu fermente eder ve gaz üretir.",
+"Genellikle nitratı nitrite indirgerler."
+],
+3,
+{
+"y": "24-25",
+"e": "şık: A, B, C, E) Hepsi glukozu fermente eder ama hepsi gaz yapmaz; Shigella ve S. typhi gaz oluşturmaz. Gram negatif, fakültatif anaerop, oksidaz negatif ve nitrat pozitif olmaları ortak özelliktir."
+}
+]
+],
+"les": "m-entero"
+},
+{
+"t": "Campylobacter, Helicobacter, Proteus, Citrobacter",
+"q": [
+[
+"H.pylori ile ilgili aşağıdakilerden hangisi yanlıştır?",
+[
+"Gram(-) spiral formlu bir basil olup kutupsal flajellası ile çok hareketlidir. Mikroskobik incelemede tipik türbüşan hareketi gözlenebilir.",
+"Kültür çalışmaları rutinde tanı için kullanılır.",
+"Gastrik ve duodenal ülserlerin çoğundan sorumludur.",
+"Gastrik adenokarsinom ve mide MALT lenfoması ile ilişkilendirilmiştir.",
+"Proton pompa inhibitörleri ile birlikte kombine antibiyotik kullanımı tedavi için önemlidir."
+],
+1,
+{
+"y": "22-23",
+"e": "Rutin tanıda üre nefes testi, dışkı antijeni ve biyopsiden üreaz testi tercih edilir. Hareketlilik, ülser, MALT lenfoma ve PPI ile antibiyotik tedavisi bilgileri doğrudur.",
+"n": "Kaynakta C işaretli ama C doğru bir bilgi. Yanlış olan B: kültür zor olduğu için rutin tanıda kullanılmaz."
+}
+],
+[
+"Akut gastroenterit tanısı almış 21 yaşındaki erkek hastanın dışkı mikroskobik incelemesinde lökosit ve eritrosit görülüyor. Dışkı kültürünün boyalı incelemesinde ise martı kanadı şeklinde gram(-) bakteri saptanıyor. Hastalık etkeni aşağıdakilerden hangisidir?",
+[
+"Vibrio Cholera",
+"Salmonella",
+"Plesiomanas",
+"Campylobacter jejuni",
+"Escherichia coli"
+],
+3,
+{
+"y": "22-23, 23-24",
+"e": "Martı kanadı görünümü Campylobacter jejuni için tipiktir, kanlı ishal yapar. Vibrio virgül şeklindedir ve kolerada kan ile lökosit beklenmez. Diğerleri düz basildir.",
+"k": "E"
+}
+],
+[
+"24 yaşındaki erkek hasta karın ağrısı ve ishal şikayeti acil servise başvuruyor. Tavuk döner tüketim öyküsü olan hastadan gaita mikroskopisi ve gaita kültürü çalışılıyor. Besiyerinde saptanan kolonilerin Gram Boyama incelemesinde martı kanadı şeklinde kıvrık gram negatif basiller saptanıyor. Bu tanısal süreçte, aşağıdakilerden hangisi beklenmez?",
+[
+"Dışkı mikroskopisinde lökosit ve eritrosit görülmesi",
+"Etkenin 42°C'de üreyebilmesi",
+"Kültürün mikroaerofilik ortamda yapılması",
+"Oksidaz testinin pozitif olması",
+"Gaita pH'sının üreaz üretimi nedeniyle alkali olması"
+],
+4,
+{
+"y": "24-25",
+"e": "Etken Campylobacter'dir ve üreazı negatiftir; alkali gaita bu yolla olmaz. Lökosit, 42°C'de üreme, mikroaerofilik ortam ve oksidaz pozitifliği beklenir.",
+"k": "A, B, C, D"
+}
+],
+[
+"Komplike olmayan idrar yolu enfeksiyonlarının sık saptanan etkenlerinden olan, üreyi parçalayarak idrarı alkali hale gelmesine ve üriner sistemde taş oluşumuna neden olabilen, kanlı agarda ise buğu tarzında yayılan koloniler oluşturan bakteri hangisidir?",
+[
+"Proteus mirabilis",
+"Escherichia coli",
+"Klebsiella pneumoniae",
+"Staphylococcus saprophyticus",
+"Enterococcus faecalis"
+],
+0,
+{
+"y": "24-25",
+"e": "Üreaz ile yayılan (swarming) koloni birlikteyse Proteus mirabilis'tir. E. coli üreaz negatiftir. Klebsiella ve S. saprophyticus üreaz yapar ama yayılmaz.",
+"k": "B, C, D, E",
+"l": "m-entero"
+}
+],
+[
+"Helicobacter pylori ile ilgili olarak hangisi yanlıştır?",
+[
+"H. pylori enfeksiyonunda önce IgM tipi antikorlar daha sonra da IgG ve IgA sınıfı antikorlar serumda saptanabilir. Tanı ve tedavinin takibinde kullanılır.",
+"Güçlü üreaz aktivitesi sayesinde mide asidinden korunur.",
+"Peptik ülser ve mide MALT lenfoması ile ilişkilidir.",
+"Üre nefes testi tanıda kullanılır.",
+"Dışkıda antijen testi tedavi takibinde kullanılabilir."
+],
+0,
+{
+"y": "24-25",
+"e": "şık: B, C, D, E) Antikorlar tedaviden sonra uzun süre kalır, takipte işe yaramaz. Takipte nefes testi veya dışkı antijeni kullanılır. Üreaz ve ülser bilgileri doğrudur."
+}
+],
+[
+"Üriner sisteme bağlanmayı kolaylaştıran fimbriyaları vardır. Üreyi parçalar. Ortamı alkali hale getirir. Taş oluşumu kronik üriner sistem enfeksiyonlarına neden olur. Yukarıda özellikleri verilen bakteri hangisidir?",
+[
+"Proteus spp.",
+"E. coli",
+"Salmonella spp.",
+"Shigella spp.",
+"Yersinia spp."
+],
+0,
+{
+"y": "25-26",
+"e": "Üreaz, alkali idrar ve taş Proteus'u gösterir. E. coli, Salmonella ve Shigella üreaz negatiftir. Yersinia üreaz yapabilir ama idrar yolu taşıyla bilinmez.",
+"l": "m-entero"
+}
+],
+[
+"Hangisinin tedavisinde antibiyotik önerilmez?",
+[
+"Gastrit",
+"Peptik Ülser",
+"Özofageal reflü",
+"Gastrit adenokarsinom",
+"Mide MALT lenfoması"
+],
+2,
+{
+"y": "25-26",
+"e": "Reflü mide asidinin kaçmasıyla olur, tedavisi asit azaltıcıdır; H. pylori'ye bağlı değildir. Gastrit, ülser, mide kanseri ve MALT lenfomada H. pylori saptanırsa antibiyotikle temizlenir."
+}
+],
+[
+"Kanlı ishal şikayeti ile acile başvuran 21 yaşında erkek tıp fakültesi öğrencisinin dışkı örneğinin mikroskobik incelemesinde bol lökosit ve eritrosit saptanıyor. Örnekten yapılan Gram boyalı preparatta martı kanadı şeklinde kıvrık Gram negatif basiller saptanıyor. Etken ve uygun tedavi hangi seçenekte doğru verilmiştir?",
+[
+"Enteropatojenik E. coli – siprofloksasin",
+"Campylobacter jejuni – eritromisin",
+"Salmonella enterica – moksifloksasin",
+"Shigella dysenteriae – penisilin",
+"Vibrio cholerae – doksisiklin"
+],
+1,
+{
+"y": "25-26",
+"e": "Martı kanadı Campylobacter'i gösterir; tedavi gerekirse makrolid (eritromisin, azitromisin) verilir. Diğer bakteriler bu şekilde görünmez."
+}
+]
+],
+"les": "m-campy"
+},
+{
+"t": "Gram (-) Koklar Neisseria Moraxella Türleri",
+"q": [
+[
+"Neisseria meningitidis hakkında yanlış olanı işaretleyiniz",
+[
+"Maltoza etki etmemesi n. gonorrhoeae'dan farklı yönüdür",
+"Polisakkarit kapsül antijenlerine göre 13e ayrılır. Meningokok hastalığı en sık serogrup A, B, C, X, Y, ve W135",
+"Tüm yaş grupları göz önüne alındığında 2. En sık menenjit etkenidir",
+"Toplumda %5, kalabalık ortamlarda %35 semptomatik taşıyıcılık gösterir",
+"Ekimler bekletilmeden kanlı/ çikolatalı agara yapılır"
+],
+0,
+{
+"y": "22-23",
+"e": "N. meningitidis hem glikoza hem maltoza etki eder, N. gonorrhoeae yalnız glikoza. A bu yüzden yanlıştır. 13 serogrup, en sık 2. etken ve bekletmeden ekim bilgileri doğru kabul edilir.",
+"n": "N. meningitidis maltoza etki eder. Ayrıca D'deki \"semptomatik\", \"asemptomatik\" olmalı."
+}
+],
+[
+"Neisseria meningitidis ile ilgili hangisi yanlıştır?",
+[
+"Maltoza etki etmesi ile N. gonorrhoeae'den ayrılır.",
+"Polisakkarit kapsül antijenlerine göre 13 e ayrılır. Meningokok hastalığı yapanlar en sık serogrup A,B,C,X,Y ve W135 tir.",
+"Toplumda %5, kalabalık ortamlarda %35 semptomatik taşıyıcılık gösterir.",
+"Tüm yaş grupları göz önüne alındığında en sık menenjit etkenidir.",
+"Ekimler bekletilmeden kanlı/ çikolatalı agara yapılır."
+],
+3,
+{
+"y": "23-24",
+"e": "Tüm yaşlar birlikte bakılınca en sık menenjit etkeni S. pneumoniae'dir. Maltoz ayrımı, serogruplar ve hızlı ekim bilgileri doğrudur.",
+"n": "Tüm yaşlarda en sık etken pnömokoktur, meningokok 2. sıradadır. Ayrıca C'deki \"semptomatik\", \"asemptomatik\" olmalı.",
+"i": 1
+}
+],
+[
+"Neisseria meningitidis hakkında yanlış olan tanımlamayı işaretleyiniz.",
+[
+"Gram negatif diplokoktur.",
+"Glikoz ve maltoza etki eder.",
+"Nazofarenkste taşınabilir.",
+"Polisakkarit kapsülü önemli bir virülans faktörüdür.",
+"Ağır meningokoksemi olgularında görülen hemorajik purpuralar meningokok içermez."
+],
+4,
+{
+"y": "24-25",
+"e": "Purpurik lezyonlarda bakteri bulunur, buradan boyama ve kültür yapılabilir. Gram negatif diplokok, glikoz-maltoz, nazofarenks taşıyıcılığı ve kapsül bilgileri doğrudur.",
+"k": "A, B, C, D"
+}
+],
+[
+"Neisseria meningitidis hakkında yanlış olan tanımlamayı işaretleyiniz.",
+[
+"Katalaz ve oksidaz pozitif iken maltoza etki etmemesi N. gonorrhoeae'dan farklı yönüdür.",
+"Nazofarenkste kolonize olabilir.",
+"İnsandan insana damlacık yoluyla bulaşır.",
+"Polisakkarit kapsül en önemli virülans faktörüdür.",
+"Waterhouse-Friderichsen sendromu yapabilir."
+],
+0,
+{
+"y": "25-26",
+"e": "Meningokok maltoza etki eder, gonokoktan farkı budur; A tersini söyler. Nazofarenks, damlacıkla bulaş, kapsül ve Waterhouse-Friderichsen bilgileri doğrudur."
+}
+]
+]
+},
+{
+"t": "Salmonella ve Shigella",
+"q": [
+[
+"Tifo (salmonella) taşıyıcılığının en iyi göstergesi aşağıdakilerden hangisidir?",
+[
+"Anti-O antikoru",
+"Anti-H antikoru",
+"Fimbria antikoru",
+"Anti-Vi antikoru",
+"Anti-O antikoru ve Anti-H antikoru"
+],
+3,
+{
+"y": "22-23, 23-24",
+"e": "Vi kapsül antijenine karşı antikor kronik taşıyıcılığı gösterir. Anti-O yeni enfeksiyonda yükselir. Anti-H geçirilmiş hastalık veya aşıdan sonra da kalır."
+}
+],
+[
+"%50 efektif dozu 100 bakteri olduğu için diğerlerine daha kolay bulaşarak kalın bağırsak enfeksiyonlarına neden olan bakteri türü hangisidir?",
+[
+"Shigella dysenteriae",
+"Salmonella typhi",
+"Vibrio cholerae",
+"S. aureus",
+"Enterotoksijenik E. Coli"
+],
+0,
+{
+"y": "22-23",
+"e": "Shigella mide asidine dayanıklıdır, 10-100 bakteri bile hastalık yapar. Salmonella, V. cholerae ve ETEC için çok daha fazla bakteri gerekir. S. aureus besin zehirlenmesini toksinle yapar."
+}
+],
+[
+"Shigella için hangisi yanlıştır?",
+[
+"Tsi besiyerinde tamamen (dip ve yatık kısımlarında) sarı renk verir.",
+"İnvazif bir bakteri olmasına rağmen lamina propriayı geçemez",
+"Shiga toksin ve LPS, glomerüler endotel hücrelerine sinerjistik sitotoksik etki yapar. Bunun sonucu sigelloz komplikasyonu olarak HÜS gelişebilir.",
+"Fekal oral yolla bulaşır. Ancak insandan insana yayılma çok önemli özelliğidir.",
+"Gelişmiş ülkelerde sonnei, gelişmekte olan ülkelerde flexneri ve dysenteriae izole edilir."
+],
+0,
+{
+"y": "23-24",
+"e": "Shigella yalnız glukozu kullanır: dip sarı, yatık kısım kırmızı olur. Tamamen sarı görünüm laktoz fermente edenlerde olur. Diğer şıklar doğrudur."
+}
+],
+[
+"Shigella cinsi bakterilerle ilgi olarak yanlış olan seçeneği işaretleyiniz.",
+[
+"Hareketsiz bakterilerdir.",
+"TSİ besiyerinde; dip kısımda siyah, yatık kısımda sarı renk oluştururlar.",
+"Az sayıda bakteri ile enfeksiyon oluşturabilirler.",
+"Fekal-oral yolla bulaşırlar.",
+"Shiga toksin üreten kökenler HÜS'e neden olabilir."
+],
+1,
+{
+"y": "24-25",
+"e": "Shigella'da dip sarı, yatık kısım kırmızıdır ve H₂S yapmadığı için siyahlık olmaz. Hareketsizlik, düşük enfeksiyon dozu, fekal-oral bulaş ve HÜS bilgileri doğrudur.",
+"k": "A, C, D, E"
+}
+],
+[
+"Shigella cinsi bakterilerle ilgili olarak yanlış olan seçeneği işaretleyiniz.",
+[
+"S. sonnei dışındaki türler laktoz pozitiftir.",
+"TSİ besiyerinde dip kısımda sarı ve yatık kısımda kırmızı/pembe renk oluştururlar.",
+"Fekal-oral yolla bulaşır. Ancak insandan insana ve sineklerle yayılma da önemli bir özelliğidir.",
+"Shiga toksin ve LPS, glomerular endotel hücrelerine sinerjistik sitotoksik etki yapar. Bunun sonucu Şigellaz komplikasyonu olarak HÜS gelişebilir.",
+"Gelişmiş ülkelerde S. Sonnei, gelişmekte olan ülkelerde ise S. flexneri ve S. Dysenteriae izole edilir."
+],
+0,
+{
+"y": "25-26",
+"e": "Shigella türleri laktoz negatiftir, S. sonnei geç fermente eder; A tersini söyler. TSİ görünümü, bulaş, HÜS ve tür dağılımı doğrudur."
+}
+],
+[
+"Salmonella typhi ve Citrobacter freundii'de bulunan ortak/identik hücre duvarı yapısı aşağıdakilerden hangisidir?",
+[
+"O antijeni",
+"H antijeni",
+"Fimbria antijeni",
+"Vi antijeni",
+"Lipid A"
+],
+3,
+{
+"y": "25-26",
+"e": "Vi antijeni bir kapsül antijenidir; S. typhi, S. paratyphi C ve bazı C. freundii kökenlerinde ortaktır. O ve H antijenleri türe göre değişir. Lipid A bütün gram negatiflerde bulunur."
+}
+]
+]
+},
+{
+"t": "Vibrio, Aeromonas, Plesiomonas",
+"q": [
+[
+"Vibrio cinsi bakterilerle ilgili olarak aşağıda verilen bilgilerden yanlış olanı işaretleyiniz.",
+[
+"Hareketsiz ve virgül şeklinde kıvrık bakterilerdir.",
+"Vibrio vulnificus, kontamine deniz suyu ile temas sonrası yara enfeksiyonu ve bakteriyemi tablosuna neden olur.",
+"Vibrio cholerae, halofilik (üreme için tuz gerekli), %6 NaCl’ye ve alkali ortama duyarlıdır (dayanıklı değildir).",
+"Vibrio cholerae, fekal-oral yolla bulaşır ve ince bağırsağın enfeksiyonuna sebep olur. Kana karışmaz, intestinal sistemde kalır.",
+"Vibrio parahaemolyticus, TCBS (thiosulfate citrate bile sucrose agar) besiyerinde yeşil renkli koloniler oluşturur."
+],
+0,
+{
+"y": "23-24",
+"e": "Vibriolar tek kutuplu flagella ile çok hareketlidir. V. vulnificus, V. parahaemolyticus ve ince bağırsak tutulumu bilgileri doğrudur.",
+"n": "A kesin yanlış (Vibriolar hareketlidir). Ama C de hatalı: V. cholerae alkali ortama dayanıklıdır."
+}
+],
+[
+"Vibrio cinsi bakterilerle ilgi olarak aşağıda verilen bilgilerden yanlış olanı işaretleyiniz?",
+[
+"V.cholerae, halofobik (üreme için tuz gereksiz), %6 NaCl’ye ve alkali ortama dirençlidir.",
+"Hareketsiz, virgül şeklinde kıvrık bakterilerdir.",
+"V.cholerae, fekal-oral yolla bulaşır ve ince barsağın enfeksiyonuna sebep olur. Kana karışmaz, intestinal sistemde kalır.",
+"V.parahaemolyticus TCBS (thiosulfate citrate bile sucrose agar) besiyerinde yeşil renkli koloniler oluşturur.",
+"Vibrio vulnificus, kontamine deniz suyu ile temas sonrası yara enfeksiyonu ve bakteriyemi tablosuna neden olur."
+],
+1,
+{
+"y": "23-24",
+"e": "Vibriolar hareketli ve virgül şeklindedir. C, D ve E doğrudur: V. cholerae ince bağırsakta kalır, V. parahaemolyticus TCBS'de yeşil koloni yapar.",
+"n": "B kesin yanlış: Vibriolar hareketlidir. A da sınavda hatalı sayılmış (25-26 sorusunda \"halofilik\" doğru kabul ediliyor). Yani iki yanlış şık var."
+}
+],
+[
+"Vibrio cinsi bakterilerle ilgi olarak aşağıda verilen bilgilerden yanlış olanı işaretleyiniz.",
+[
+"Hareketli, virgül şeklinde kıvrık basillerdir.",
+"V.cholerae, TCBS besiyerinde sarı koloniler oluşturur.",
+"V.cholerae, fekal-oral yolla bulaşır ve kalın barsağın enfeksiyonuna sebep olur.",
+"V.parahaemolyticus, TCBS besiyerinde yeşil koloniler oluşturur.",
+"V.vulnificus, deniz suyu ile temas eden yaralarda enfeksiyon yapabilir."
+],
+2,
+{
+"y": "24-25",
+"e": "V. cholerae kalın değil ince bağırsağı tutar. Hareketlilik, TCBS'de sarı (cholerae) ve yeşil (parahaemolyticus) koloni, yara enfeksiyonu bilgileri doğrudur.",
+"k": "A, B, D, E"
+}
+],
+[
+"Vibrio cinsi bakteriler ile ilgili olarak aşağıda verilen bilgilerden hangisi yanlıştır?",
+[
+"Vibrio parahaemolyticus: TCBS (thiosulfate citrate bile sucrose agar) besiyerinde yeşil renkli koloniler oluşturur.",
+"Hareketli ve virgül şeklinde kıvrık basillerdir.",
+"Vibrio cholerae: fekal-oral yolla bulaşır, kalın bağırsağın enfeksiyonuna sebep olarak sistemik bir enfeksiyon tablosuna neden olur.",
+"Vibrio cholerae halofilik (üremek için tuz gerekli), %6 NaCl’ye ve alkali ortama dayanıklıdır.",
+"Vibrio vulnificus: kontamine deniz suyu ile temas sonrası yara enfeksiyonu ve bakteriyemi tablosuna neden olur."
+],
+2,
+{
+"y": "25-26",
+"e": "Kolera ince bağırsakta toksinle olur, bakteri kana geçmez; sistemik enfeksiyon yapmaz. Diğer şıklar doğru kabul edilir."
+}
+]
+]
+},
+{
+"t": "Bakteriyolojik Tanı Yöntemleri",
+"q": [
+[
+"Aşağıdakilerden hangisi Özgül besi yeridir?",
+[
+"MacConkey",
+"Kanlı agar",
+"SS agar",
+"Müller Hinton",
+"Löwenstein Jensen"
+],
+4,
+{
+"y": "22-23",
+"e": "Löwenstein-Jensen mikobakteriler için özgüldür. Kanlı agar genel, MacConkey ve SS agar seçici ve ayırt edicidir. Müller Hinton antibiyotik duyarlılığında kullanılır."
+}
+],
+[
+"Aşağıdakilerden hangisi kültürde üremiş mikroorganizma üzerine uygulandığında hızlı sonuç veren uygulama ve değerlendirme kolaylığından dolayı identifikasyon şemalarında anahtar rol oynamaz?",
+[
+"Katalaz",
+"Oksidaz",
+"İndol",
+"PYR",
+"Optokin"
+],
+4,
+{
+"y": "22-23",
+"e": "Optokin diski için yeni ekim ve bir gece bekleme gerekir. Katalaz, oksidaz, spot indol ve PYR dakikalar içinde sonuç verir."
+}
+],
+[
+"Artmış CO₂ konsantrasyonlu ortamda üreme gösteren bakterilere ne ad verilir? (örn. Neisseria spp., Haemophilus spp.)",
+[
+"Aerotoleran",
+"Kapnofil",
+"Zorunlu anaerop",
+"Halofil",
+"Psikrofil"
+],
+1,
+{
+"y": "23-24",
+"e": "CO₂ artınca iyi üreyenler kapnofildir. Aerotoleran oksijeni kullanmadan dayanır, halofil tuz, psikrofil soğuk sever. Zorunlu anaerop oksijende ölür.",
+"k": "A, B, C, D, E"
+}
+],
+[
+"Aşağıdakilerden hangisi bekletilmemesi gereken hassas örneklerden biri değildir?",
+[
+"Doku biyopsi örnekleri",
+"BOS (Beyin Omurilik Sıvısı) örnekleri",
+"Steril vücut sıvısı örnekleri",
+"Orta akım idrar örnekleri",
+"Kemik iliği örnekleri"
+],
+3,
+{
+"y": "25-26",
+"e": "İdrar hemen ekilemezse buzdolabında 24 saate kadar saklanabilir. BOS, biyopsi, kemik iliği ve steril sıvılar yeniden alınması zor ve hassas örneklerdir, hemen işlenir."
+}
+],
+[
+"Direkt mikroskopik muayene için kalite değerlendirmesi (Bartlett kriterleri) yapılması kesinlikle gereken temel örnek aşağıdakilerden hangisidir?",
+[
+"Boğaz sürüntü örneği",
+"Gaita",
+"Nazofaringeal örnek",
+"Kan kültürü",
+"Balgam"
+],
+4,
+{
+"y": "25-26",
+"e": "Balgam tükürükle karışabilir; Bartlett ile epitel ve lökosit sayılıp uygunluğu anlaşılır. Diğer örneklerde bu skorlama yapılmaz."
+}
+],
+[
+"Aşağıdakilerden hangisi direkt mikroskopi (EZN/ARB boyama) ile tanı / ön tanı konulabilen enfeksiyon etkenlerinden biridir?",
+[
+"Ureaplasma urealyticum",
+"Rickettsia rickettsii",
+"Mycoplasma pneumoniae",
+"Chlamydia pneumoniae",
+"Mycobacterium tuberculosis"
+],
+4,
+{
+"y": "25-26",
+"e": "EZN aside dirençli bakterileri, yani tüberküloz basilini gösterir. Ureaplasma ve Mycoplasma'nın hücre duvarı yoktur. Rickettsia ve Chlamydia hücre içidir, bu boyayla tanınmaz."
+}
+]
+],
+"les": "m-tani"
+},
+{
+"t": "Brucella",
+"q": [
+[
+"Brucella canis ile ilgili verilen bilgilerden hangisi yanlıştır?",
+[
+"2 merkaptoetanol testinde IgM cinsi antikorlar parçalanarak sadece IgG cinsi antikorlar saptanabilir.",
+"Rivanol testinde IgG cinsi antikorlar parçalanarak sadece IgG cinsi antikorlar saptanabilir.",
+"Rose Bengal testi tarama/aglütinasyon testidir.",
+"Wright testi IgG cinsi antikorlar parçalanarak sadece IgM cinsi antikorlar saptanabilir.",
+"İndirekt coombs testi blokan IgG antikorlarının saptanması için kullanılır."
+],
+3,
+{
+"y": "25-26",
+"e": "Wright testi IgG'yi parçalamaz, toplam aglütinasyonu (IgM ve IgG) ölçer. 2-merkaptoetanol IgM'yi yok eder. Rose Bengal tarama, Coombs blokan antikor içindir.",
+"n": "B şıkkında yazım hatası var: Rivanol'de IgM uzaklaşır, IgG kalır."
+}
+]
+]
+},
+{
+"t": "Bordetella",
+"q": [
+[
+"Aşağıdakilerden hangisinin Bordetella pertusis enfeksiyonunun patogenezinde rolü yoktur?",
+[
+"IgA proteaz",
+"Filamentöz hemaglütinin",
+"Pertussis toksini",
+"Adenilat siklaz toksini",
+"Trakeal sitotoksin"
+],
+0,
+{
+"y": "24-25",
+"e": "IgA proteaz B. pertussis'in faktörü değildir; Neisseria, H. influenzae ve pnömokokta bulunur. Hemaglütinin tutunmayı, pertussis, adenilat siklaz ve trakeal toksinler hasarı sağlar.",
+"k": "B, C, D, E"
+}
+],
+[
+"Aşağıdaki bakteri-tanı yöntemi eşleştirmelerinden hangisi yanlıştır?",
+[
+"Brucella-Wright testi",
+"Legionella pneumophila-idrarda antijen testi",
+"Treponema pallidum-RPR",
+"Bordetella pertusis-coombs testi",
+"Helicobacter pylori-üre nefes testi"
+],
+3,
+{
+"y": "24-25",
+"e": "E) Boğmacada kültür ve PCR kullanılır; Coombs Brucella'da blokan antikorları arar. Wright-Brucella, idrar antijeni-Legionella, RPR-sifiliz ve nefes testi-H. pylori eşleşmeleri doğrudur."
+}
+]
+]
+},
+{
+"t": "Haemophilus",
+"q": [
+[
+"30 yaşında erkek hasta genital bölgesinde ağrılı ülsere lezyon ile başvuruyor. Lezyondan yapılan gram boyamada gram negatif basil görülüyor. Çikolata agarda üreyebilen, üreyebilmesi için sadece hemin'e ihtiyaç duyan bakteri aşağıdakilerden hangisidir?",
+[
+"Neisseria gonorrhoeae",
+"Haemophilus ducrei",
+"Haemophilus influenzae",
+"Treponema pallidum",
+"Klebsiella granulomatis"
+],
+1,
+{
+"y": "24-25",
+"e": "H. ducrei ağrılı yumuşak şankr yapar ve yalnız X faktörü (hemin) ister. H. influenzae hem X hem V ister. Sifilizde ülser ağrısızdır. Gonokok kok şeklindedir.",
+"k": "A, C, D, E"
+}
+]
+]
+},
+{
+"t": "Legionella",
+"q": [
+[
+"BCYE agar aşağıdaki bakterilerin hangisi veya hangilerinin izolasyonunda kullanılır?",
+[
+"Francisella tularensis, Legionella Pneumophila",
+"Salmonella typhi, Shigella sonnei",
+"Vibrio cholerae, Vibrio parahaemolyticus",
+"Escherichia coli, Proteus mirabilis",
+"Clostridium tetani, Clostridium botulinum"
+],
+0,
+{
+"y": "23-24",
+"e": "BCYE kömür, maya, demir ve sistein içerir; Legionella ve Francisella sistein istediği için burada ürer. Diğerleri sıradan veya kendi özel besiyerlerinde ürer.",
+"k": "B, C, D, E"
+}
+],
+[
+"Üşüme, titreme, yüksek ateş ve öksürük şikayetleriyle başvuran 60 yaşındaki erkek hastanın öyküsünden; diyabet hastası olduğu ve birkaç hafta önce termal bir havuzu kullandığı öğreniliyor. Fizik muayenesinde bilateral akciğer bazallerinde raller saptanıyor. Hastanın idrarından yapılan idrarda antijen testi pozitif saptanıyor. Bu hasta için en olası etken aşağıdakilerden hangisidir?",
+[
+"Bordetella pertussis",
+"Haemophilus influenzae",
+"Legionella pneumophila",
+"Francisella tularensis",
+"Bartonella bacilliformis"
+],
+2,
+{
+"y": "25-26",
+"e": "Termal havuz, yaşlı ve diyabetli hasta ile idrar antijeni pozitifliği Legionella'yı gösterir. Boğmaca öksürük nöbetiyle gider. Francisella hayvan temasıyla, Bartonella kum sineğiyle bulaşır."
+}
+]
+]
+},
+{
+"t": "HACEK Grubu",
+"q": [
+[
+"İnfektif endokardit etkeni olan, koyun kanlı ve çikolatamsı agarda iyi üreyen, çamaşır suyu kokusuna benzer koku veren ve agarı çukurlaştıran bakteri hangisidir?",
+[
+"Haemophilus",
+"Aggregatibacter",
+"Eikanella",
+"Kingella",
+"Cardiobacter"
+],
+2,
+{
+"y": "23-24",
+"e": "Eikenella agarı çukurlaştırır ve çamaşır suyu gibi kokar. Diğer HACEK üyelerinde bu iki özellik birlikte bulunmaz; Kingella beta hemolizle tanınır."
+}
+],
+[
+"HACEK bakterileri ile ilgili aşağıda verilen bilgilerden hangisi yanlıştır?",
+[
+"Yavaş üreyen Gram negatif bakterilerdir.",
+"İnfektif endokardit etkeni olabilirler.",
+"İnsan ısırıklarında ilk akla gelmesi gereken HACEK üyesi bakteri Kingella kingae’dır.",
+"Ağız ve üst solunum yolu florasında bulunurlar.",
+"Üremeleri CO₂'li ortamda artar."
+],
+2,
+{
+"y": "24-25",
+"e": "İnsan ısırığında akla gelen HACEK üyesi Eikenella corrodens'tir. Yavaş üreme, endokardit, ağız florası ve CO₂ gereksinimi doğrudur.",
+"k": "A, B, D, E"
+}
+],
+[
+"HACEK grubu bakterilerin ortak özellikleri ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+[
+"Gram-pozitif olup hızlı üreyen aerob mikroorganizmalardır.",
+"Normal cilt florasının baskın üyeleridir.",
+"Oral ve üst solunum yolu florasında yer alan, yavaş üreyen Gram-negatif basillerdir ve infektif endokardit etkeni olabilirler.",
+"Rutin kan kültürlerinde 24 saat içinde üreyerek kolaylıkla tanımlanırlar.",
+"HACEK grubu bakteriler yalnızca hastane enfeksiyonu yaparlar."
+],
+2,
+{
+"y": "25-26",
+"e": "HACEK üyeleri ağız florasında yaşayan, yavaş üreyen gram negatif basillerdir. Gram pozitif değildir, cilt florası değildir, 24 saatte üremez ve toplumda da hastalık yapar."
+}
+]
+]
+},
+{
+"t": "Yersinia, Francisella, Pasteurella",
+"q": [
+[
+"40 yaşında erkek hasta akut ateş, halsizlik, gözünde ağrı akıntı, sağ ön kolda oluşan yara nedeniyle acil servise başvuruyor. Tavşan çiftliğinde çalışan hastanın kolundaki lezyon hayvan ısırığından sonra oluştuğu öğreniliyor. Fizik muayenede ateşi boynunda çok sayıda 1- 2cmlik hassas cervikal lenf düğümleri saptanıyor..?",
+[
+"Francisella tularensis",
+"Brucella melitensis",
+"Bartonella henselae",
+"Pasteurella multocida",
+"Yersinia pestis"
+],
+0,
+{
+"y": "23-24",
+"e": "D, E) Tavşan teması, ısırık yerinde yara, göz tutulumu ve şiş lenf düğümleri tularemiyi gösterir. Bartonella kedi, Pasteurella kedi-köpek ısırığıyla, Brucella çiğ sütle, Yersinia pestis pireyle bulaşır.",
+"i": 1
+}
+],
+[
+"Aşağıdaki tularemi formlarından hangisinde lenfadenopati saptanma ihtimali diğerlerinden daha azdır?",
+[
+"Ülseroglandüler tularemi",
+"Glandüler tularemi",
+"Oküloglandüler tularemi",
+"Orofaringeal tularemi",
+"Tifoidal tularemi"
+],
+4,
+{
+"y": "24-25",
+"e": "Tifoidal form ateş ve genel belirtilerle gider, lenf düğümü genelde büyümez. Diğer formlarda giriş yerine yakın lenf düğümleri şişer.",
+"k": "A, B, C, D"
+}
+],
+[
+"Aşağıdaki bulaş yolu – tularemi klinik formu eşleştirmelerinden hangisi tipik olarak beklenmez?",
+[
+"Kene ısırığı – Ülseroglandüler tularemi",
+"Enfekte su içilmesi – Orofaringeal tularemi",
+"Aerosol inhalasyonu – Pnömonik tularemi",
+"Konjonktiva teması – Oküloglandüler tularemi",
+"Oral yoldan kontamine et tüketilmesi – Tifoidal tularemi"
+],
+4,
+{
+"y": "25-26",
+"e": "Ağızdan bulaşta beklenen form orofaringeal tularemidir. Kene-ülseroglandüler, su-orofaringeal, solunum-pnömonik, göz-oküloglandüler eşleşmeleri tipiktir."
+}
+]
+]
+},
+{
+"t": "Pseudomonas ve Diğer Non-Fermentif Bakteriler",
+"q": [
+[
+"Aşağıdakilerden hangisi P.aeruginosa'nın patojenik faktörü ile ilgili yanlıştır?",
+[
+"Ekzotoksin A, ef-2'yi inaktive eder ve protein sentezini durdurur. Doku hasarına neden olur.",
+"Alginat polisakkariti biyofilm oluşturur ve fagozitozdan korur.",
+"Endotoksin aktivitesi sepsis ile ilişkilidir.",
+"Dissemine P.aeruginosa enfeksiyonda serin proteaz, çinko metalloproteaz ve elastaz rol alır.",
+"Üreaz enzimi ile ortamı metabolik aktivite için uygun yapar."
+],
+4,
+{
+"y": "23-24",
+"e": "P. aeruginosa'nın virülansında üreaz rol almaz; üreaz Proteus ve H. pylori için önemlidir. Ekzotoksin A, aljinat, endotoksin ve proteazlar doğrudur.",
+"i": 1
+}
+],
+[
+"Yoğun bakımda mekanik ventilatöre bağlı kistik fibrozisli hastaların pnömoni olmasinda en az etken olan bakteri?",
+[
+"Pseudomonas aeruginosa",
+"Stenotrophomonas maltophilia",
+"Acinetobacter baumannii complex",
+"Burkholderia cepacia complex",
+"Serratia marcescens"
+],
+4,
+{
+"y": "23-24",
+"e": "Kistik fibroziste en sık P. aeruginosa, B. cepacia ve S. maltophilia görülür, ventilatörde Acinetobacter de sıktır. Serratia bunlara göre en az beklenendir.",
+"i": 1
+}
+],
+[
+"72 yaşında akciğer kanseri tanısı ile opere olan ve sonrasında kemoterapi alan hasta, ani gelişen solunum yetmezliği nedeniyle yoğun bakıma alınarak entübe ediliyor. Mekanik ventilatör ile solunum desteğinin 8. gününde ateşi gelişen ve genel durumu kötüleşen hastada nasokomiyal pnömoni düşünülüyor. Aşağıda verilen bakterilerden, etken olarak izole edilme olasılığı en az olan hangisidir?",
+[
+"Pseudomonas aeruginosa",
+"Acinetobacter baumannii",
+"Klebsiella pneumoniae",
+"Burkholderia mallei",
+"Stenotrophomonas maltophilia"
+],
+3,
+{
+"y": "24-25",
+"e": "B. mallei atların ruam hastalığı etkenidir, insanda çok nadirdir. Pseudomonas, Acinetobacter, Klebsiella ve Stenotrophomonas ventilatör pnömonisinde sık görülür.",
+"k": "A, B, C, E"
+}
+],
+[
+"Aşağıdakilerden hangisi Pseudomonas türlerinde görülen bir virülans faktörü değildir?",
+[
+"Ekzotoksin A",
+"Piyosiyanin",
+"Aljinat kapsül",
+"Prodigiosin sentezi",
+"Elastaz"
+],
+3,
+{
+"y": "25-26",
+"e": "Prodigiosin Serratia'nın kırmızı pigmentidir. Pseudomonas'ta piyosiyanin, ekzotoksin A, aljinat ve elastaz bulunur."
+}
+]
+]
+},
+{
+"t": "Anaeroplar Genel Özellikleri ve Sınıflandırma",
+"q": [
+[
+"Aşağıdakilerden hangisi Gr(+) sporsuz basil değildir?",
+[
+"Actinomyces",
+"Clostridium",
+"Lactobacillus",
+"Bifidobacterium",
+"Mobiluncus"
+],
+1,
+{
+"y": "23-24",
+"e": "Clostridium spor yapar. Actinomyces, Lactobacillus, Bifidobacterium ve Mobiluncus sporsuzdur.",
+"i": 1
+}
+],
+[
+"Aşağıdakilerden hangisi gram pozitif anaerop bakterilerin toksinleri arasında sayılmaz?",
+[
+"Tetanospazmin",
+"Botulinum toksini",
+"Alfa toksin (lesitinaz)",
+"C. difficile toksin A",
+"Endotoksin"
+],
+4,
+{
+"y": "24-25",
+"e": "Endotoksin (LPS) gram negatif bakteri duvarındadır. Tetanospazmin, botulinum, alfa toksin ve C. difficile toksin A gram pozitif anaeropların ekzotoksinleridir.",
+"k": "A, B, C, D"
+}
+]
+]
+},
+{
+"t": "Gram Negatif İdentifikasyon Testleri",
+"q": [
+[
+"Klebsiella spp ile e.coli ayrımında kullanılacak test hangisidir?",
+[
+"Katalaz",
+"Oksidaz",
+"Laktoz",
+"Hareket",
+"Glikoz"
+],
+3,
+{
+"y": "22-23",
+"e": "E. coli hareketli, Klebsiella hareketsizdir. İkisi de laktoz ve glikozu fermente eder, katalaz pozitif ve oksidaz negatiftir; bu testler ayırmaz.",
+"l": "m-ecoli"
+}
+],
+[
+"Aerobik karbonhidrat metabolizması sonucu ortaya çıkan hidrojen peroksiti parçalayan enzim aşağıdakilerden hangisidir?",
+[
+"Koagülaz",
+"İndol",
+"Katalaz",
+"Üreaz",
+"Lesitinaz"
+],
+2,
+{
+"y": "23-24",
+"e": "Katalaz hidrojen peroksiti su ve oksijene ayırır. Koagülaz plazmayı pıhtılaştırır, üreaz üreyi parçalar. İndol bir enzim değil, triptofandan oluşan üründür. Lesitinaz fosfolipidi parçalar.",
+"k": "E"
+}
+],
+[
+"Glikoz fermentasyonu ile oluşan asit son ürünlerin asetoin ya da 2,3-butanediol'e dönüştürülmesini araştırmak için kullanılan konvansiyonel tanı testi aşağıdakilerden hangisidir?",
+[
+"Voges-Proskauer",
+"Methyl Red",
+"Citrate",
+"TSI",
+"LIA"
+],
+0,
+{
+"y": "23-24, 25-26",
+"e": "Voges-Proskauer asetoini saptar. Metil kırmızısı karışık asit üretimine, sitrat tek karbon kaynağı kullanımına bakar. TSI şeker ve H₂S'yi, LIA lizin kullanımını gösterir."
+}
+],
+[
+"Enterobacteriaceae ailesine ait bakterilerin tanımlanmasında kullanılan IMViC testleri, aşağıdaki özelliklerden hangisini içermez?",
+[
+"İndol testi",
+"Ureaz testi",
+"Metil kırmızısı testi",
+"Voges-Proskauer testi",
+"Sitrat testi"
+],
+1,
+{
+"y": "24-25",
+"e": "IMViC: İndol, Metil kırmızısı, Voges-Proskauer ve Citrate (sitrat). Üreaz bu dörtlüde yoktur.",
+"k": "A, C, D, E"
+}
+],
+[
+"Aşağıdaki tanı yöntemlerinden hangisi, Enterobacteriaceae üyelerinin laktoz fermantasyonu yapma yeteneğini değerlendirirken aynı zamanda gram-negatif bakterilere karşı seçici özellik gösterir?",
+[
+"Kanlı agar",
+"Çikolata agar",
+"EMB Agar",
+"Müller Hinton agar",
+"Löwenstein-Jensen besiyeri"
+],
+2,
+{
+"y": "24-25",
+"e": "EMB'deki boyalar gram pozitifleri baskılar ve laktoz fermente edenleri renkli gösterir. Kanlı ve çikolata agar seçici değildir. Müller Hinton duyarlılık, Löwenstein-Jensen tüberküloz içindir.",
+"k": "A, B, D, E"
+}
+],
+[
+"Bakterilerin sitokrom c oksidaz enzimi üretip üretmediğini araştırmak için gerçekleştirilen konvansiyonel ön tanı yöntemi aşağıdakilerden hangisidir?",
+[
+"Oksidaz",
+"Üreaz",
+"Katalaz",
+"Nitrat Redüktaz",
+"Metil red"
+],
+0,
+{
+"y": "25-26",
+"e": "Oksidaz testi sitokrom c oksidazı arar. Üreaz üreyi, katalaz hidrojen peroksiti, nitrat redüktaz nitratı kullanır. Metil red asit üretimine bakar."
+}
+]
+],
+"les": "m-tani"
+},
+{
+"t": "Clostridiumlar",
+"q": [
+[
+"Clostridium türlerinden hangisi kapsüllü ve hareketsizdir?",
+[
+"C.oedematiens",
+"C.haemolyticum",
+"C.septicum",
+"C.botulinum",
+"C.welchii/perfringens"
+],
+4,
+{
+"y": "23-24, 24-25",
+"e": "C. perfringens hareketsiz ve kapsüllüdür. Şıklardaki diğer Clostridium türleri flagellalı olup hareketlidir ve kapsülsüzdür."
+}
+],
+[
+"Aşağıdakiler arasında en güçlü toksini üreten anaerop mikroorganizma hangisidir?",
+[
+"C. tetani",
+"C. botulinum",
+"C. perfringens",
+"C. difficile",
+"C. septicum"
+],
+1,
+{
+"y": "24-25",
+"e": "Botulinum toksini bilinen en güçlü biyolojik toksindir, sinirden asetilkolin salınımını durdurur. Tetanoz toksini de çok güçlüdür ama ikinci sırada sayılır.",
+"k": "A, C, D, E"
+}
+],
+[
+"Motor nöronların aktivitesine GABA ve glisin salınımı üzerinden etki ederek istemsiz kasılmalara yol açan toksini üreten anaerop mikroorganizma aşağıdakilerden hangisidir?",
+[
+"C. tetani",
+"C. botulinum",
+"C. perfringens",
+"C. difficile",
+"C. novyi"
+],
+0,
+{
+"y": "24-25",
+"e": "Tetanoz toksini GABA ve glisin salınımını durdurur, kaslar frensiz kasılır. Botulinum tersine asetilkolini durdurup gevşek felç yapar. Diğerleri doku veya bağırsak hasarı yapar.",
+"k": "B, C, D, E"
+}
+]
+]
+},
+{
+"t": "Diğer Anaeroplar",
+"q": [
+[
+"Gingival epitel hücrelerini aktif olarak istila edebilen,burada canlılığını koruyup çoğalabilen ayrıca immün sistemden kaçmak amacıyla makrofajları da işgal edebilen mikroorganizma aşağıdakilerden hangisidir?",
+[
+"Porphyromonas",
+"Veillonella",
+"Bifidobacterium",
+"Lactobacillus",
+"Peptostreptococcus"
+],
+0,
+{
+"y": "23-24",
+"e": "Porphyromonas gingivalis diş eti hücresine girer ve makrofajdan kaçar, periodontitin ana etkenidir. Diğer şıkların böyle istilacı bir özelliği bilinmez.",
+"k": "B, C, D, E"
+}
+],
+[
+"Anne sütü alan bebeklerin bağırsak florasında laktobasillerle birlikte baskın olarak bulunan anaerop mikroorganizma aşağıdakilerden hangisidir?",
+[
+"Bifidobacterium spp.",
+"Bacteroides fragilis",
+"Clostridium difficile",
+"Fusobacterium spp.",
+"Veillonella spp."
+],
+0,
+{
+"y": "24-25, 25-26",
+"e": "Anne sütündeki oligosakkaritler Bifidobacterium'u çoğaltır. Bacteroides erişkin florasında baskındır. C. difficile antibiyotik sonrası ishal yapar."
+}
+],
+[
+"Aşağıdakilerden anaerop mikroorganizmalardan hangisi kronik periodontitis, akut nekrotizan ulseratif gingivit ve akut dental abse formunda enfeksiyonlar yapar?",
+[
+"Clostridioides difficile",
+"Treponema denticola",
+"Bifidobacterium",
+"Lactobacillus",
+"Finegoldia magna"
+],
+1,
+{
+"y": "24-25",
+"e": "T. denticola diş eti ceplerinde yaşar, periodontit ve nekrotizan gingivit yapar. C. difficile bağırsakta, Finegoldia deri ve protezde etkilidir. Bifidobacterium ve Lactobacillus yararlı floradır.",
+"k": "A, C, D, E"
+}
+],
+[
+"Neden olduğu protez eklem enfeksiyonları ve Gram pozitif kok olması nedeni ile anaeropların stafilokoku olarak bilinen mikroorganizma aşağıdakilerden hangisidir?",
+[
+"Finegoldia magna",
+"Peptostreptococcus spp.",
+"Veillonella spp.",
+"Propionibacterium acnes",
+"Bacteroides spp."
+],
+0,
+{
+"y": "25-26",
+"e": "Finegoldia magna gram pozitif anaerop koktur, protez eklem enfeksiyonu yapar. Peptostreptococcus bu adla bilinmez. Veillonella gram negatif kok, P. acnes ve Bacteroides basildir."
+}
+]
+]
+},
+{
+"t": "Spiroketler ve T. pallidum",
+"q": [
+[
+"Edinsel sifilizin tanısında ve tedavisinin takibinde kullanılan serolojik test hangisidir?",
+[
+"RPR",
+"FTA-ABS",
+"TPHA",
+"TPI",
+"FTA"
+],
+0,
+{
+"y": "23-24",
+"e": "RPR'nin titresi tedaviyle düşer, bu yüzden takipte kullanılır. FTA-ABS, TPHA ve TPI özgüldür, tanıyı doğrular ama çoğunlukla ömür boyu pozitif kalır.",
+"i": 1
+}
+],
+[
+"Edinsel Sifiliz’in etkeni olan T.Pallidum ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+[
+"Gram boyası ile iyi boyanmaz.",
+"Aerop bir bakteridir.",
+"Spiral şekilli ve hareketlidir.",
+"Plasentadan fetüse geçebilir.",
+"Primer dönemde ağrısız ülser (şankr) oluşturur."
+],
+1,
+{
+"y": "24-25",
+"e": "T. pallidum oksijene duyarlıdır, aerop değildir. Gram ile iyi boyanmaması, spiral hareket, anneden bebeğe geçiş ve ağrısız şankr doğrudur.",
+"k": "A, C, D, E"
+}
+],
+[
+"Edinsel sifilisin etkeni olan T. pallidum ile ilgili olarak aşağıdakilerden hangisi yanlıştır?",
+[
+"Hücre duvarı ile dış membran arasında aksiyal filamentler bulunur.",
+"Zorunlu anaerop bir bakteridir.",
+"RPR testi sifilisin tanı ve takibinde kullanılabilir.",
+"Bakteriyolojik boyalarla (Gram vb.) iyi boyanmazlar.",
+"T. pallidum suni besiyerlerinde embriyonlu yumurta ve doku kültüründe 33 derecede 6-8 haftada üretilebilir."
+],
+4,
+{
+"y": "25-26",
+"e": "T. pallidum yapay besiyerinde üretilemez; tavşan testisinde çoğaltılır. Aksiyal filament, RPR ve kötü boyanma bilgileri doğrudur.",
+"n": "E kesin yanlış. B de tartışmalı: T. pallidum güncel kaynaklarda mikroaerofildir."
+}
+]
+]
+},
+{
+"t": "Borrelia Leptospira",
+"q": [
+[
+"Borrelia burgdorferi ve enfeksiyonlar ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+[
+"Kompleks Barbour Stoenner Kelly (BSK) sıvı besiyerinde, 33°C'de üretilebilir.",
+"Ixodes türü sert kenelerinin ısırması ile bulaşır.",
+"İnsanlar rastlantısal konaktır.",
+"Hastalığın birinci evresinde \"Eritema Marginatum \" denilen tipik deri döküntüsü görülür.",
+"Lyme hastalığının etkenidir. Bu hastalık bakterinin invazyonuna ilaveten neden olduğu aşırı duyarlılık ve immunolojik mekanizmalarla oluşan bir hastalıktır."
+],
+3,
+{
+"y": "23-24, 24-25",
+"e": "Lyme'ın ilk evresindeki döküntü eritema migrans'tır. Eritema marginatum romatizmal ateşte görülür. BSK besiyeri, Ixodes kenesi ve rastlantısal konak bilgileri doğrudur."
+}
+],
+[
+"Leptospiralar ve yaptığı enfeksiyonlar hakkında yanlış bilginin yer aldığı seçeneği işaretleyiniz.",
+[
+"Leptospira biflexa grubu, İnsan ve hayvanda hastalık yapan tüm patojen leptospiraları içerir.",
+"Kemirgen idrarıyla kirlenmiş sularla bulaşabilir.",
+"Ağır klinik tablosu Weil hastalığıdır.",
+"Karanlık alan mikroskobu ile görülebilirler.",
+"Serolojik tanıda mikroskobik aglütinasyon testi kullanılır."
+],
+0,
+{
+"y": "24-25",
+"e": "şık: B, C, D, E) Hastalık yapan L. interrogans'tır; L. biflexa çevrede yaşar ve zararsızdır. Kirli su, Weil hastalığı, karanlık alan ve mikroskobik aglütinasyon testi doğrudur."
+}
+],
+[
+"Leptospiralar ve yaptığı enfeksiyonlar hakkında yanlış bilginin yer aldığı seçeneği işaretleyiniz.",
+[
+"Leptospira interrogans grubu insan ve hayvanda hastalık yapan tüm patojenleri içerir.",
+"Beşinci kodes türü sert kenenin ısırması sonucu insanlar rastlantısal enfeksiyon meydana gelir.",
+"İnsan enfeksiyonlarından en sık fareler sorumludur.",
+"Patogenezde temel mekanizma endotel hasarı ve hemorajidir.",
+"Weil hastalığı ağır klinik tablodur."
+],
+1,
+{
+"y": "25-26",
+"e": "Leptospira kene ile değil, hayvan idrarıyla kirlenmiş su ve toprakla bulaşır. Kene Lyme hastalığını taşır. Diğer şıklar doğrudur."
+}
+],
+[
+"Borrelia burgdorferi enfeksiyonları ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
+[
+"Kompleks Barbour-Stoenner-Kelly (BSK) besi yerlerinde üretilebilir.",
+"Ixodes türü kene ısırması sonucu bulaşır.",
+"Giemsa ve Wright boyaları ile boyanabilir.",
+"Eritema kronikum migrans (EM) tipik deri döküntüsüdür.",
+"Lyme hastalığı bu bakterinin ekzotoksinleri nedeniyle oluşan bir klinik tablodur."
+],
+4,
+{
+"y": "25-26",
+"e": "Borrelia'nın bilinen ekzotoksini yoktur; hastalık bakterinin yayılması ve bağışıklık yanıtıyla olur. BSK, Ixodes, Giemsa-Wright ve eritema migrans bilgileri doğrudur."
+}
+]
+]
+},
+{
+"t": "Rickettsia",
+"q": [
+[
+"Yapay besiyerinde üremeyenler hangileridir? 1- Rickettsia prowazekii 2- Chlamydia pneumoniae 3- Mycoplasma pneumoniae 4- Nocardia asteroides",
+[
+"1,2",
+"2,3",
+"Yalnız 1",
+"1,2,3",
+"1,3,4"
+],
+0,
+{
+"y": "23-24",
+"e": "Rickettsia ve Chlamydia canlı hücre ister, yapay besiyerinde üremez. Mycoplasma kolesterollü özel besiyerinde, Nocardia sıradan besiyerinde ürer.",
+"i": 1
+}
+],
+[
+"Aşağıda Rickettsia prowazekii ile ilgili verilen bilgilerden hangisi yanlıştır?",
+[
+"Epidemik tifüs etkenidir.",
+"Vücut biti ile bulaşır.",
+"Reservuarı yabani kemirgenlerdir",
+"Zorunlu hücre içi bakteridir.",
+"Yıllar sonra Brill-Zinsser hastalığı olarak tekrarlayabilir."
+],
+2,
+{
+"y": "24-25",
+"e": "D, E) R. prowazekii'nin ana rezervuarı insandır; kemirgen R. typhi'nin rezervuarıdır. Epidemik tifüs, vücut biti, hücre içi yaşam ve Brill-Zinsser bilgileri doğrudur."
+}
+],
+[
+"Aşağıdakilerden hangisi epidemik tifüs etkenidir?",
+[
+"Rickettsia typhi",
+"Rickettsia conori",
+"Rickettsia akari",
+"Rickettsia rickettsii",
+"Rickettsia japonica"
+],
+0,
+{
+"y": "25-26",
+"e": "R. conorii Akdeniz benekli ateşi, R. akari riketsiyal çiçek, R. rickettsii Kayalık Dağlar benekli ateşi, R. japonica Japon benekli ateşi yapar.",
+"n": "Soru iptal edilmiş: epidemik tifüs etkeni R. prowazekii'dir ve şıklarda yok. R. typhi endemik tifüs yapar."
+}
+]
+]
+},
+{
+"t": "Actinomyces ve Nocardia",
+"q": [
+[
+"Ağız hijyeni bozuk, sarı sülfür granül içeren, gram + sporsuz bakteri",
+[
+"Actinomyces",
+"Lactobasillus",
+"Propionobakterium",
+"Francisella",
+"Nocardia"
+],
+0,
+{
+"y": "23-24",
+"e": "Kötü ağız hijyeni ve sarı sülfür granülleri Actinomyces için tipiktir. Nocardia aeroptur, toprakta bulunur ve genelde akciğeri tutar. Francisella gram negatiftir. Lactobacillus ve Propionibacterium bu tabloyu yapmaz.",
+"i": 1
+}
+],
+[
+"Aşağıdakilerden hangisi Aktinomikoz için yanlıştır?",
+[
+"Endojen enfeksiyonlardır.",
+"Mikroorganizma kolonileri Sülfür granüllerine neden olur.",
+"Etken asite dirençli boyanır.",
+"En sık servisofasial tutulum gösterir.",
+"Pelvik tutulum rahim içi araç kullanan kadınlarda görülür."
+],
+2,
+{
+"y": "25-26",
+"e": "Actinomyces aside dirençli değildir, Nocardia kısmen dirençlidir. Endojen kaynak, sülfür granülü, yüz-boyun tutulumu ve rahim içi araçla ilişki doğrudur."
+}
+],
+[
+"Enfeksiyon sürecinde dokuda karakteristik sülfür granülleri oluşturan mikroorganizma aşağıdakilerden hangisidir?",
+[
+"Actinomyces spp.",
+"Nocardia spp.",
+"Streptomyces spp.",
+"Mycobacterium spp.",
+"Listeria spp."
+],
+0,
+{
+"y": "25-26",
+"e": "Sülfür granülleri Actinomyces'in dokudaki kolonileridir. Nocardia iç organ tutulumunda genelde granül yapmaz. Mycobacterium granülom yapar. Listeria menenjit ve sepsisle bilinir."
+}
+]
+]
+},
+{
+"t": "Bu listede slaytı olmayanlar (Gram pozitif koklar)",
+"q": [
+[
+"Gram(+) kapsüllü diplokok kanlı agarda alfa hemoliz yapan optokine duyarlı safrada erime testi pozitif olan bakteri?",
+[
+"S.aureus",
+"S.agalactia",
+"S.pneumoniae",
+"S.pyogenes",
+"E.faecalis"
+],
+2,
+{
+"y": "22-23",
+"e": "Alfa hemoliz, optokin duyarlılığı ve safrada erime pnömokoku gösterir. S. pyogenes ve S. agalactiae beta hemoliz yapar. S. aureus küme yapar. E. faecalis safrada erimez."
+}
+],
+[
+"Genitoüriner sistem, gebelik dönemi enfeksiyonları yapan ve Novobiocin direnci ile diğer gram pozitif koklardan ayrılan etken aşağıdakilerden hangisidir?",
+[
+"Viridans streptokok",
+"Staphylococcus aureus",
+"Streptococcus agalactia",
+"Enterococcus fecalis",
+"Staphylococcus saprophyticus"
+],
+4,
+{
+"y": "22-23",
+"e": "S. saprophyticus novobiosine dirençlidir ve genç kadınlarda idrar yolu enfeksiyonu yapar. S. agalactiae gebelikte önemlidir ama bu dirençle tanınmaz. S. aureus novobiosine duyarlıdır."
+}
+],
+[
+"Yabancı cisim enfeksiyonlarında en sık rastlanan Gram pozitif bakteriyel etken aşağıdakilerden hangisidir?",
+[
+"Viridans streptokok",
+"Staphylococcus aureus",
+"Streptococcus pneumoniae",
+"Enterokoklar",
+"Staphylococcus epidermidis"
+],
+4,
+{
+"y": "22-23",
+"e": "S. epidermidis deride bulunur ve plastik ile metale slime sayesinde yapışır. S. aureus ikinci sıradadır. Diğerleri yabancı cisimde daha seyrek görülür.",
+"n": "Kaynakta B (S. aureus) işaretli. Yabancı cisim ve protez enfeksiyonlarında en sık etken, slime yapan S. epidermidis'tir."
+}
+],
+[
+"Slime faktör aşağıdaki bakterilerden hangisinin virulans faktörlerindendir?",
+[
+"Staphylococcus epidermidis",
+"Viridans streptokok",
+"Streptococcus agalactia",
+"Staphylococcus saprophyticus",
+"Enterococcus faecalis"
+],
+0,
+{
+"y": "22-23",
+"e": "S. epidermidis slime (biyofilm) ile kateter ve proteze yapışır, antibiyotikten korunur. Diğer bakteriler bu faktörle tanınmaz."
+}
+]
+]
+}
+]
+},
+{
+"id": "ck-bil",
+"d": "Bilim Koridoru",
+"g": [
+{
+"t": "Bilim Koridoru",
+"q": [
+[
+"Aşağıdakilerden hangisi deney hayvanları ile çalışma yapılırken uyulması gereken temel kurallardan (3R kuralı) biri değildir?",
+[
+"Replacement (Yerine koyma)",
+"Reduction (Azaltma)",
+"Refinement (İyileştirme)",
+"Replication (Tekrarlama)",
+"Randomization (Rastgeleleştirme)"
+],
+3,
+{
+"y": "25-26",
+"e": "Hayvan deneylerinde 3R; yerine koyma, azaltma ve iyileştirmedir. Replikasyon ve rastgeleleştirme iyi deney tasarımının parçasıdır ama 3R'ye girmez.",
+"n": "3R = Replacement, Reduction, Refinement. Hem D hem E bu üçlüde yok; sınavda D kabul edilmiş."
+}
+],
+[
+"Ender rastlanan ciddi advers olayların ve ilaç etkileşimlerinin belirlenmesi aşağıdaki klinik çalışma dönemlerinden hangisinde yapılır?",
+[
+"Faz 1",
+"Faz 2",
+"Faz 3",
+"Faz 4",
+"Pre-klinik dönem"
+],
+3,
+{
+"y": "25-26",
+"e": "Faz 4 ilaç piyasaya çıktıktan sonra çok sayıda hastada yapılır, nadir yan etkiler burada yakalanır. Faz 1 güvenlik ve doz, Faz 2 etkinlik, Faz 3 karşılaştırma içindir. Pre-klinik dönem laboratuvar ve hayvan çalışmasıdır."
+}
+]
+]
+}
+]
+}
+]
